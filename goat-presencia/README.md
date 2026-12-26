@@ -7,8 +7,8 @@ Paquete de arranque para Claude Code. **No es todavía el prototipo jugable**. C
 Instala Godot 4.3 Standard, Blender 4.5 LTS, Git y Claude Code. Después de clonar esta rama:
 
 ```powershell
-Expand-Archive -LiteralPath .\\goat-presencia\\Inciso_GOAT_01.zip -DestinationPath .\\goat-presencia
-cd .\\goat-presencia\\Inciso_GOAT_01
+Expand-Archive -LiteralPath .\goat-presencia\Inciso_GOAT_01.zip -DestinationPath .\goat-presencia
+cd .\goat-presencia\Inciso_GOAT_01
 claude
 ```
 
