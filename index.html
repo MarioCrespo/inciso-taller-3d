@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Taller de Textos · El taller de Inciso (3D)</title>
+<link rel="stylesheet" href="src/estilo.css">
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three/three.module.js",
+  "three/addons/": "./vendor/three/addons/"
+} }
+</script>
+</head>
+<body>
+<canvas id="lienzo" aria-label="Taller de Inciso en 3D. Usa WASD o flechas para caminar y el ratón para mirar." tabindex="0"></canvas>
+
+<section id="portada" class="capa">
+  <div class="tarjeta">
+    <p class="antetitulo">El profesor Inciso</p>
+    <h1>Taller de Textos</h1>
+    <p class="sub">Entra en el taller. Inciso está trabajando: acércate a él.</p>
+    <div id="carga" role="status" aria-live="polite">Preparando el taller…</div>
+    <div class="fila">
+      <button id="entrar" disabled>Entrar en el taller</button>
+      <a class="boton secundario" href="version-2d/taller-de-textos/index.html">Versión 2D original (v4.2)</a>
+    </div>
+    <details class="ayuda">
+      <summary>Controles y accesibilidad</summary>
+      <ul>
+        <li><b>Escritorio:</b> WASD o flechas para caminar · ratón para mirar (clic en la escena para capturar; <kbd>Esc</kbd> la libera) · <kbd>E</kbd> o <kbd>Intro</kbd> para hablar con Inciso.</li>
+        <li><b>Móvil:</b> joystick a la izquierda para caminar · arrastra en la mitad derecha para mirar · botón ✋ para interactuar.</li>
+        <li>Subtítulos siempre visibles. La voz del navegador es optativa (botón 🔈).</li>
+        <li>Tus textos se procesan solo en este navegador; nada se envía a ningún servidor.</li>
+      </ul>
+    </details>
+    <p class="nota">Vertical slice en desarrollo: escenario 3D reconstruido a partir de la ilustración original (proyección + geometría); las zonas que el dibujo no muestra son una propuesta coherente.</p>
+  </div>
+</section>
+
+<div id="hud" hidden>
+  <div id="barra">
+    <button id="bVoz" aria-pressed="false" title="Voz del profesor (optativa)">🔈 Voz</button>
+    <button id="bCalidad" title="Calidad gráfica">Calidad: alta</button>
+    <button id="bMov" aria-pressed="false" title="Reducir movimiento">Reducir movimiento</button>
+    <button id="bInicio" title="Volver a la vista original">Vista original</button>
+    <a class="boton" href="version-2d/taller-de-textos/index.html" title="Abrir el juego 2D completo con sus doce pruebas">Versión 2D</a>
+  </div>
+  <div id="mira" aria-hidden="true"></div>
+  <div id="aviso" role="status" aria-live="polite" hidden></div>
+  <div id="subtitulos" role="log" aria-live="polite"><span id="quien">Inciso</span><span id="frase"></span></div>
+  <div id="fps" aria-hidden="true"></div>
+</div>
+
+<div id="tactil" hidden aria-hidden="true">
+  <div id="joy"><div id="joyBola"></div></div>
+  <div id="zonaMirar"></div>
+  <button id="bAccion" aria-label="Interactuar con Inciso">✋</button>
+</div>
+
+<section id="estacion" class="capa" hidden aria-label="Estación: El cadáver ambiguo">
+  <div class="estacionCab">
+    <strong>Estación · El cadáver ambiguo</strong>
+    <span class="muted">Prueba auténtica de la v4.2 (lógica y textos originales, procesamiento local)</span>
+    <button id="cerrarEstacion">Volver al taller</button>
+  </div>
+  <iframe id="marco" title="El cadáver ambiguo — juego original v4.2"></iframe>
+</section>
+
+<noscript><p class="capa">Este taller 3D necesita JavaScript. <a href="version-2d/taller-de-textos/index.html">Abre la versión 2D</a>.</p></noscript>
+<script type="module" src="src/main.js"></script>
+<script>
+// red de seguridad: si el módulo no llega a arrancar (navegador antiguo, error de carga), ofrecer la versión 2D
+setTimeout(function(){var b=document.getElementById('entrar'),c=document.getElementById('carga');
+  if(b&&b.disabled&&c&&!c.classList.contains('error')){c.innerHTML='El taller 3D está tardando demasiado en cargar. Puedes esperar o <a href="version-2d/taller-de-textos/index.html">abrir la versión 2D original</a>.';}},25000);
+</script>
+</body>
+</html>
