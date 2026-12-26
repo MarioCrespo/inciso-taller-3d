@@ -1,0 +1,61 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+WARNING: res://addons/goat/main_scenes/Player.tscn:5 - ext_resource, invalid UID: uid://b15nan4ba4uq - using text path instead: res://addons/goat/images/scope.svg
+     at: load (scene/resources/resource_format_text.cpp:489)
+WARNING: res://addons/goat/environments/inventory_environment.tres:3 - ext_resource, invalid UID: uid://dfxew4hiltrju - using text path instead: res://addons/goat/images/inventory_background_light.png
+     at: load (scene/resources/resource_format_text.cpp:489)
+WARNING: res://addons/goat/helper_scenes/InventoryItems.tscn:8 - ext_resource, invalid UID: uid://bf23e3vb0las8 - using text path instead: res://addons/goat/images/cancel_icon.png
+     at: load (scene/resources/resource_format_text.cpp:489)
+WARNING: res://addons/goat/helper_scenes/InventoryItems.tscn:9 - ext_resource, invalid UID: uid://2t38vrxwiv4l - using text path instead: res://addons/goat/images/item_interaction_icon.png
+     at: load (scene/resources/resource_format_text.cpp:489)
+WARNING: res://addons/goat/helper_scenes/InventoryItems.tscn:10 - ext_resource, invalid UID: uid://dh6dylyle0aac - using text path instead: res://addons/goat/images/reset_rotation_icon.png
+     at: load (scene/resources/resource_format_text.cpp:489)
+WARNING: res://addons/goat/helper_scenes/InventoryItems.tscn:11 - ext_resource, invalid UID: uid://dxkp5rfk21fkw - using text path instead: res://addons/goat/fonts/Tuffy.ttf
+     at: load (scene/resources/resource_format_text.cpp:489)
+WARNING: res://addons/goat/helper_scenes/ContextInventory.tscn:6 - ext_resource, invalid UID: uid://bf23e3vb0las8 - using text path instead: res://addons/goat/images/cancel_icon.png
+     at: load (scene/resources/resource_format_text.cpp:489)
+WARNING: res://addons/goat/helper_scenes/Subtitles.tscn:4 - ext_resource, invalid UID: uid://dxkp5rfk21fkw - using text path instead: res://addons/goat/fonts/Tuffy.ttf
+     at: load (scene/resources/resource_format_text.cpp:489)
+WARNING: Depth of field blur is only available when using the Forward+ or Mobile renderer.
+     at: camera_attributes_set_dof_blur (servers/rendering/storage/camera_attributes_storage.cpp:74)
+Audio bus 'GoatEffects' already exists, skipping
+Audio bus 'GoatMusic' already exists, skipping
+Translations added, source folder: res://addons/goat/locale/
+WARNING: res://addons/goat/default/Settings.tscn:5 - ext_resource, invalid UID: uid://dxkp5rfk21fkw - using text path instead: res://addons/goat/fonts/Tuffy.ttf
+     at: load (scene/resources/resource_format_text.cpp:489)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://addons/goat/helper_scenes/Settings.gd:8)
+WARNING: res://addons/goat/settings/SettingsSlider.tscn:3 - ext_resource, invalid UID: uid://cdxcffk5chq6l - using text path instead: res://addons/goat/images/settings_slider_grabber.png
+     at: load (scene/resources/resource_format_text.cpp:489)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://addons/goat/helper_scenes/Settings.gd:8)
+WARNING: res://addons/goat/settings/Settings.tscn:4 - ext_resource, invalid UID: uid://dxkp5rfk21fkw - using text path instead: res://addons/goat/fonts/Tuffy.ttf
+     at: load (scene/resources/resource_format_text.cpp:489)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://addons/goat/helper_scenes/Settings.gd:8)
+WARNING: res://addons/goat/settings/SettingsLanguageButton.tscn:4 - ext_resource, invalid UID: uid://dxkp5rfk21fkw - using text path instead: res://addons/goat/fonts/Tuffy.ttf
+     at: load (scene/resources/resource_format_text.cpp:489)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://addons/goat/helper_scenes/Settings.gd:8)
+WARNING: res://addons/goat/settings/SettingsCheckButton.tscn:3 - ext_resource, invalid UID: uid://dxkp5rfk21fkw - using text path instead: res://addons/goat/fonts/Tuffy.ttf
+     at: load (scene/resources/resource_format_text.cpp:489)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://addons/goat/helper_scenes/Settings.gd:8)
+WARNING: res://addons/goat/settings/SettingsCheckButton.tscn:4 - ext_resource, invalid UID: uid://bx7my5ir0ldon - using text path instead: res://addons/goat/images/settings_check_button_off.png
+     at: load (scene/resources/resource_format_text.cpp:489)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://addons/goat/helper_scenes/Settings.gd:8)
+WARNING: res://addons/goat/settings/SettingsCheckButton.tscn:5 - ext_resource, invalid UID: uid://cya3c77vxcnsp - using text path instead: res://addons/goat/images/settings_check_button_on.png
+     at: load (scene/resources/resource_format_text.cpp:489)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://addons/goat/helper_scenes/Settings.gd:8)
+WARNING: res://addons/goat/settings/SettingsButton.tscn:4 - ext_resource, invalid UID: uid://dxkp5rfk21fkw - using text path instead: res://addons/goat/fonts/Tuffy.ttf
+     at: load (scene/resources/resource_format_text.cpp:489)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://addons/goat/helper_scenes/Settings.gd:8)
+INCISO_GOAT_BASE_OK
+Translations removed, source folder: res://addons/goat/locale/
+Removed GOAT audio bus: GoatMusic, index: 2
+Removed GOAT audio bus: GoatEffects, index: 1
+WARNING: 3 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)

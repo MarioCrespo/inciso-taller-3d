@@ -1,0 +1,39 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+Vulkan 1.3.260 - Forward+ - Using Device #0: AMD - AMD Radeon(TM) Graphics
+
+Audio bus 'GoatEffects' already exists, skipping
+Audio bus 'GoatMusic' already exists, skipping
+Translations added, source folder: res://addons/goat/locale/
+DIRECTOR t=0.00 [INTRO] inicio { "semilla": -8013138511592171955 }
+INCISO_LAB_LISTO renderer=forward_plus gpu=AMD Radeon(TM) Graphics
+DIRECTOR t=7.83 [INTRO] estado { "de": "INTRO", "a": "PATAS" }
+DIRECTOR t=7.90 [PATAS] sonido { "nombre": "patas", "pos": (0.9, 0.15, 2.2), "angulo_jugador": 115 }
+DIRECTOR t=10.43 [PATAS] sonido { "nombre": "madera", "pos": (-0.85, 0.8, 2.15), "angulo_jugador": 30 }
+DIRECTOR t=10.50 [PATAS] giro_hacia_sonido { "t": 2.7 }
+DIRECTOR t=15.36 [PATAS] estado { "de": "PATAS", "a": "PAPEL" }
+DIRECTOR t=15.43 [PAPEL] sonido { "nombre": "papel", "pos": (1.66, 0.1, -0.15), "angulo_jugador": 71 }
+DIRECTOR t=15.43 [PAPEL] ventana_patas { "marcador": "M_PatasPrensaA", "angulo": 69 }
+DIRECTOR t=15.83 [PAPEL] patas_asoman { "marcador": "M_PatasPrensaA", "velocidad": 1.01, "duracion_visible": 0.62, "en_haz": true }
+DIRECTOR t=22.90 [PAPEL] estado { "de": "PAPEL", "a": "LIBRO" }
+DIRECTOR t=23.30 [LIBRO] sonido { "nombre": "papel", "pos": (0.15, 0.3, -2.5), "angulo_jugador": 76 }
+DIRECTOR t=23.30 [LIBRO] libro_oculto_fuera_de_vista { "estaba_en_vista": false, "angulo": 82 }
+DIRECTOR t=27.96 [LIBRO] estado { "de": "LIBRO", "a": "COLA" }
+DIRECTOR t=28.03 [COLA] sonido { "nombre": "roce", "pos": (-2.66, 0.17, 2.2), "angulo_jugador": 110 }
+DIRECTOR t=28.03 [COLA] ventana_cola { "marcador": "M_ColaTuboA" }
+DIRECTOR t=28.50 [COLA] cola_se_desliza { "marcador": "M_ColaTuboA", "velocidad": 1, "en_haz": false }
+DIRECTOR t=35.02 [COLA] estado { "de": "COLA", "a": "CAPULLO" }
+DIRECTOR t=47.09 [CAPULLO] capullo_aplazado {  }
+DIRECTOR t=47.09 [CAPULLO] estado { "de": "CAPULLO", "a": "DESBLOQUEO" }
+DIRECTOR t=47.15 [DESBLOQUEO] movimiento_desbloqueado { "t_total": 47.2 }
+DIRECTOR t=47.15 [DESBLOQUEO] estado { "de": "DESBLOQUEO", "a": "LIBRE" }
+DIRECTOR t=50.29 [LIBRE] sonido { "nombre": "succion", "pos": (-0.55, 2.6, -0.25), "angulo_jugador": 127 }
+DIRECTOR t=50.29 [LIBRE] capullo_aparece_fuera_de_vista { "angulo": 134 }
+DIRECTOR t=59.35 [LIBRE] sonido { "nombre": "roce", "pos": (0.15, 0.4, -2.5), "angulo_jugador": 101 }
+PRUEBA_RESULTADO giro_inmediato ok=true fallos=[]
+Translations removed, source folder: res://addons/goat/locale/
+Removed GOAT audio bus: GoatMusic, index: 2
+Removed GOAT audio bus: GoatEffects, index: 1
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+     at: cleanup (core/object/object.cpp:2284)
+ERROR: 2 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:604)

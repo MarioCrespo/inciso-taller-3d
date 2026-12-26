@@ -1,0 +1,66 @@
+{
+  "capullo_visible_al_final": true,
+  "desbloqueo_t": 57.6376430476196,
+  "eventos": [
+    "0.0 INTRO inicio",
+    "7.4 INTRO estado",
+    "7.4 PATAS sonido",
+    "10.0 PATAS sonido",
+    "10.1 PATAS giro_hacia_sonido",
+    "14.9 PATAS estado",
+    "14.9 PAPEL sonido",
+    "14.9 PAPEL ventana_patas",
+    "15.3 PAPEL patas_asoman",
+    "0.0 INTRO inicio",
+    "6.9 INTRO estado",
+    "7.0 PATAS sonido",
+    "9.6 PATAS sonido",
+    "9.6 PATAS giro_hacia_sonido",
+    "14.4 PATAS estado",
+    "14.5 PAPEL sonido",
+    "14.5 PAPEL ventana_patas",
+    "14.8 PAPEL patas_asoman",
+    "21.9 PAPEL estado",
+    "28.9 LIBRO sonido",
+    "28.9 LIBRO distraccion_libro",
+    "30.0 LIBRO sonido",
+    "30.0 LIBRO libro_oculto_fuera_de_vista",
+    "35.5 LIBRO estado",
+    "35.6 COLA sonido",
+    "35.6 COLA ventana_cola",
+    "36.1 COLA cola_se_desliza",
+    "42.6 COLA estado",
+    "54.6 CAPULLO capullo_aplazado",
+    "54.6 CAPULLO estado",
+    "54.6 DESBLOQUEO movimiento_desbloqueado",
+    "54.6 DESBLOQUEO estado"
+  ],
+  "fallos": [],
+  "libro_en_mesa_al_final": false,
+  "ok": true,
+  "politica": "reinicio",
+  "pos_inicio_recorridos": "(0, 0, -1)",
+  "recorridos": [
+    {
+      "desde": "(0, 0, -1)",
+      "distancia": 0.3,
+      "hasta": "(0, 0, -1.299831)",
+      "nombre": "hacia_banco"
+    },
+    {
+      "desde": "(0, 0, -1.299837)",
+      "distancia": 1.32,
+      "hasta": "(1.319831, 0, -1.29906)",
+      "nombre": "hacia_prensa"
+    },
+    {
+      "desde": "(1.319901, 0, -1.29906)",
+      "distancia": 4.88,
+      "hasta": "(-2.049871, 0, 2.228482)",
+      "nombre": "hacia_tubos_y_puerta"
+    }
+  ],
+  "reinicio_en": 20,
+  "tras_reinicio_estado": "INTRO",
+  "violaciones_colision": []
+}

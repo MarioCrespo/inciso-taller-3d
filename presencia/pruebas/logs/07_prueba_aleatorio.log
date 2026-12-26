@@ -1,0 +1,2415 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+Vulkan 1.3.260 - Forward+ - Using Device #0: AMD - AMD Radeon(TM) Graphics
+
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+Audio bus 'GoatEffects' already exists, skipping
+Audio bus 'GoatMusic' already exists, skipping
+Translations added, source folder: res://addons/goat/locale/
+DIRECTOR t=0.00 [INTRO] inicio { "semilla": 7064457320776036771 }
+INCISO_LAB_LISTO renderer=forward_plus gpu=AMD Radeon(TM) Graphics
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=7.66 [INTRO] estado { "de": "INTRO", "a": "PATAS" }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=7.71 [PATAS] sonido { "nombre": "patas", "pos": (0.9, 0.15, 2.2), "angulo_jugador": 65 }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=10.28 [PATAS] sonido { "nombre": "madera", "pos": (-0.85, 0.8, 2.15), "angulo_jugador": 57 }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=10.67 [PATAS] giro_hacia_sonido { "t": 3 }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=15.19 [PATAS] estado { "de": "PATAS", "a": "PAPEL" }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=15.24 [PAPEL] sonido { "nombre": "papel", "pos": (1.66, 0.1, -0.15), "angulo_jugador": 128 }
+DIRECTOR t=15.24 [PAPEL] ventana_patas { "marcador": "M_PatasPrensaA", "angulo": 130 }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=18.24 [PAPEL] patas_asoman { "marcador": "M_PatasPrensaA", "velocidad": 1, "duracion_visible": 0.62, "en_haz": false }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=22.73 [PAPEL] estado { "de": "PAPEL", "a": "LIBRO" }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=23.13 [LIBRO] sonido { "nombre": "papel", "pos": (0.15, 0.3, -2.5), "angulo_jugador": 117 }
+DIRECTOR t=23.13 [LIBRO] libro_oculto_fuera_de_vista { "estaba_en_vista": false, "angulo": 123 }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=27.71 [LIBRO] estado { "de": "LIBRO", "a": "COLA" }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=27.76 [COLA] sonido { "nombre": "roce", "pos": (-2.66, 0.17, 2.2), "angulo_jugador": 65 }
+DIRECTOR t=27.76 [COLA] ventana_cola { "marcador": "M_ColaTuboA" }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=32.62 [COLA] cola_se_desliza { "marcador": "M_ColaTuboA", "velocidad": 1.02, "en_haz": false }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=34.75 [COLA] estado { "de": "COLA", "a": "CAPULLO" }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=34.80 [CAPULLO] sonido { "nombre": "succion", "pos": (-0.55, 2.6, -0.25), "angulo_jugador": 105 }
+DIRECTOR t=34.80 [CAPULLO] capullo_aparece_fuera_de_vista { "angulo": 113 }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=41.77 [CAPULLO] capullo_descubierto {  }
+DIRECTOR t=41.77 [CAPULLO] estado { "de": "CAPULLO", "a": "DESBLOQUEO" }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=41.82 [DESBLOQUEO] movimiento_desbloqueado { "t_total": 41.8 }
+DIRECTOR t=41.82 [DESBLOQUEO] estado { "de": "DESBLOQUEO", "a": "LIBRE" }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+DIRECTOR t=56.20 [LIBRE] sonido { "nombre": "madera", "pos": (1.3, 1.5, 2.5), "angulo_jugador": 110 }
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+PRUEBA_RESULTADO aleatorio ok=true fallos=[]
+ERROR: Condition "err != VK_SUCCESS" is true. Returning: ERR_CANT_CREATE
+   at: swap_chain_resize (drivers/vulkan/rendering_device_driver_vulkan.cpp:2606)
+Translations removed, source folder: res://addons/goat/locale/
+Removed GOAT audio bus: GoatMusic, index: 2
+Removed GOAT audio bus: GoatEffects, index: 1
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+     at: cleanup (core/object/object.cpp:2284)
+ERROR: 2 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:604)

@@ -1,0 +1,7 @@
+proyecto/.godot/
+build/*.exe
+build/*.pck
+*.blend1
+*.tmp
+proyecto/**/*.glb.import.tmp
+build_web/

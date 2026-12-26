@@ -1,0 +1,15 @@
+{
+  "01_libro_en_mesa": 0.73,
+  "01b_libro_detalle": 0.72,
+  "02_patas_bajo_prensa": 0.82,
+  "02b_patas_cerca": 0.77,
+  "03_cola_tuberia": 0.74,
+  "04_capullo_techo": 0.88,
+  "05_prensa_rodillo": 0.88,
+  "06_volante": 0.92,
+  "07_cajonera_alta": 0.8,
+  "08_detras_cajon_tubos": 0.89,
+  "09_suelo_rastro": 0.79,
+  "10_lampara_apagada": 0.73,
+  "11_banco_sin_libro": 0.75
+}

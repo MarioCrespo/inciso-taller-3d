@@ -1,0 +1,35 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+OpenGL API 3.3.0 Core Profile Context 23.19.18.01.240820 - Compatibility - Using Device: ATI Technologies Inc. - AMD Radeon(TM) Graphics
+
+WARNING: Screen-space ambient occlusion (SSAO) can only be enabled when using the Forward+ rendering backend.
+     at: environment_set_ssao (servers/rendering/storage/environment_storage.cpp:574)
+WARNING: DoF blur is only available when using the Forward+ or Mobile rendering backends.
+     at: camera_attributes_set_dof_blur (servers/rendering/storage/camera_attributes_storage.cpp:70)
+WARNING: Volumetric fog can only be enabled when using the Forward+ rendering backend.
+     at: environment_set_volumetric_fog (servers/rendering/storage/environment_storage.cpp:332)
+Audio bus 'GoatEffects' already exists, skipping
+Audio bus 'GoatMusic' already exists, skipping
+Translations added, source folder: res://addons/goat/locale/
+DIRECTOR t=0.00 [INTRO] inicio { "semilla": -5979236782928846487 }
+INCISO_LAB_LISTO renderer=forward_plus gpu=AMD Radeon(TM) Graphics
+CAPTURA C:/Users/mario/inciso-goat-presencia/goat-presencia/Inciso_GOAT_01/proyecto/../pruebas/capturas_compatibility/01_libro_en_mesa.png 1280x720 oscuro=74%
+CAPTURA C:/Users/mario/inciso-goat-presencia/goat-presencia/Inciso_GOAT_01/proyecto/../pruebas/capturas_compatibility/01b_libro_detalle.png 1280x720 oscuro=72%
+CAPTURA C:/Users/mario/inciso-goat-presencia/goat-presencia/Inciso_GOAT_01/proyecto/../pruebas/capturas_compatibility/02_patas_bajo_prensa.png 1280x720 oscuro=84%
+CAPTURA C:/Users/mario/inciso-goat-presencia/goat-presencia/Inciso_GOAT_01/proyecto/../pruebas/capturas_compatibility/02b_patas_cerca.png 1280x720 oscuro=77%
+CAPTURA C:/Users/mario/inciso-goat-presencia/goat-presencia/Inciso_GOAT_01/proyecto/../pruebas/capturas_compatibility/03_cola_tuberia.png 1280x720 oscuro=76%
+CAPTURA C:/Users/mario/inciso-goat-presencia/goat-presencia/Inciso_GOAT_01/proyecto/../pruebas/capturas_compatibility/04_capullo_techo.png 1280x720 oscuro=89%
+CAPTURA C:/Users/mario/inciso-goat-presencia/goat-presencia/Inciso_GOAT_01/proyecto/../pruebas/capturas_compatibility/05_prensa_rodillo.png 1280x720 oscuro=89%
+CAPTURA C:/Users/mario/inciso-goat-presencia/goat-presencia/Inciso_GOAT_01/proyecto/../pruebas/capturas_compatibility/06_volante.png 1280x720 oscuro=94%
+CAPTURA C:/Users/mario/inciso-goat-presencia/goat-presencia/Inciso_GOAT_01/proyecto/../pruebas/capturas_compatibility/07_cajonera_alta.png 1280x720 oscuro=81%
+CAPTURA C:/Users/mario/inciso-goat-presencia/goat-presencia/Inciso_GOAT_01/proyecto/../pruebas/capturas_compatibility/08_detras_cajon_tubos.png 1280x720 oscuro=90%
+CAPTURA C:/Users/mario/inciso-goat-presencia/goat-presencia/Inciso_GOAT_01/proyecto/../pruebas/capturas_compatibility/09_suelo_rastro.png 1280x720 oscuro=80%
+CAPTURA C:/Users/mario/inciso-goat-presencia/goat-presencia/Inciso_GOAT_01/proyecto/../pruebas/capturas_compatibility/10_lampara_apagada.png 1280x720 oscuro=73%
+CAPTURA C:/Users/mario/inciso-goat-presencia/goat-presencia/Inciso_GOAT_01/proyecto/../pruebas/capturas_compatibility/11_banco_sin_libro.png 1280x720 oscuro=76%
+CAPTURAS_OK
+Translations removed, source folder: res://addons/goat/locale/
+Removed GOAT audio bus: GoatMusic, index: 2
+Removed GOAT audio bus: GoatEffects, index: 1
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+     at: cleanup (core/object/object.cpp:2284)
+ERROR: 2 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:604)

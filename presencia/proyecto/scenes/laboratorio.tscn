@@ -1,0 +1,113 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="Script" path="res://scripts/laboratorio.gd" id="1_lab"]
+[ext_resource type="PackedScene" path="res://assets/modelos/laboratorio.glb" id="2_sala"]
+[ext_resource type="PackedScene" path="res://assets/modelos/libro_abierto.glb" id="3_libro"]
+[ext_resource type="PackedScene" path="res://assets/modelos/capullo.glb" id="4_capullo"]
+[ext_resource type="PackedScene" path="res://assets/modelos/patas.glb" id="5_patas"]
+[ext_resource type="PackedScene" path="res://assets/modelos/cola.glb" id="6_cola"]
+[ext_resource type="PackedScene" path="res://addons/goat/main_scenes/Player.tscn" id="7_player"]
+[ext_resource type="Script" path="res://scripts/jugador_inciso.gd" id="8_jugador"]
+[ext_resource type="Script" path="res://scripts/director_presencia.gd" id="9_director"]
+[ext_resource type="Script" path="res://scripts/menu_pausa.gd" id="10_menu"]
+
+[sub_resource type="Environment" id="Env_lab"]
+background_mode = 1
+background_color = Color(0, 0, 0, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.12, 0.26, 0.29, 1)
+ambient_light_energy = 0.1
+reflected_light_source = 1
+tonemap_mode = 3
+tonemap_exposure = 1.1
+tonemap_white = 6.0
+ssao_enabled = true
+ssao_radius = 0.7
+ssao_intensity = 1.6
+ssao_power = 1.4
+glow_enabled = true
+glow_intensity = 0.35
+glow_bloom = 0.03
+glow_hdr_threshold = 1.3
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.04
+volumetric_fog_albedo = Color(0.75, 0.78, 0.78, 1)
+volumetric_fog_anisotropy = 0.45
+volumetric_fog_length = 10.0
+volumetric_fog_ambient_inject = 0.0
+adjustment_enabled = true
+adjustment_contrast = 1.06
+adjustment_saturation = 0.92
+
+[node name="Laboratorio" type="Node3D"]
+script = ExtResource("1_lab")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env_lab")
+
+[node name="Sala" parent="." instance=ExtResource("2_sala")]
+
+[node name="Libro" parent="." instance=ExtResource("3_libro")]
+transform = Transform3D(0.9968, 0, 0.0799, 0, 1, 0, -0.0799, 0, 0.9968, 0, 0.94, -1.95)
+
+[node name="Capullo" parent="." instance=ExtResource("4_capullo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 2.65, -0.25)
+
+[node name="Patas" parent="." instance=ExtResource("5_patas")]
+
+[node name="Cola" parent="." instance=ExtResource("6_cola")]
+
+[node name="Player" parent="." instance=ExtResource("7_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.75)
+script = ExtResource("8_jugador")
+
+[node name="Foco" type="SpotLight3D" parent="Player"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 1.56, 0.05)
+light_color = Color(1, 0.74, 0.46, 1)
+light_energy = 8.0
+light_volumetric_fog_energy = 1.0
+light_size = 0.02
+light_specular = 0.6
+shadow_enabled = true
+shadow_bias = 0.02
+shadow_normal_bias = 0.8
+shadow_blur = 1.4
+spot_range = 11.0
+spot_attenuation = 1.25
+spot_angle = 36.0
+spot_angle_attenuation = 0.38
+
+[node name="FocoHalo" type="SpotLight3D" parent="Player"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 1.56, 0.05)
+light_color = Color(0.95, 0.7, 0.45, 1)
+light_energy = 0.5
+light_volumetric_fog_energy = 0.0
+light_specular = 0.1
+spot_range = 7.0
+spot_attenuation = 1.5
+spot_angle = 65.0
+spot_angle_attenuation = 0.45
+
+[node name="Pasos" type="AudioStreamPlayer3D" parent="Player"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+bus = &"Efectos"
+unit_size = 2.0
+
+[node name="Director" type="Node" parent="."]
+script = ExtResource("9_director")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Fundido" type="ColorRect" parent="UI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="MenuPausa" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("10_menu")

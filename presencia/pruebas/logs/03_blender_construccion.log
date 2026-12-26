@@ -1,0 +1,217 @@
+Warning: No mesh data to join
+SALA objetos: 24 caras: 58227 materiales: 22
+Info: Saved as "laboratorio.blend"
+Info: Total files 48 | Changed 0 | Failed 0
+Info: Saved "laboratorio.blend"
+GUARDADO C:\Users\mario\inciso-goat-presencia\goat-presencia\Inciso_GOAT_01\modelos\laboratorio.blend
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+16:26:40 | INFO: Starting glTF 2.0 export
+16:26:40 | INFO: Extracting primitive: CajonMovil
+16:26:40 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:40 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:40 | INFO: Primitives created: 2
+16:26:40 | INFO: Extracting primitive: ColBanco-colonly
+16:26:40 | INFO: Primitives created: 1
+16:26:40 | INFO: Extracting primitive: ColCajonera-colonly
+16:26:40 | INFO: Primitives created: 1
+16:26:40 | INFO: Extracting primitive: ColCajoneraBaja-colonly
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: ColEstanteria-colonly
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: ColParedE-colonly
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: ColParedN-colonly
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: ColParedO-colonly
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: ColParedS-colonly
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: ColPrensa-colonly
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: ColPuerta-colonly
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: ColRinconNO-colonly
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: ColTuboP2-colonly
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: ColTubos-colonly
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: ColVolante-colonly
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: Lab_bombilla
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: Lab_ceramica
+16:26:41 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: Lab_corcho
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: Lab_cuerda
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: Lab_cuero
+16:26:41 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: Lab_hierro
+16:26:41 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: Lab_laton
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: Lab_liquido
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: Lab_liquido_ambar
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: Lab_madera_banco
+16:26:41 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: Lab_madera_mueble
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: Lab_negro
+16:26:41 | INFO: Primitives created: 1
+16:26:41 | INFO: Extracting primitive: Lab_papel
+16:26:41 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:42 | INFO: Primitives created: 1
+16:26:42 | INFO: Extracting primitive: Lab_pared
+16:26:42 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:42 | INFO: Primitives created: 1
+16:26:42 | INFO: Extracting primitive: Lab_plomo
+16:26:42 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:42 | INFO: Primitives created: 1
+16:26:42 | INFO: Extracting primitive: Lab_rodillo
+16:26:42 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:42 | INFO: Primitives created: 1
+16:26:42 | INFO: Extracting primitive: Lab_suelo
+16:26:42 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:43 | INFO: Primitives created: 1
+16:26:43 | INFO: Extracting primitive: Lab_techo
+16:26:43 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:43 | INFO: Primitives created: 1
+16:26:43 | INFO: Extracting primitive: Lab_tinta
+16:26:43 | INFO: Primitives created: 1
+16:26:43 | INFO: Extracting primitive: Lab_tinta_seca
+16:26:43 | INFO: Primitives created: 1
+16:26:43 | INFO: Extracting primitive: Lab_tubo
+16:26:43 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:43 | INFO: Primitives created: 1
+16:26:43 | INFO: Extracting primitive: Lab_vidrio
+16:26:43 | INFO: Primitives created: 1
+16:26:43 | INFO: Extracting primitive: RastroLibro
+16:26:43 | INFO: Primitives created: 1
+16:26:43 | INFO: Finished glTF 2.0 export in 3.0623230934143066 s
+
+EXPORTADO C:\Users\mario\inciso-goat-presencia\goat-presencia\Inciso_GOAT_01\proyecto\assets\modelos\laboratorio.glb 15213 KB
+Info: Saved as "libro_abierto.blend"
+Info: Total files 48 | Changed 0 | Failed 0
+Info: Saved "libro_abierto.blend"
+GUARDADO C:\Users\mario\inciso-goat-presencia\goat-presencia\Inciso_GOAT_01\modelos\libro_abierto.blend
+16:26:44 | INFO: Starting glTF 2.0 export
+16:26:44 | INFO: Extracting primitive: LibroAbierto
+16:26:44 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:44 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:44 | INFO: Primitives created: 3
+16:26:44 | INFO: Finished glTF 2.0 export in 0.38276052474975586 s
+
+EXPORTADO C:\Users\mario\inciso-goat-presencia\goat-presencia\Inciso_GOAT_01\proyecto\assets\modelos\libro_abierto.glb 1932 KB
+Info: Saved as "capullo.blend"
+Info: Total files 48 | Changed 0 | Failed 0
+Info: Saved "capullo.blend"
+GUARDADO C:\Users\mario\inciso-goat-presencia\goat-presencia\Inciso_GOAT_01\modelos\capullo.blend
+16:26:45 | INFO: Starting glTF 2.0 export
+16:26:45 | INFO: Extracting primitive: CapulloMalla
+16:26:45 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:45 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:45 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:45 | INFO: Primitives created: 5
+16:26:45 | INFO: Finished glTF 2.0 export in 0.5882527828216553 s
+
+EXPORTADO C:\Users\mario\inciso-goat-presencia\goat-presencia\Inciso_GOAT_01\proyecto\assets\modelos\capullo.glb 3498 KB
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Info: Saved as "patas.blend"
+Info: Total files 48 | Changed 0 | Failed 0
+Info: Saved "patas.blend"
+GUARDADO C:\Users\mario\inciso-goat-presencia\goat-presencia\Inciso_GOAT_01\modelos\patas.blend
+16:26:46 | INFO: Starting glTF 2.0 export
+16:26:46 | INFO: Extracting primitive: Coxa0
+16:26:46 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:46 | INFO: Primitives created: 1
+16:26:46 | INFO: Extracting primitive: FemurM0
+16:26:46 | INFO: Primitives created: 1
+16:26:46 | INFO: Extracting primitive: TibiaM0
+16:26:46 | INFO: Primitives created: 1
+16:26:46 | INFO: Extracting primitive: Coxa1
+16:26:46 | INFO: Primitives created: 1
+16:26:46 | INFO: Extracting primitive: FemurM1
+16:26:46 | INFO: Primitives created: 1
+16:26:46 | INFO: Extracting primitive: TibiaM1
+16:26:46 | INFO: Primitives created: 1
+16:26:46 | INFO: Extracting primitive: Coxa2
+16:26:46 | INFO: Primitives created: 1
+16:26:46 | INFO: Extracting primitive: FemurM2
+16:26:46 | INFO: Primitives created: 1
+16:26:46 | INFO: Extracting primitive: TibiaM2
+16:26:46 | INFO: Primitives created: 1
+16:26:46 | INFO: Extracting primitive: Coxa3
+16:26:46 | INFO: Primitives created: 1
+16:26:46 | INFO: Extracting primitive: FemurM3
+16:26:46 | INFO: Primitives created: 1
+16:26:46 | INFO: Extracting primitive: TibiaM3
+16:26:46 | INFO: Primitives created: 1
+16:26:46 | INFO: Extracting primitive: Caparazon
+16:26:46 | INFO: Primitives created: 1
+16:26:46 | INFO: Finished glTF 2.0 export in 0.24425148963928223 s
+
+EXPORTADO C:\Users\mario\inciso-goat-presencia\goat-presencia\Inciso_GOAT_01\proyecto\assets\modelos\patas.glb 227 KB
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Info: Saved as "cola.blend"
+Info: Total files 48 | Changed 0 | Failed 0
+Info: Saved "cola.blend"
+GUARDADO C:\Users\mario\inciso-goat-presencia\goat-presencia\Inciso_GOAT_01\modelos\cola.blend
+16:26:47 | INFO: Starting glTF 2.0 export
+16:26:47 | INFO: Extracting primitive: SegM9
+16:26:47 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:26:47 | INFO: Primitives created: 1
+16:26:47 | INFO: Extracting primitive: SegM8
+16:26:47 | INFO: Primitives created: 1
+16:26:47 | INFO: Extracting primitive: SegM7
+16:26:47 | INFO: Primitives created: 1
+16:26:47 | INFO: Extracting primitive: SegM6
+16:26:47 | INFO: Primitives created: 1
+16:26:47 | INFO: Extracting primitive: SegM5
+16:26:47 | INFO: Primitives created: 1
+16:26:47 | INFO: Extracting primitive: SegM4
+16:26:47 | INFO: Primitives created: 1
+16:26:47 | INFO: Extracting primitive: SegM3
+16:26:47 | INFO: Primitives created: 1
+16:26:47 | INFO: Extracting primitive: SegM2
+16:26:47 | INFO: Primitives created: 1
+16:26:47 | INFO: Extracting primitive: SegM1
+16:26:47 | INFO: Primitives created: 1
+16:26:47 | INFO: Extracting primitive: SegM0
+16:26:47 | INFO: Primitives created: 1
+16:26:47 | INFO: Finished glTF 2.0 export in 0.1979677677154541 s
+
+EXPORTADO C:\Users\mario\inciso-goat-presencia\goat-presencia\Inciso_GOAT_01\proyecto\assets\modelos\cola.glb 249 KB
+INCISO_CONSTRUCCION_OK
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

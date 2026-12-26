@@ -1,0 +1,17 @@
+0.9 Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+1.8 OpenGL API OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)) - Compatibility - Using Device: WebKit - WebKit WebGL
+2.7 Audio bus 'GoatEffects' already exists, skipping
+2.7 Audio bus 'GoatMusic' already exists, skipping
+2.7 Translations added, source folder: res://addons/goat/locale/
+2.9 DIRECTOR t=0.00 [INTRO] inicio { "semilla": -7777175666168098861 }
+2.9 INCISO_LAB_LISTO renderer=gl_compatibility gpu=WebKit WebGL
+EXCEPCION "Uncaught (in promise)"
+EXCEPCION "Uncaught (in promise)"
+14.7 DIRECTOR t=7.77 [INTRO] estado { "de": "INTRO", "a": "PATAS" }
+14.7 DIRECTOR t=7.79 [PATAS] sonido { "nombre": "patas", "pos": (0.9, 0.15, 2.2), "angulo_jugador": 113 }
+17.3 DIRECTOR t=10.38 [PATAS] sonido { "nombre": "madera", "pos": (-0.85, 0.8, 2.15), "angulo_jugador": 123 }
+26.2 DIRECTOR t=19.39 [PATAS] sin_giro_timeout {  }
+26.2 DIRECTOR t=19.39 [PATAS] estado { "de": "PATAS", "a": "PAPEL" }
+26.2 DIRECTOR t=19.40 [PAPEL] sonido { "nombre": "papel", "pos": (1.66, 0.1, -0.15), "angulo_jugador": 81 }
+26.2 DIRECTOR t=19.40 [PAPEL] ventana_patas { "marcador": "M_PatasPrensaA", "angulo": 80 }
+RAF_FPS 60.2
