@@ -29,6 +29,7 @@ var _vel := Vector3.ZERO
 var _bob := 0.0
 var control_externo := false              ## pruebas automáticas: no leer entradas
 var entrada_externa := Vector2.ZERO
+var captura_bloqueada := false            ## panel de estética abierto: el clic no recaptura el ratón
 
 
 func _ready():
@@ -72,7 +73,8 @@ func _input(event):
 		return
 	if get_tree().paused:
 		return
-	if event is InputEventMouseButton and event.pressed and Input.mouse_mode != Input.MOUSE_MODE_CAPTURED:
+	if event is InputEventMouseButton and event.pressed and Input.mouse_mode != Input.MOUSE_MODE_CAPTURED \
+			and not captura_bloqueada:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 		return
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:

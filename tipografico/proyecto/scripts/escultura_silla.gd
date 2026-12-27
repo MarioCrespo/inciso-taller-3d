@@ -37,6 +37,11 @@ const NEXOS := ["y", "la", "el", "una", "que", "en"]
 @export var caligrafia := "pluma"
 @export var render := "tinta"          ## tinta (multiplicativa) | recorte (opaca con recorte alfa)
 @export var semilla := 1913
+## Estilo de disposición de la variante activa (claves opcionales que sustituyen a las de DENSIDADES:
+## hueco, capas, fragmentos, halo, aire, y además giro, inclinacion, aire_radio, alto_mult, viento).
+var estilo: Dictionary = {}
+var factor_densidad := 1.0          ## multiplica líneas de escritura, trenzado y letras sueltas
+var factor_tamano := 1.0            ## multiplica el tamaño de las palabras
 
 var mm: MultiMesh
 var tinta_mi: MultiMeshInstance3D
@@ -64,7 +69,17 @@ func construir() -> void:
 	var at: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(ATLAS[caligrafia][1]))
 	_atlas_idx = at["palabras"]
 	_atlas_cols = at["columnas"]; _atlas_filas = at["filas"]
-	var d: Dictionary = DENSIDADES[densidad]
+	var d: Dictionary = (DENSIDADES[densidad] as Dictionary).duplicate(true)
+	for k in estilo:
+		d[k] = estilo[k]
+	var fdn: float = clamp(factor_densidad, 0.2, 3.0)
+	d["alto"] = float(d["alto"]) * float(d.get("alto_mult", 1.0)) * clamp(factor_tamano, 0.3, 3.0)
+	d["fd"] = fdn
+	if fdn < 1.0:
+		d["hueco"] = clamp(float(d["hueco"]) + (1.0 - fdn) * 0.45, 0.0, 0.92)
+	for k in ["fragmentos", "halo", "aire"]:
+		d[k] = int(round(float(d[k]) * fdn))
+	_viento = (d.get("viento", Vector3(0.62, 0.5, -0.28)) as Vector3).normalized()
 	var n_por := {}
 	for p in guia["piezas"]:
 		var antes := _xf.size()
@@ -169,13 +184,16 @@ func _pieza(p: Dictionary, d: Dictionary) -> void:
 		r_med += r
 	r_med /= radios.size()
 	# líneas de escritura alrededor de la pieza: separación ~2,4 alturas x
-	var k := clampi(int(round(TAU * r_med / (alto_base * 0.42))), 3, 12)
+	var fdn: float = d["fd"]
+	var k := clampi(int(round(TAU * r_med / (alto_base * 0.42) * minf(fdn, 1.6))), 2 if fdn < 0.7 else 3, 18)
+	var giro_max: float = d.get("giro", 5.0)
+	var incl: float = d.get("inclinacion", 0.3)
 	var libres: Array = p["extremos_libres"]
 	var capas: Array = d["capas"]                   # [desplazamiento radial, probabilidad, volatilidad extra]
 	for capa in capas:
 		for j in k:
 			var theta0 := TAU * (j + _rng.randf_range(-0.3, 0.3)) / k + (PI / k if capa[0] != 0.0 else 0.0)
-			var giro := _rng.randf_range(-5.0, 5.0)             # rad/m: espiral suave, como un zarcillo
+			var giro := _rng.randf_range(-giro_max, giro_max)   # rad/m: espiral suave, como un zarcillo
 			var s := _rng.randf_range(0.0, alto_base * 2.0)
 			var secuencia := _rng.randi() % lista.size()
 			while s < L:
@@ -211,8 +229,8 @@ func _pieza(p: Dictionary, d: Dictionary) -> void:
 					var dr: float = capa[0] + _rng.randf_range(-0.12, 0.14) + e * _rng.randf_range(0.6, 3.2)
 					var pos: Vector3 = pos0 + radial * ri * (1.0 + dr) + _viento * e * e * _rng.randf_range(0.0, 0.05)
 					# pequeña inclinación fuera del plano tangente y giro sobre la normal: paralaje real
-					var normal := radial.rotated(dir_linea, _rng.randf_range(-0.3, 0.3))
-					var ex := dir_linea.rotated(normal.normalized(), _rng.randf_range(-0.1, 0.1) + e * _rng.randf_range(-0.8, 0.8))
+					var normal := radial.rotated(dir_linea, _rng.randf_range(-incl, incl))
+					var ex := dir_linea.rotated(normal.normalized(), _rng.randf_range(-incl, incl) / 3.0 + e * _rng.randf_range(-0.8, 0.8))
 					var vol: float = 0.04 + 0.1 * pow(_rng.randf(), 3.0) + float(capa[2]) + e * 0.55
 					if _rng.randf() < 0.06:
 						vol += _rng.randf_range(0.3, 0.6)          # minoría que se separa claramente
@@ -229,7 +247,7 @@ func _asiento(a: Dictionary, d: Dictionary) -> void:
 	var conc: float = a["concavidad"]
 	var alto_base: float = d["alto"]
 	var lista: Array = SEMANTICA["asiento"]
-	var sep := alto_base * 0.5
+	var sep: float = alto_base * 0.5 / clampf(float(d["fd"]), 0.4, 2.5)
 	for familia in 2:
 		# familia 0: líneas de izquierda a derecha (v constante); familia 1: de delante atrás (u constante)
 		var lado := E[0].distance_to(E[3]) if familia == 0 else E[0].distance_to(E[1])
@@ -330,11 +348,14 @@ func _aire(d: Dictionary) -> void:
 	var lateral := _viento.cross(Vector3.UP).normalized()
 	for i in n:
 		var a := _rng.randf()
-		var dist := 0.12 + pow(a, 1.6) * 2.2
+		var dist := 0.12 + pow(a, 1.6) * float(d.get("aire_radio", 2.2))
 		var ang := _rng.randf() * TAU
 		var pos := Vector3(cos(ang) * dist, 0.0, sin(ang) * dist * 0.8)
 		pos += Vector3(_viento.x, 0, _viento.z) * dist * 0.5                  # deriva hacia sotavento
 		pos.y = clamp(0.5 + _rng.randfn(0.35, 0.45) + pos.dot(_viento) * 0.25, 0.04, 2.3)
+		if d.get("aire_subida", false):
+			# columna que asciende desde la silla: más letras arriba y más cerca del eje
+			pos = Vector3(pos.x * 0.45, 0.35 + pow(_rng.randf(), 0.8) * 2.1, pos.z * 0.45)
 		pos += Vector3(0.0, 0.0, 0.02)
 		var palabra := _fragmento_letra() if _rng.randf() < 0.85 else _palabra(SEMANTICA["halo"])
 		var celda := _celda(palabra)

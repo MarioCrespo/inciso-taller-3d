@@ -22,7 +22,7 @@ func iniciar(p_esc: Node3D, p_args: Dictionary) -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	await get_tree().process_frame
 	if args.has("captura"):
-		esc.escultura.exportar_registro(raiz_ev.path_join("logs/registro_palabras_%s.tsv" % esc.escultura.densidad))
+		esc.escultura.exportar_registro(raiz_ev.path_join("logs/registro_palabras_%s_%s.tsv" % [Estilos.VARIANTES[esc.variante]["clave"], esc.escultura.densidad]))
 		await _capturas(args.get("dir", raiz_ev.path_join("capturas")), "")
 	elif args.has("comparativa"):
 		await _comparativa()
@@ -32,6 +32,8 @@ func iniciar(p_esc: Node3D, p_args: Dictionary) -> void:
 		await _benchmark()
 	elif args.has("prueba_controles"):
 		await _controles()
+	elif args.has("variantes"):
+		await _variantes()
 	get_tree().quit()
 
 
@@ -117,26 +119,20 @@ func _clip() -> void:
 	DirAccess.make_dir_recursive_absolute(dir)
 	Engine.max_fps = 0
 	var fps := 15.0
-	var quieto := 24.0
-	var recorrido := 9.0
+	var quieto := float(args.get("quieto", 24.0))
+	var recorrido := float(args.get("recorrido", 9.0))
 	_poner(Vector3(0.9, 1.5, 1.9), Vector3(0.0, 0.55, 0.0))
 	await _esperar(10)
 	var n := int((quieto + recorrido) * fps)
-	var t_ini: float = esc._t_anim
 	esc.set_process(false)        # reloj controlado: 1/15 s de animación por fotograma
 	for i in n:
 		var t := i / fps
-		esc._t_anim = t_ini + t
+		esc.avanzar_reloj(1.0 / fps)   # también la cercanía, como en el juego
 		if t > quieto:
 			var u := (t - quieto) / recorrido
 			var ang: float = lerp(0.44, 0.44 + 1.6, u * u * (3.0 - 2.0 * u))
 			var r: float = lerp(2.1, 1.25, u)
 			_poner(Vector3(sin(ang) * r, 1.5 - u * 0.15, cos(ang) * r), Vector3(0.0, 0.5, 0.0))
-		# la cercanía sigue al jugador como en el juego
-		var d := Vector2(jug.global_position.x, jug.global_position.z).length()
-		esc.cercania += ((1.0 - smoothstep(0.9, 2.3, d)) - esc.cercania) * (1.0 - exp(-(1.0 / fps) / 1.3))
-		esc.escultura.parametro("tiempo_anim", esc._t_anim)
-		esc.escultura.parametro("cercania", esc.cercania)
 		await _esperar(2)
 		await RenderingServer.frame_post_draw
 		get_viewport().get_texture().get_image().save_png(dir.path_join("f_%04d.png" % i))
@@ -252,6 +248,131 @@ func _controles() -> void:
 	r["ok"] = fallos.is_empty()
 	print("CONTROLES ", JSON.stringify(r))
 	_json(raiz_ev.path_join("logs/prueba_controles.json"), r)
+
+
+## Variantes × paletas: cambio por teclas simuladas sin mover la cámara, capturas de las 15 combinaciones,
+## tiras temporales (0, 4 y 8 s) por variante, FPS por variante y guardado/carga de favoritos.
+func _tecla(codigo: Key) -> void:
+	for pulsada in [true, false]:
+		var ev := InputEventKey.new()
+		ev.physical_keycode = codigo
+		ev.keycode = codigo
+		ev.pressed = pulsada
+		Input.parse_input_event(ev)
+		await get_tree().process_frame
+	await _esperar(3)
+
+
+func _variantes() -> void:
+	var dir: String = args.get("dir", raiz_ev.path_join("variantes"))
+	DirAccess.make_dir_recursive_absolute(dir)
+	var r := {"combinaciones": [], "teclas": {}, "fallos": []}
+	_poner(Vector3(1.25, 1.5, 1.75), Vector3(0.0, 0.52, 0.0))
+	await _esperar(10)
+	var t_ref: Transform3D = jug.camera.global_transform
+	# 1) teclas: 1..4, 0, P, F2 -> variante/paleta esperadas y cámara intacta
+	for paso in [[KEY_1, 1, 0], [KEY_2, 2, 0], [KEY_3, 3, 0], [KEY_4, 4, 0], [KEY_0, 0, 0], [KEY_P, 0, 1], [KEY_F3, 0, 2], [KEY_F1, 0, 0]]:
+		await _tecla(paso[0])
+		var ok: bool = esc.variante == paso[1] and esc.paleta == paso[2]
+		var cam_ok: bool = jug.camera.global_transform.is_equal_approx(t_ref)
+		r["teclas"][OS.get_keycode_string(paso[0])] = {"variante": esc.variante, "paleta": esc.paleta, "ok": ok,
+			"camara_intacta": cam_ok, "ms_reconstruccion": esc.ms_ultima_reconstruccion}
+		if not ok or not cam_ok:
+			r["fallos"].append("tecla_" + OS.get_keycode_string(paso[0]))
+	# 2) las 15 combinaciones desde la misma cámara (el reloj avanza 6 s entre cambios, a paso fijo)
+	esc.set_process(false)
+	for v in Estilos.VARIANTES.size():
+		for p in Estilos.PALETAS.size():
+			esc.cambiar_variante(v)
+			esc.cambiar_paleta(p)
+			for i in 90:
+				esc.avanzar_reloj(1.0 / 15.0)
+			await _esperar(4)
+			var nombre := "v%d_%s__p%d_%s" % [v, Estilos.VARIANTES[v]["clave"], p, Estilos.PALETAS[p]["clave"]]
+			var g := await _guardar(dir.path_join(nombre + ".png"))
+			g["instancias"] = esc.escultura.info["instancias"]
+			g["camara_intacta"] = jug.camera.global_transform.is_equal_approx(t_ref)
+			r["combinaciones"].append(g)
+			if not g["camara_intacta"]:
+				r["fallos"].append("camara_" + nombre)
+	# 3) tiras temporales en sepia (t, t+4 s, t+8 s) para ver el movimiento de cada variante
+	esc.cambiar_paleta(0)
+	for v in Estilos.VARIANTES.size():
+		esc.cambiar_variante(v)
+		for k in 3:
+			await _esperar(3)
+			await _guardar(dir.path_join("tira_v%d_%s__t%02d.png" % [v, Estilos.VARIANTES[v]["clave"], k * 4]))
+			for i in 60:
+				esc.avanzar_reloj(1.0 / 15.0)
+	# 4) controles libres: cada uno cambia lo que debe
+	esc.cambiar_variante(0)
+	var antes: int = esc.escultura.info["instancias"]
+	esc.ajustar("densidad", 2.0)
+	esc.reconstruir()
+	r["densidad_x2_instancias"] = [antes, esc.escultura.info["instancias"]]
+	esc.ajustar("densidad", 1.0)
+	esc.ajustar("tamano", 1.6)
+	esc.reconstruir()
+	r["tamano_x1_6_alto_m"] = esc.escultura.info["alto_palabra_m"]
+	esc.ajustar("tamano", 1.0)
+	esc.ajustar("transparencia", 0.5)
+	r["transparencia_0_5_opacidad"] = esc.escultura.mat_tinta.get_shader_parameter("opacidad")
+	esc.ajustar("transparencia", 0.0)
+	esc.reconstruir()
+	# 5) favoritos: guardar (F5), cambiar y recuperar (F6)
+	esc.favoritos.clear()
+	esc.cambiar_variante(2); esc.cambiar_paleta(2)
+	esc.ajustar("transparencia", 0.33)
+	await _tecla(KEY_F5)
+	esc.cambiar_variante(1); esc.cambiar_paleta(1)
+	await _tecla(KEY_F6)
+	r["favorito_recuperado"] = {"variante": esc.variante, "paleta": esc.paleta,
+		"transparencia": esc.ajustes[esc.variante]["transparencia"], "lista": esc.favoritos.size()}
+	if not (esc.variante == 2 and esc.paleta == 2 and is_equal_approx(esc.ajustes[2]["transparencia"], 0.33)):
+		r["fallos"].append("favoritos")
+	var cf := ConfigFile.new()
+	r["favorito_en_disco"] = cf.load(esc.ruta_config) == OK and (cf.get_value("favoritos", "lista", []) as Array).size() == 1
+	# panel de estética abierto (sin pausa)
+	esc.alternar_panel()
+	await _esperar(6)
+	await _guardar(dir.path_join("panel_estetica.png"))
+	r["panel_sin_pausa"] = esc.panel.visible and not get_tree().paused
+	esc.alternar_panel()
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	# 6) FPS por variante (12 s de órbita cada una, vsync desactivado, paleta sepia)
+	esc.set_process(true)
+	esc.cambiar_paleta(0)
+	DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_DISABLED)
+	Engine.max_fps = 0
+	r["fps"] = {}
+	for v in Estilos.VARIANTES.size():
+		esc.cambiar_variante(v)
+		await _esperar(20)
+		var tiempos := PackedFloat32Array()
+		var t := 0.0
+		var ultimo := Time.get_ticks_usec()
+		while t < 12.0:
+			var ang := t / 12.0 * TAU
+			_poner(Vector3(sin(ang) * 1.9, 1.55, cos(ang) * 1.9), Vector3(0.0, 0.5, 0.0))
+			await get_tree().process_frame
+			var ahora := Time.get_ticks_usec()
+			var dt := (ahora - ultimo) / 1e6
+			ultimo = ahora
+			t += dt
+			tiempos.append(dt)
+		var orden := tiempos.duplicate(); orden.sort()
+		var media := 0.0
+		for x in tiempos:
+			media += x
+		media /= tiempos.size()
+		r["fps"][Estilos.VARIANTES[v]["clave"]] = {"instancias": esc.escultura.info["instancias"],
+			"fps_medio": snapped(1.0 / media, 0.1), "fps_1pc_bajo": snapped(1.0 / orden[int(orden.size() * 0.99)], 0.1),
+			"ms_reconstruccion": esc.ms_ultima_reconstruccion}
+	r["renderer"] = Utilidades.renderer()
+	r["gpu"] = RenderingServer.get_video_adapter_name()
+	r["ok"] = (r["fallos"] as Array).is_empty()
+	print("VARIANTES ", JSON.stringify({"ok": r["ok"], "fallos": r["fallos"], "fps": r["fps"]}))
+	_json(raiz_ev.path_join("logs/prueba_variantes_%s.json" % Utilidades.renderer()), r)
 
 
 func _json(ruta: String, datos) -> void:

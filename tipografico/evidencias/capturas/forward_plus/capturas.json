@@ -4,7 +4,7 @@
     "caligrafia": "pluma",
     "densidad": "baja",
     "instancias": 1069,
-    "ms_construccion": 446,
+    "ms_construccion": 161,
     "por_componente": {
       "aire": 260,
       "asiento": 78,
@@ -15,29 +15,30 @@
       "respaldo": 258,
       "travesaño": 73
     },
-    "render": "tinta"
+    "render": "tinta",
+    "variante": "original"
   },
   "gpu": "AMD Radeon(TM) Graphics",
   "renderer": "forward_plus",
   "vistas": [
     {
       "archivo": "01_frontal_3m.png",
-      "fraccion_tinta": 0.0049,
+      "fraccion_tinta": 0.0048,
       "vista": "01_frontal_3m"
     },
     {
       "archivo": "02_tres_cuartos.png",
-      "fraccion_tinta": 0.0058,
+      "fraccion_tinta": 0.006,
       "vista": "02_tres_cuartos"
     },
     {
       "archivo": "03_lateral.png",
-      "fraccion_tinta": 0.0065,
+      "fraccion_tinta": 0.0067,
       "vista": "03_lateral"
     },
     {
       "archivo": "04_trasera.png",
-      "fraccion_tinta": 0.0076,
+      "fraccion_tinta": 0.0075,
       "vista": "04_trasera"
     },
     {
@@ -47,17 +48,17 @@
     },
     {
       "archivo": "06_cercana_respaldo.png",
-      "fraccion_tinta": 0.0243,
+      "fraccion_tinta": 0.0248,
       "vista": "06_cercana_respaldo"
     },
     {
       "archivo": "07_lejos_4m.png",
-      "fraccion_tinta": 0.0026,
+      "fraccion_tinta": 0.0028,
       "vista": "07_lejos_4m"
     },
     {
       "archivo": "08_baja_patas.png",
-      "fraccion_tinta": 0.022,
+      "fraccion_tinta": 0.0222,
       "vista": "08_baja_patas"
     }
   ]

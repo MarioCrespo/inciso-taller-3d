@@ -1,0 +1,202 @@
+{
+  "combinaciones": [
+    {
+      "archivo": "v0_original__p0_sepia.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.0184,
+      "instancias": 1069
+    },
+    {
+      "archivo": "v0_original__p1_negro.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.0177,
+      "instancias": 1069
+    },
+    {
+      "archivo": "v0_original__p2_azul.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.016,
+      "instancias": 1069
+    },
+    {
+      "archivo": "v1_caligrafica__p0_sepia.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.0211,
+      "instancias": 579
+    },
+    {
+      "archivo": "v1_caligrafica__p1_negro.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.0215,
+      "instancias": 579
+    },
+    {
+      "archivo": "v1_caligrafica__p2_azul.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.0195,
+      "instancias": 579
+    },
+    {
+      "archivo": "v2_eterea__p0_sepia.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.0078,
+      "instancias": 1569
+    },
+    {
+      "archivo": "v2_eterea__p1_negro.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.0084,
+      "instancias": 1569
+    },
+    {
+      "archivo": "v2_eterea__p2_azul.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.0063,
+      "instancias": 1569
+    },
+    {
+      "archivo": "v3_evaporacion__p0_sepia.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.0148,
+      "instancias": 1372
+    },
+    {
+      "archivo": "v3_evaporacion__p1_negro.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.0156,
+      "instancias": 1372
+    },
+    {
+      "archivo": "v3_evaporacion__p2_azul.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.0123,
+      "instancias": 1372
+    },
+    {
+      "archivo": "v4_reconstruccion__p0_sepia.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.0185,
+      "instancias": 1161
+    },
+    {
+      "archivo": "v4_reconstruccion__p1_negro.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.0189,
+      "instancias": 1161
+    },
+    {
+      "archivo": "v4_reconstruccion__p2_azul.png",
+      "camara_intacta": true,
+      "fraccion_tinta": 0.0163,
+      "instancias": 1161
+    }
+  ],
+  "densidad_x2_instancias": [
+    1069,
+    1897
+  ],
+  "fallos": [],
+  "favorito_en_disco": true,
+  "favorito_recuperado": {
+    "lista": 1,
+    "paleta": 2,
+    "transparencia": 0.33,
+    "variante": 2
+  },
+  "fps": {
+    "caligrafica": {
+      "fps_1pc_bajo": 161.2,
+      "fps_medio": 242.3,
+      "instancias": 579,
+      "ms_reconstruccion": 34
+    },
+    "eterea": {
+      "fps_1pc_bajo": 158.3,
+      "fps_medio": 223.1,
+      "instancias": 1569,
+      "ms_reconstruccion": 28
+    },
+    "evaporacion": {
+      "fps_1pc_bajo": 150,
+      "fps_medio": 220,
+      "instancias": 1372,
+      "ms_reconstruccion": 26
+    },
+    "original": {
+      "fps_1pc_bajo": 158.1,
+      "fps_medio": 215.5,
+      "instancias": 1069,
+      "ms_reconstruccion": 30
+    },
+    "reconstruccion": {
+      "fps_1pc_bajo": 155.8,
+      "fps_medio": 221.3,
+      "instancias": 1161,
+      "ms_reconstruccion": 32
+    }
+  },
+  "gpu": "AMD Radeon(TM) Graphics",
+  "ok": true,
+  "panel_sin_pausa": true,
+  "renderer": "gl_compatibility",
+  "tamano_x1_6_alto_m": 0.072,
+  "teclas": {
+    "0": {
+      "camara_intacta": true,
+      "ms_reconstruccion": 31,
+      "ok": true,
+      "paleta": 0,
+      "variante": 0
+    },
+    "1": {
+      "camara_intacta": true,
+      "ms_reconstruccion": 25,
+      "ok": true,
+      "paleta": 0,
+      "variante": 1
+    },
+    "2": {
+      "camara_intacta": true,
+      "ms_reconstruccion": 33,
+      "ok": true,
+      "paleta": 0,
+      "variante": 2
+    },
+    "3": {
+      "camara_intacta": true,
+      "ms_reconstruccion": 27,
+      "ok": true,
+      "paleta": 0,
+      "variante": 3
+    },
+    "4": {
+      "camara_intacta": true,
+      "ms_reconstruccion": 22,
+      "ok": true,
+      "paleta": 0,
+      "variante": 4
+    },
+    "F1": {
+      "camara_intacta": true,
+      "ms_reconstruccion": 31,
+      "ok": true,
+      "paleta": 0,
+      "variante": 0
+    },
+    "F3": {
+      "camara_intacta": true,
+      "ms_reconstruccion": 31,
+      "ok": true,
+      "paleta": 2,
+      "variante": 0
+    },
+    "P": {
+      "camara_intacta": true,
+      "ms_reconstruccion": 31,
+      "ok": true,
+      "paleta": 1,
+      "variante": 0
+    }
+  },
+  "transparencia_0_5_opacidad": 0.5
+}

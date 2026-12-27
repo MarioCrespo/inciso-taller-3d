@@ -15,14 +15,64 @@ Fase 1: solo la silla. No incluye habitaciones, chica, puzles, monstruo ni sonid
 | Mirar | ratón (clic para capturar el cursor) | stick derecho |
 | Andar | WASD o flechas | stick izquierdo |
 | Pausa y ajustes, libera el cursor | Esc | Start/Back |
+| Variante visual | 0 (original), 1, 2, 3, 4 | cruceta ← → |
+| Paleta | P (siguiente), F1 / F2 / F3 (directa) | cruceta ↑ ↓ |
+| Panel de estética (sin pausa) | Tab | — |
+| Guardar favorito / siguiente favorito | F5 / F6 | — |
 
 Se mueve libremente desde el principio. No hay cuerpo, manos ni linterna. La silla tiene una colisión
 invisible y simple, y el recinto tiene un límite circular invisible de 9 m.
 
+## Variantes y paletas
+Al cambiar de variante o de paleta no se reinicia nada y la cámara no se mueve. Durante 2,6 s aparece
+abajo a la izquierda el nombre de la combinación, y luego se desvanece.
+
+| Tecla | Variante | Qué hace |
+|---|---|---|
+| 0 | Prototipo original | La versión anterior, sin cambios. |
+| 1 | Caligráfica | Líneas rectas y seguidas a lo largo de cada pieza, trazo más grueso, silueta reforzada (más tinta en las palabras vistas de canto), casi quieta. |
+| 2 | Etérea | Capas abiertas y separadas, trazo fino y pálido (30 % de transparencia), respiración lenta de toda la silla, muchas letras en el aire. |
+| 3 | En evaporación | La parte alta se deshace hacia arriba (la volatilidad crece con la altura) en una columna de letras que suben; la regeneración es lenta y la base permanece. |
+| 4 | Reconstrucción lenta | Las palabras se disuelven en su sitio y vuelven desde lejos, frenando al llegar. Las letras sueltas del aire viajan hacia la silla y se posan. |
+
+Paletas, combinables con cualquier variante (15 combinaciones; 12 con las cuatro variantes nuevas):
+- **Sepia sobre marfil**
+- **Negro sobre blanco**
+- **Azul sobre blanco**
+
+La paleta cambia el fondo, el suelo, la tinta, las juntas y el tono de la sombra.
+
+### Panel de estética (Tab)
+La silla sigue animándose mientras ajustas. El ratón queda libre y, mientras el panel está abierto,
+la cámara no gira con él. Puedes seguir andando con WASD.
+
+Cada variante guarda sus propios valores:
+
+| Control | Rango | Efecto |
+|---|---|---|
+| Densidad de palabras | 0,3–2,5 | Número de líneas de escritura por pieza, trenzado del asiento y letras sueltas. Por debajo de 1 abre más huecos. Reconstruye en unos 30–40 ms. |
+| Tamaño de las palabras | 0,5–2,0 | Tamaño de la letra. También reconstruye. |
+| Transparencia | 0–0,9 | Aclara la tinta. |
+| Velocidad de dispersión | 0–3 | Rapidez con que las palabras se separan y se alejan, y velocidad de los fragmentos en el aire. |
+| Velocidad de regeneración | 0,1–3 | Rapidez con que vuelven a su sitio. |
+| Cantidad de desprendimiento | 0–2 | Cuántas palabras participan y cuánto se alejan. Es el mismo control que «Desprendimiento de letras» del menú de pausa. |
+
+Botones del panel:
+- **Restablecer esta variante**: vuelve a sus valores iniciales.
+- **Guardar como favorito** (F5): guarda variante, paleta, los seis controles, densidad base, caligrafía y técnica.
+- **Cargar** / **Borrar**: actúan sobre el favorito elegido en la lista. F6 recorre los favoritos.
+
+Todo se guarda en `user://tipografico_estetica.cfg` (en Windows, `%APPDATA%\Godot\app_userdata\Inciso - Silla tipografica\`).
+Al volver a abrir la demo, recupera la última combinación y los ajustes de cada variante.
+Con `--sin_memoria` arranca desde los valores iniciales.
+
+Nota: mover los controles de velocidad mientras miras puede hacer que algunas palabras salten de fase
+durante ese instante. El ciclo depende de la duración; no es un fallo de la silla.
+
 ## Ajustes (menú de pausa)
 - Sensibilidad del ratón y del mando, suavizado, zona muerta, invertir el eje Y y pantalla completa.
   Se guardan en `user://tipografico.cfg`.
-- **Desprendimiento de letras** (0–2): intensidad global de la animación. 0 deja solo la estructura con una microoscilación.
+- **Desprendimiento de letras** (0–2): intensidad de la animación de la variante activa. 0 deja solo la estructura con una microoscilación.
 - **Animación en pausa**: congela el reloj de la animación.
 - **Densidad**:
   - `baja`: ≈1070 palabras. Es la versión artística elegida: porosa y con palabras legibles de cerca.
@@ -40,6 +90,7 @@ Argumentos de línea de comandos (van después de `--`):
 - `--caligrafia=pluma|fuente`
 - `--render=tinta|recorte`
 - `--intensidad=1.0`
+- `--variante=0..4`, `--paleta=0..2`, `--sin_memoria`
 - `--ventana`
 
 ## Cómo está hecho
@@ -74,6 +125,7 @@ Argumentos de línea de comandos (van después de `--`):
 6. **Suelo**: del mismo color que el fondo, sin horizonte. Solo se ven la sombra difusa de la escritura y unas juntas discontinuas que se apagan con la distancia.
 
 ## Ajuste fino
+- Variantes y paletas: `scripts/estilos.gd` (disposición, uniforms y valores iniciales de cada variante; colores sRGB de cada paleta).
 - Colores y tinta: uniforms de `shaders/palabras_comun.gdshaderinc` (`tinta`, `grosor`, `modelado_luz`, `periodo_min/max`, `oscilacion`) y de `shaders/suelo.gdshader`.
 - Densidad y tamaño de letra: tabla `DENSIDADES` de `scripts/escultura_silla.gd`. `alto` es la altura de la celda; la altura x de la letra es ≈ alto/2,9.
 - Luz y sombra: nodo `Sol` en `scenes/silla.tscn` (`shadow_blur`) y su dirección en `scripts/escena.gd`.
@@ -92,6 +144,8 @@ Godot_v4.3-stable_win64_console.exe --path tipografico/proyecto -- --comparativa
 Godot_v4.3-stable_win64_console.exe --path tipografico/proyecto -- --clip --dir=<carpeta>   (495 fotogramas a 15 fps)
 Godot_v4.3-stable_win64_console.exe --path tipografico/proyecto -- --benchmark         (añadir --rendering-method gl_compatibility para Compatibility)
 Godot_v4.3-stable_win64_console.exe --path tipografico/proyecto -- --prueba_controles
+Godot_v4.3-stable_win64_console.exe --path tipografico/proyecto -- --variantes          (teclas, cámara fija, 15 combinaciones, tiras temporales, favoritos, FPS)
+Godot_v4.3-stable_win64_console.exe --path tipografico/proyecto -- --clip --variante=3 --quieto=14 --recorrido=6 --dir=<carpeta>
 ```
 Para montar el clip: `herramientas/montar_clip.py`. Para las hojas de contacto: `herramientas/hoja_comparativa.py`.
 

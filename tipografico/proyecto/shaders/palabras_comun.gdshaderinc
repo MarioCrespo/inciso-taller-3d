@@ -32,6 +32,18 @@ uniform float oscilacion = 0.0016;          // m de microoscilación
 uniform float fundido_lejano_ini = 7.0;
 uniform float fundido_lejano_fin = 14.0;
 
+// --- estilo (variantes visuales; los valores por defecto reproducen el prototipo original) ---
+uniform float opacidad = 1.0;               // 1 - transparencia
+uniform int modo_ciclo = 0;                 // 0 = dispersión (se va y reaparece), 1 = reconstrucción (vuelve desde lejos)
+uniform vec4 fracciones = vec4(0.46, 0.34, 0.07, 0.13);   // adherida, dispersión, ausente, regeneración (del periodo)
+uniform float vel_dispersion = 1.0;         // >1: se separan y alejan más deprisa
+uniform float vel_regeneracion = 1.0;       // >1: vuelven antes a su sitio
+uniform float distancia_deriva = 1.0;       // escala del recorrido de las palabras sueltas
+uniform float evaporacion = 0.0;            // volatilidad añadida que crece con la altura
+uniform float respiracion = 0.0;            // m: vaivén lento y amplio de toda la escultura
+uniform float realce_contorno = 0.0;        // tinta extra en la silueta (palabras vistas de canto)
+uniform float tiempo_frag = 0.0;            // reloj de los fragmentos (avanza con vel_dispersion, en CPU)
+
 varying vec2 v_luv;
 varying vec4 v_celda;
 varying float v_tinta;
@@ -61,43 +73,70 @@ void palabra_vertex(inout vec3 vertex, vec2 uv, mat4 model, vec4 c, vec3 cam, ou
 	// microoscilación: milímetros, fases no sincronizadas
 	vec3 desp = normal * oscilacion * sin(t * (0.55 + 0.5 * h1(semilla + 3.1)) + semilla * 61.0);
 	desp += normalize(viento) * oscilacion * 0.6 * sin(t * (0.37 + 0.3 * h1(semilla + 7.7)) + semilla * 23.0);
+	// respiración: onda lenta que recorre la silla de abajo arriba
+	desp += normal * respiracion * sin(t * 0.42 - base.y * 4.0 + h1(semilla + 2.2) * 0.8);
 
 	float alfa = 1.0;
 	float periodo = mix(periodo_min, periodo_max, h1(semilla + 1.3));
-	float ph = fract(t / periodo + h1(semilla + 9.9));
-	float distancia = mix(0.22, 0.85, h1(semilla + 4.4));
+	float distancia = mix(0.22, 0.85, h1(semilla + 4.4)) * distancia_deriva;
 	vec3 v = normalize(viento + vec3(h1(semilla + 5.0) - 0.5, h1(semilla + 6.0) - 0.4, h1(semilla + 8.0) - 0.5) * 0.7);
 	vec3 eje_giro = normalize(vec3(h1(semilla + 11.0) - 0.5, h1(semilla + 12.0) - 0.5, h1(semilla + 13.0) - 0.5));
 	float giro_max = (h1(semilla + 14.0) - 0.5) * 3.2;
 
 	if (fragmento) {
-		// fragmento que emana de la escultura y se pierde en el aire
-		float u = ph;
+		// fragmento que emana de la escultura y se pierde en el aire (en reconstrucción: llega y se posa)
+		float ph = fract(tiempo_frag / periodo + h1(semilla + 9.9));
+		float u = modo_ciclo == 1 ? 1.0 - ph : ph;
 		float e = u * u * (3.0 - 2.0 * u) * 0.35 + u * 0.65;
-		float d = mix(0.5, 1.5, h1(semilla + 4.4));
+		float d = mix(0.5, 1.5, h1(semilla + 4.4)) * distancia_deriva;
 		vec3 ruido = vec3(sin(u * 6.2831 * 1.3 + semilla * 40.0), sin(u * 6.2831 * 0.9 + semilla * 17.0),
 				sin(u * 6.2831 * 1.1 + semilla * 29.0)) * 0.07 * u;
 		desp += v * d * e + ruido;
 		rel = rotar(rel, eje_giro, giro_max * u);
 		alfa = smoothstep(0.0, 0.12, u) * (1.0 - smoothstep(0.45, 1.0, u));
 	} else {
-		float vef = clamp(vol * intensidad * (1.0 + cercania * ganancia_cercania), 0.0, 1.0);
+		float evap = evaporacion * smoothstep(0.2, 1.05, base.y) * (0.5 + h1(semilla + 21.0));
+		float vef = clamp(vol * intensidad * (1.0 + cercania * ganancia_cercania) + evap * intensidad, 0.0, 1.0);
 		if (vef > 0.001) {
-			// ciclo: adherida -> se separa y deriva perdiendo tinta -> ausente -> reaparece en su sitio
-			const float A = 0.46;
-			const float B = 0.80;
-			const float C = 0.87;
-			if (ph >= A && ph < B) {
-				float u = (ph - A) / (B - A);
-				float e = u * u * (3.0 - 2.0 * u);
-				vec3 ruido = vec3(sin(u * 5.0 + semilla * 40.0), sin(u * 4.1 + semilla * 17.0), sin(u * 3.3 + semilla * 29.0)) * 0.05 * u;
-				desp += (v * distancia * e + ruido) * vef;
-				rel = rotar(rel, eje_giro, giro_max * e * vef);
-				alfa = 1.0 - smoothstep(0.25, 1.0, u) * vef;
-			} else if (ph >= B && ph < C) {
-				alfa = 1.0 - vef;
-			} else if (ph >= C) {
-				alfa = 1.0 - vef * (1.0 - smoothstep(C, 1.0, ph));
+			// duraciones en segundos: adherida, dispersión, ausente, regeneración
+			float fa = fracciones.x * periodo;
+			float fd = fracciones.y * periodo / max(vel_dispersion, 0.05);
+			float fu = fracciones.z * periodo;
+			float fr = fracciones.w * periodo / max(vel_regeneracion, 0.05);
+			float T = fa + fd + fu + fr;
+			float tt = fract(t / T + h1(semilla + 9.9)) * T;
+			if (modo_ciclo == 0) {
+				// adherida -> se separa y deriva perdiendo tinta -> ausente -> reaparece en su sitio
+				if (tt >= fa && tt < fa + fd) {
+					float u = (tt - fa) / fd;
+					float e = u * u * (3.0 - 2.0 * u);
+					vec3 ruido = vec3(sin(u * 5.0 + semilla * 40.0), sin(u * 4.1 + semilla * 17.0), sin(u * 3.3 + semilla * 29.0)) * 0.05 * u;
+					desp += (v * distancia * e + ruido) * vef;
+					rel = rotar(rel, eje_giro, giro_max * e * vef);
+					alfa = 1.0 - smoothstep(0.25, 1.0, u) * vef;
+				} else if (tt >= fa + fd && tt < fa + fd + fu) {
+					alfa = 1.0 - vef;
+				} else if (tt >= fa + fd + fu) {
+					float u = (tt - fa - fd - fu) / fr;
+					alfa = 1.0 - vef * (1.0 - smoothstep(0.0, 1.0, u));
+				}
+			} else {
+				// reconstrucción: se disuelve en su sitio -> ausente -> reaparece lejos y vuelve despacio
+				if (tt >= fa && tt < fa + fd) {
+					float u = (tt - fa) / fd;
+					desp += v * 0.03 * u * vef;
+					alfa = 1.0 - smoothstep(0.0, 1.0, u) * vef;
+				} else if (tt >= fa + fd && tt < fa + fd + fu) {
+					alfa = 1.0 - vef;
+				} else if (tt >= fa + fd + fu) {
+					float u = (tt - fa - fd - fu) / fr;
+					float e = 1.0 - pow(1.0 - u, 3.0);          // llega frenando
+					float k = 1.0 - e;
+					vec3 ruido = vec3(sin(u * 4.0 + semilla * 40.0), sin(u * 3.1 + semilla * 17.0), sin(u * 3.7 + semilla * 29.0)) * 0.06 * k;
+					desp += (v * distancia * 1.6 * k + ruido) * vef;
+					rel = rotar(rel, eje_giro, giro_max * k * vef);
+					alfa = 1.0 - vef * (1.0 - smoothstep(0.0, 0.35, u));
+				}
 			}
 		}
 	}
@@ -109,7 +148,9 @@ void palabra_vertex(inout vec3 vertex, vec2 uv, mat4 model, vec4 c, vec3 cam, ou
 	float mod_luz = 1.0 - modelado_luz * luz * lado;
 	float dcam = length(base - cam);
 	float lejos = 1.0 - smoothstep(fundido_lejano_ini, fundido_lejano_fin, dcam);
-	o_tinta = c.a * alfa * mod_luz * lejos * densidad_tinta;
+	float canto = 1.0 - abs(dot(normal, (cam - base) / max(dcam, 1e-4)));
+	float realce = 1.0 + realce_contorno * canto * canto;
+	o_tinta = c.a * alfa * mod_luz * lejos * densidad_tinta * opacidad * realce;
 }
 
 float palabra_cobertura(bool frente, vec2 p_luv, vec4 p_celda) {

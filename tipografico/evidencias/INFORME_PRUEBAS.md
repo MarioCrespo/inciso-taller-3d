@@ -116,3 +116,50 @@ Guía de Blender: `capturas/blender_guia_*.png`.
 - El trenzado del asiento sigue siendo denso de cerca. Podría abrirse hacia el centro.
 - El giro de los fragmentos que flotan puede dejar algunos inclinados o de canto. No están en espejo, pero conviene revisarlo en movimiento.
 - Quedan por comprobar el mando y una partida a mano con una persona.
+
+---
+
+# Iteración 2: variantes visuales y paletas (27/12/2026)
+
+## Qué se añadió
+- **Cuatro variantes**, además del prototipo original sin cambios:
+  - Tecla 0: prototipo original.
+  - Tecla 1: caligráfica.
+  - Tecla 2: etérea.
+  - Tecla 3: en evaporación.
+  - Tecla 4: reconstrucción lenta.
+- **Tres paletas**, independientes de las variantes: sepia sobre marfil, negro sobre blanco y azul sobre blanco. Se cambian con P o con F1, F2 y F3.
+- **Panel de estética** (Tab), que no pausa la escena. Tiene seis controles por variante: densidad, tamaño, transparencia, velocidad de dispersión, velocidad de regeneración y cantidad de desprendimiento.
+- **Favoritos**: F5 guarda el estado actual y F6 recorre los guardados. También se guardan automáticamente la última combinación y los ajustes de cada variante.
+- Detalle de cada variante en `proyecto/LEEME_TIPOGRAFICO.md`. Las definiciones están en `proyecto/scripts/estilos.gd`.
+- Con los valores por defecto, el original se mantiene idéntico: 1069 palabras con la misma semilla, y el mismo ciclo.
+
+## Prueba automática (`--variantes`): `logs/prueba_variantes_forward_plus.json` y `logs/prueba_variantes_gl_compatibility.json`
+- **Teclas simuladas** 1, 2, 3, 4, 0, P, F3 y F1:
+  - Cada tecla deja la variante o la paleta esperada.
+  - **La transformación de la cámara queda idéntica** tras cada cambio.
+  - La escena no se reinicia. La reconstrucción tarda 23–40 ms, un pequeño tirón al pulsar.
+- **15 combinaciones** capturadas desde la misma cámara, con la cámara intacta en todas: `variantes/v*_*.png` y la hoja `variantes/hoja_variantes_x_paletas.png`.
+- **Tiras temporales** (0, 4 y 8 s) de cada variante: `variantes/tira_*` y `variantes/hoja_tiras_temporales.png`.
+- **Controles libres**:
+  - Densidad ×2: de 1069 a más de 2000 palabras.
+  - Tamaño ×1,6: el alto de celda pasa de 0,045 a 0,072 m.
+  - Transparencia 0,5: el shader recibe una opacidad de 0,5.
+- **Favoritos**: se guardó etérea, azul, con transparencia 0,33. Después se cambió a otra combinación y F6 la recuperó exactamente. Queda escrita en el archivo de configuración.
+- **Panel** abierto sin pausar la escena: `variantes/panel_estetica.png`.
+- **FPS** con 12 s de órbita a 1,9 m por variante, en 1280×720, en este PC:
+
+| Variante | Palabras | Forward+ medio / 1 % bajo | Compatibility medio / 1 % bajo |
+|---|---|---|---|
+| original | 1069 | 158,3 / 124,4 | 215,5 / 158,1 |
+| caligráfica | 579 | 168,9 / 134,2 | 242,3 / 161,2 |
+| etérea | 1569 | 154,2 / 119,2 | 223,1 / 158,3 |
+| evaporación | 1372 | 155,6 / 121,2 | 220,0 / 150,0 |
+| reconstrucción | 1161 | 156,4 / 119,8 | 221,3 / 155,8 |
+
+- **Clips de 20 s** por variante (14 s quieto y 6 s de paseo, sepia): `clip/variante_1.mp4` … `clip/variante_4.mp4`. Revisé fotogramas sueltos, sobre todo de la evaporación, que se ve como una columna de palabras que asciende desde el respaldo. No he visto los vídeos enteros.
+
+## Pendiente o sin verificar
+- El ratón real sobre el panel y la cruceta del mando no se han probado a mano. El panel se probó llamando a su código, y los botones del mando no se han probado porque no hay ninguno conectado.
+- Mover los deslizadores de velocidad cambia la duración del ciclo. Mientras se arrastra, algunas palabras pueden saltar de fase.
+- La caligráfica tiene menos palabras (579) porque sus líneas son rectas y las letras algo mayores. Con su control de densidad se puede subir.
