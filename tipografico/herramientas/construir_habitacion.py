@@ -345,11 +345,12 @@ def rasgos(MC, rx, ry, rz):
     for s in (-1, 1):
         trazo([(s * 0.014, 0.025), (s * 0.026, 0.0295), (s * 0.038, 0.029), (s * 0.047, 0.023)], alto=0.007, tinta=0.55)  # ceja
         trazo([(s * 0.011, 0.002), (s * 0.019, 0.01), (s * 0.03, 0.012), (s * 0.04, 0.008), (s * 0.046, 0.002)],
-              alto=0.012, tinta=0.85)                                                                      # párpado superior
+              alto=0.011, tinta=0.7)                                                                       # párpado superior
         trazo([(s * 0.040, 0.008), (s * 0.046, 0.004), (s * 0.051, 0.0065)], alto=0.008, tinta=0.7)          # remate (pestaña)
         trazo([(s * 0.015, 0.0), (s * 0.028, -0.004), (s * 0.042, 0.0)], alto=0.006, tinta=0.4)              # párpado inferior
         trazo([(s * 0.024, 0.009), (s * 0.026, 0.004), (s * 0.03, 0.002), (s * 0.034, 0.005), (s * 0.035, 0.01)],
-              alto=0.011, tinta=0.55)                                                                      # iris (mira arriba)
+              alto=0.011, tinta=0.9)                                                                       # iris (mira arriba)
+        trazo([(s * 0.028, 0.0075), (s * 0.0295, 0.0055), (s * 0.031, 0.0075)], alto=0.009, tinta=0.95)     # pupila: ojos abiertos
         ovalo = [(s * 0.066, 0.02), (s * 0.064, -0.025), (s * 0.054, -0.062), (s * 0.034, -0.09), (s * 0.012, -0.102)]
         if s < 0:
             ovalo = [(s * 0.063, -0.03)] + ovalo[2:]                                                       # lado iluminado: sin sien
@@ -436,6 +437,12 @@ def pelo(M, MC, rx, ry, rz):
         m = len(pts)
         vol = [0.06 + 0.5 * smooth(0.75, 1.0, k / (m - 1)) for k in range(m)]
         ti = [rng.uniform(0.34, 0.6) - 0.25 * smooth(0.8, 1.0, k / (m - 1)) for k in range(m)]
+        # la cara queda despejada: un mechón que pase por delante del rostro apenas deja tinta
+        MCi = MC.inverted()
+        for k, p in enumerate(pts):
+            q = MCi @ p
+            if q.z > 0 and abs(q.x) < rx * 0.8 and -0.09 < q.y < 0.04:
+                ti[k] *= 0.25
         linea(pts, nor, "pelo", "mujer_pelo", rng.uniform(0.022, 0.029), tintas=ti, vols=vol, hueco=0.25 if frontal else 0.12)
 
 

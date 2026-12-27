@@ -96,6 +96,7 @@ func _cambiar(e: String) -> void:
 			_objetivo = _punto_oculto(_rng.randf_range(1.5, 3.5), 3.05)
 			_sonar("golpe.wav", pos, -12.0)
 			escena.balanceo_lampara = 0.03
+			escena.parpadeo = 0.15        # algo roza la lámpara: la luz tiembla
 		"acercar":
 			_dur_estado = 5.0
 			_vel = 0.7

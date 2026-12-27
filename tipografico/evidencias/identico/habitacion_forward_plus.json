@@ -1,0 +1,22 @@
+{
+ "escena": {
+  "instancias": 270,
+  "lineas": 0,
+  "ms_construccion": 199,
+  "ms_json": 3,
+  "por_grupo": {
+
+  }
+ },
+ "gpu": "AMD Radeon(TM) Graphics",
+ "renderer": "forward_plus",
+ "silla": {
+
+ },
+ "vistas": {
+  "boceto": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/identico/habitacion_boceto.png",
+   "fps": 56.8
+  }
+ }
+}

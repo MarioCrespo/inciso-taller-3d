@@ -29,7 +29,7 @@ var grupos_render := {
 	"sala": {"fragmentos": 260, "shader": {"realce_contorno": 0.45, "fundido_lejano_ini": 4.5, "fundido_lejano_fin": 11.0}},
 	"cortina": {"fragmentos": 90, "shader": {"balanceo": 0.045, "balanceo_pivote": 2.66, "balanceo_largo": 2.5,
 		"balanceo_dir": Vector3(1.0, 0.1, 0.35), "balanceo_frec": 0.5, "balanceo_k_xz": 0.6,
-		"densidad_tinta": 0.58, "realce_contorno": 0.5, "rafaga_mezcla": 1.0, "rafaga_retraso": 0.0}},
+		"densidad_tinta": 0.45, "realce_contorno": 0.5, "rafaga_mezcla": 1.0, "rafaga_retraso": 0.0}},
 	"cama": {"fragmentos": 30, "shader": {"realce_contorno": 0.5}},
 	## la mujer respira (pecho) y su pelo y vestido se mecen como tela entera, despacio, como bajo el agua
 	"mujer": {"fragmentos": 50, "shader": {"resp_pecho": 0.004, "densidad_tinta": 1.1}},
@@ -47,7 +47,7 @@ var aire := {"n": 900, "centro": Vector3(0, 1.3, -0.3), "radio": Vector3(2.0, 1.
 var oniricas: Array = []
 var dir_luz := Vector3(-0.72, 0.62, -0.30)
 ## las palabras pegadas a la cámara se desvanecen (m): evita pantallas llenas de letras gigantes
-var fundido_cercano := 0.45
+var fundido_cercano := 0.35
 
 var materiales: Array[ShaderMaterial] = []
 var materiales_trazo: Array[ShaderMaterial] = []
@@ -248,7 +248,7 @@ func _aire() -> void:
 		var celda := _celda(palabra)
 		var normal := Vector3(_rng.randf_range(-1, 1), _rng.randf_range(-0.5, 0.5), _rng.randf_range(-1, 1)).normalized()
 		var ex := Vector3(0.62, 0.5, -0.28).normalized().rotated(Vector3.UP, _rng.randf_range(-0.7, 0.7))
-		_anadir("aire", pos, ex, normal, 0.03 * _rng.randf_range(0.5, 0.85), celda, 1.0, _rng.randf_range(0.22, 0.5), true)
+		_anadir("aire", pos, ex, normal, 0.04 * _rng.randf_range(0.5, 0.85), celda, 1.0, _rng.randf_range(0.3, 0.55), true)
 
 
 ## Capa onírica: palabras enteras (silla en muchas lenguas, sueño...) que nacen junto a un objeto, suben

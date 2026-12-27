@@ -1,0 +1,48 @@
+{
+ "boceto": "C:/Users/mario/AppData/Local/Temp/claude/s/214934295974/scratchpad/ref/03.png",
+ "captura": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/rondas/ronda_2/habitacion_umbral.png",
+ "global": {
+  "iou": 0.1104,
+  "correlacion": -0.0375,
+  "trazo_boceto": 0.1577,
+  "trazo_captura": 0.0345
+ },
+ "tono_correlacion": 0.2877,
+ "zonas": {
+  "mujer": {
+   "iou": 0.0692,
+   "correlacion": -0.2244,
+   "trazo_boceto": 0.1952,
+   "trazo_captura": 0.0318,
+   "tono_correlacion": -0.2145
+  },
+  "ventana": {
+   "iou": 0.1878,
+   "correlacion": -0.1009,
+   "trazo_boceto": 0.1566,
+   "trazo_captura": 0.0603,
+   "tono_correlacion": 0.3454
+  },
+  "silla": {
+   "iou": 0.2047,
+   "correlacion": 0.0185,
+   "trazo_boceto": 0.2624,
+   "trazo_captura": 0.0719,
+   "tono_correlacion": 0.0219
+  },
+  "cama": {
+   "iou": 0.4051,
+   "correlacion": 0.0696,
+   "trazo_boceto": 0.1754,
+   "trazo_captura": 0.1124,
+   "tono_correlacion": 0.1261
+  },
+  "escritorio": {
+   "iou": 0.0418,
+   "correlacion": -0.1274,
+   "trazo_boceto": 0.2573,
+   "trazo_captura": 0.0154,
+   "tono_correlacion": -0.2684
+  }
+ }
+}

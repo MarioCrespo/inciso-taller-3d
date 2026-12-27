@@ -10,6 +10,7 @@ var mujer_visible := true
 var director: Node
 var balanceo_lampara := 0.006            ## m; el director lo aumenta cuando el bicho pasa cerca
 var _bal_actual := 0.006
+var parpadeo := 0.0                     ## 0..1: caída momentánea de la luz cuando el bicho roza la lámpara
 var _col_mujer: CollisionShape3D
 
 
@@ -55,7 +56,7 @@ func _extras() -> void:
 	lampara.name = "Lampara"
 	lampara.light_color = Color(1.0, 0.86, 0.62)
 	# halo ámbar más intenso cerca y rincones en sombra sepia (donde se esconde lo que se oye)
-	lampara.light_energy = 1.6
+	lampara.light_energy = 1.3
 	lampara.omni_range = 4.3
 	lampara.omni_attenuation = 1.8
 	lampara.shadow_enabled = true
@@ -75,6 +76,19 @@ func _extras() -> void:
 	halo.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	halo.name = "Halo"
 	lampara.add_child(halo)
+	# la bombilla: un punto ámbar sin sombra, el foco de luz del boceto
+	var bombilla := MeshInstance3D.new()
+	var esf := SphereMesh.new()
+	esf.radius = 0.025
+	esf.height = 0.05
+	bombilla.mesh = esf
+	var mb := StandardMaterial3D.new()
+	mb.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	mb.albedo_color = Color(1.0, 0.9, 0.68)
+	bombilla.material_override = mb
+	bombilla.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	bombilla.name = "Bombilla"
+	lampara.add_child(bombilla)
 	if args.has("sin_mujer"):
 		alternar_mujer()
 
@@ -145,4 +159,5 @@ func _process(delta):
 	var bd := Vector3(1.0, 0.0, 0.35)
 	var perp := bd.normalized().cross(Vector3.UP).normalized()
 	lampara.position = b + bd * _bal_actual * w * (sin(fb) + 0.35 * sin(fb * 2.3 + 1.7)) + perp * _bal_actual * w * 0.3 * sin(fb + 1.6)
-	lampara.light_energy = 1.6 + 0.04 * sin(_t_anim * 13.0) * sin(_t_anim * 3.1)
+	parpadeo = move_toward(parpadeo, 0.0, delta * 0.6)
+	lampara.light_energy = (1.3 - 1.3 * parpadeo) + 0.04 * sin(_t_anim * 13.0) * sin(_t_anim * 3.1)

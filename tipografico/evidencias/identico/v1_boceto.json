@@ -1,0 +1,48 @@
+{
+ "boceto": "C:/Users/mario/inciso-tipografico/tipografico/proyecto/assets/bocetos/03.png",
+ "captura": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/identico/habitacion_boceto.png",
+ "global": {
+  "iou": 0.8935,
+  "correlacion": 0.9893,
+  "trazo_boceto": 0.1577,
+  "trazo_captura": 0.1462
+ },
+ "tono_correlacion": 0.9989,
+ "zonas": {
+  "mujer": {
+   "iou": 0.8735,
+   "correlacion": 0.9955,
+   "trazo_boceto": 0.1952,
+   "trazo_captura": 0.1709,
+   "tono_correlacion": 0.9998
+  },
+  "ventana": {
+   "iou": 0.8782,
+   "correlacion": 0.9955,
+   "trazo_boceto": 0.1566,
+   "trazo_captura": 0.1379,
+   "tono_correlacion": 0.9993
+  },
+  "silla": {
+   "iou": 0.887,
+   "correlacion": 0.9921,
+   "trazo_boceto": 0.2624,
+   "trazo_captura": 0.2335,
+   "tono_correlacion": 0.9975
+  },
+  "cama": {
+   "iou": 0.8509,
+   "correlacion": 0.9923,
+   "trazo_boceto": 0.1754,
+   "trazo_captura": 0.1493,
+   "tono_correlacion": 0.9976
+  },
+  "escritorio": {
+   "iou": 0.8842,
+   "correlacion": 0.9912,
+   "trazo_boceto": 0.2573,
+   "trazo_captura": 0.2287,
+   "tono_correlacion": 0.9988
+  }
+ }
+}

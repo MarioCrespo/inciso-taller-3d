@@ -1,0 +1,764 @@
+{
+ "conclusion": "El boceto NO es una perspectiva coherente: es una ilustracion. Verticales paralelas (pitch 0, roll 0) y horizonte claro en y~598, pero cada grupo de objetos converge a un punto de fuga distinto (x de 1170 a 3100) y las escalas no cuadran entre si (mujer ~2.0 m con la camara a la altura del escritorio; ventana de 1.75 m deja silla y escritorio fuera de la pared; el zocalo indica pared a 3.4 m). Se da la camara de minimo error y la colocacion por objeto (anclas en pixeles), con el error por zona.",
+ "imagen_px": [
+  1672,
+  941
+ ],
+ "focal_px": 900,
+ "fov_vertical_grados": 55.1991,
+ "fov_horizontal_grados": 85.7773,
+ "centro_optico_px": [
+  836.0,
+  598.0
+ ],
+ "shift": {
+  "x": 0.0,
+  "y_fraccion_alto": 0.1355,
+  "explicacion": "horizonte 127 px por debajo del centro con verticales paralelas -> pitch 0 y lente desplazada hacia arriba"
+ },
+ "horizonte_y_px": 598,
+ "punto_fuga_Z_px": [
+  1450.0,
+  598.0
+ ],
+ "punto_fuga_X_px": [
+  -483.2182,
+  598.0
+ ],
+ "posicion": [
+  1.1367,
+  0.7,
+  2.4837
+ ],
+ "yaw_grados": 34.3027,
+ "pitch_grados": 0.0,
+ "roll_grados": 0.0,
+ "sistema": "metros; origen = suelo bajo los pies de la mujer; Y arriba; Z hacia la camara; X a la derecha (paralelo a la pared del fondo). Igual que Godot.",
+ "godot": {
+  "Camera3D_position": [
+   1.1367,
+   0.7,
+   2.4837
+  ],
+  "Camera3D_rotation_degrees": [
+   0.0,
+   34.3027,
+   0.0
+  ],
+  "keep_aspect": "KEEP_HEIGHT",
+  "recomendado_frustum": {
+   "projection": "PROJECTION_FRUSTUM",
+   "near": 0.05,
+   "size": 0.052277777777777784,
+   "frustum_offset": [
+    0.0,
+    0.007083333333333333
+   ],
+   "nota": "pitch 0; reproduce verticales paralelas y el horizonte en y=598. Verificar el signo de frustum_offset.y con una captura (debe quedar el suelo de la habitacion mas abajo, horizonte al 63.5% de la altura)."
+  },
+  "alternativa_perspectiva": {
+   "projection": "PROJECTION_PERSPECTIVE",
+   "fov": 55.1991,
+   "rotation_degrees": [
+    8.0632,
+    34.3027,
+    0.0
+   ],
+   "nota": "pitch +8.06 (hacia arriba) pone el horizonte en y=598 pero las verticales convergen ligeramente"
+  },
+  "alternativa_sin_giro": {
+   "rotation_degrees": [
+    0,
+    0,
+    0
+   ],
+   "projection": "PROJECTION_FRUSTUM",
+   "frustum_offset": [
+    -0.03411111111111111,
+    0.007083333333333333
+   ],
+   "size": 0.052277777777777784,
+   "near": 0.05,
+   "nota": "perspectiva de un punto pura (pared del fondo perfectamente frontal); requiere desplazar los objetos (no calculado), el encuadre de la ventana es el mismo"
+  }
+ },
+ "focal_justificacion": "Con pitch 0 y casi un punto de fuga, la focal solo la fijan medidas metricas: ventana de paneles ~cuadrados -> f~1400; cama de 2 m -> f~600; pendiente del zocalo del fondo -> f~730; ajuste global con priors -> f~880. Se elige f=900 (FOV v 55.2). Cambiar f escala profundidades, casi no cambia el encuadre.",
+ "puntos_fuga_por_zona_px": {
+  "ventana_dintel+alfeizar": [
+   1666,
+   599
+  ],
+  "ventana_travesano_B+alfeizar": [
+   1904,
+   602
+  ],
+  "ventana_travesanos_A+C": [
+   1445,
+   516
+  ],
+  "escritorio_borde+travesano": [
+   1236,
+   602
+  ],
+  "estante+borde_escritorio": [
+   3117,
+   636
+  ],
+  "zocalo_pared_izq": [
+   1564,
+   589
+  ],
+  "lateral_cama": [
+   1170,
+   598
+  ],
+  "esquina_pared_izq_fondo_dibujada_x": 880
+ },
+ "lineas_usadas": {
+  "Z_profundidad": {
+   "ventana_dintel": [
+    [
+     740,
+     10
+    ],
+    [
+     850,
+     80
+    ]
+   ],
+   "ventana_travesano_A": [
+    [
+     600,
+     67
+    ],
+    [
+     727,
+     128
+    ],
+    [
+     845,
+     198
+    ]
+   ],
+   "ventana_travesano_B": [
+    [
+     600,
+     257
+    ],
+    [
+     760,
+     300
+    ],
+    [
+     850,
+     323
+    ]
+   ],
+   "ventana_travesano_C": [
+    [
+     653,
+     448
+    ],
+    [
+     850,
+     465
+    ]
+   ],
+   "alfeizar": [
+    [
+     650,
+     587
+    ],
+    [
+     900,
+     590
+    ]
+   ],
+   "estante_borde_inf": [
+    [
+     155,
+     220
+    ],
+    [
+     525,
+     272
+    ]
+   ],
+   "estante_borde_sup": [
+    [
+     170,
+     197
+    ],
+    [
+     480,
+     240
+    ]
+   ],
+   "escritorio_borde_tablero": [
+    [
+     130,
+     582
+    ],
+    [
+     300,
+     585
+    ],
+    [
+     460,
+     588
+    ]
+   ],
+   "escritorio_travesano": [
+    [
+     120,
+     680
+    ],
+    [
+     335,
+     665
+    ]
+   ],
+   "zocalo_pared_izq": [
+    [
+     590,
+     740
+    ],
+    [
+     735,
+     718
+    ],
+    [
+     880,
+     695
+    ]
+   ],
+   "cama_lateral_izq_suelo": [
+    [
+     1315,
+     700
+    ],
+    [
+     1440,
+     785
+    ]
+   ]
+  },
+  "X_pared_fondo": {
+   "zocalo_fondo": [
+    [
+     1100,
+     660
+    ],
+    [
+     1300,
+     660
+    ]
+   ],
+   "nota": "horizontal dentro de +-5 px; una hilera de letras a lo largo baja 0.045 hacia la derecha"
+  },
+  "Y_verticales": {
+   "ventana_montante_central": [
+    [
+     772,
+     30
+    ],
+    [
+     772,
+     588
+    ]
+   ],
+   "ventana_marco_lejano": [
+    [
+     847,
+     80
+    ],
+    [
+     847,
+     588
+    ]
+   ],
+   "ventana_marco_cercano": [
+    [
+     645,
+     403
+    ],
+    [
+     645,
+     580
+    ]
+   ],
+   "pata_escritorio": [
+    [
+     215,
+     600
+    ],
+    [
+     215,
+     941
+    ]
+   ],
+   "poste_cama": [
+    [
+     1315,
+     572
+    ],
+    [
+     1315,
+     700
+    ]
+   ],
+   "jamba_izq": [
+    [
+     160,
+     0
+    ],
+    [
+     160,
+     941
+    ]
+   ],
+   "jamba_der": [
+    [
+     1555,
+     0
+    ],
+    [
+     1555,
+     941
+    ]
+   ],
+   "resultado": "paralelas (desviacion < 3 px en 550 px) -> pitch 0"
+  }
+ },
+ "objetos_3d": {
+  "ventana": {
+   "plano_pared_X": -0.5951,
+   "Z_lejana": -0.1259,
+   "Z_cercana": 0.7897,
+   "alfeizar_Y": 0.7378,
+   "dintel_Y": 2.4878,
+   "alto": 1.75,
+   "ancho_Z": 0.9156,
+   "pared_X_segun_zocalo": -2.3118,
+   "alternativa_ventana_1.75m": {
+    "pared_X": -0.5951,
+    "Z_lejana": -0.1259,
+    "Z_cercana": 0.7897,
+    "alfeizar_Y": 0.7378,
+    "rms_px": 7.2149,
+    "nota": "con 1.75 m la pared queda mucho mas cerca que lo que indica el zocalo"
+   },
+   "esquinas": {
+    "inf_lejana": [
+     -0.5951,
+     0.7378,
+     -0.1259
+    ],
+    "sup_lejana": [
+     -0.5951,
+     2.4878,
+     -0.1259
+    ],
+    "inf_cercana": [
+     -0.5951,
+     0.7378,
+     0.7897
+    ],
+    "sup_cercana": [
+     -0.5951,
+     2.4878,
+     0.7897
+    ]
+   }
+  },
+  "pared_izquierda": {
+   "X_si_ventana_1.75m": -0.5951,
+   "X_segun_zocalo": -2.3118,
+   "nota": "incompatibles: con la ventana de 1.75 m la linea pared-suelo pasa por detras de la mujer (error 90-140 px respecto al zocalo dibujado); con la pared en el zocalo la ventana mediria 3.5 m. Recomendado: pared en X_si_ventana y ocultar el encuentro con suelo/rodapie bajo silla y falda, o pared intermedia X~-1.5 con ventana ~2.6 m."
+  },
+  "pared_fondo_Z": -8.2264,
+  "pared_fondo_nota": "segun la linea suelo-fondo en y=660 (10.7 m desde la camara: el boceto la dibuja demasiado alta para una camara a 0.70 m)",
+  "escritorio": {
+   "borde_frontal_X": -1.4636,
+   "X_trasero_pata": -0.9761,
+   "Z_cercano": 1.5307,
+   "Z_lejano": 0.7759,
+   "altura": 0.75,
+   "fondo": 0.5375,
+   "largo": 0.7548,
+   "distancia_pata_trasera_a_pared": -0.381,
+   "esquinas_tablero": [
+    [
+     -0.9261,
+     0.75,
+     1.5307
+    ],
+    [
+     -1.4636,
+     0.75,
+     1.5307
+    ],
+    [
+     -1.4636,
+     0.75,
+     0.7759
+    ],
+    [
+     -0.9261,
+     0.75,
+     0.7759
+    ]
+   ],
+   "patas": [
+    [
+     -1.4636,
+     0,
+     1.4807
+    ],
+    [
+     -0.9761,
+     0.0,
+     1.4807
+    ],
+    [
+     -1.4636,
+     0,
+     0.8259
+    ],
+    [
+     -0.9761,
+     0,
+     0.8259
+    ]
+   ]
+  },
+  "escritorio_nota": "colocado por sus patas en el suelo y el borde del tablero; queda 0.4-0.9 m mas alla de la pared de la ventana de 1.75 m (incoherencia del dibujo)",
+  "silla_patas_suelo": {
+   "del_izq": [
+    -0.785,
+    0.0,
+    1.532
+   ],
+   "del_der": [
+    -0.571,
+    0.0,
+    1.385
+   ],
+   "tras_der": [
+    -0.426,
+    0.0,
+    1.181
+   ],
+   "tras_izq": [
+    -0.732,
+    0.0,
+    1.191
+   ],
+   "centro": [
+    -0.628,
+    0.0,
+    1.322
+   ]
+  },
+  "cama": {
+   "pata_cabecero_izq": [
+    0.3714,
+    0.0,
+    -4.4711
+   ],
+   "pata_pies_izq_px_1440_785": [
+    1.1058,
+    0.0,
+    -1.5736
+   ],
+   "alto_poste_cabecero": 0.8784,
+   "largo_segun_patas": 2.8976,
+   "desvio_lateral_entre_patas_X": 0.7344,
+   "nota": "si la cama fuese paralela a Z las dos patas tendrian la misma X; la diferencia mide la incoherencia",
+   "rotacion_Y_grados_para_encajar": 14.222666551462229
+  },
+  "mujer": {
+   "pies": [
+    0,
+    0,
+    0
+   ],
+   "altura_hasta_coronilla": 2.0402,
+   "pies_px": [
+    990,
+    832
+   ],
+   "coronilla_px": [
+    985,
+    150
+   ],
+   "altura_si_mide_1.70_requiere_camara_a": 0.5833
+  },
+  "puerta": {
+   "plano_Z": 2.2017,
+   "jamba_izq_X": 0.3077,
+   "jamba_der_X": 1.158,
+   "ancho": 0.8503,
+   "pomo_aprox": [
+    1.1512,
+    0.722,
+    2.2017
+   ],
+   "nota": "jambas medidas en u=160 y u=1555; ancho supuesto 0.85 m"
+  }
+ },
+ "error_reproyeccion_px": {
+  "ventana": [
+   [
+    "sup_lejana",
+    [
+     847,
+     80
+    ],
+    [
+     847.5,
+     84.2
+    ],
+    4.2386
+   ],
+   [
+    "inf_lejana",
+    [
+     847,
+     588
+    ],
+    [
+     847.5,
+     587.1
+    ],
+    0.9983
+   ],
+   [
+    "sup_media",
+    [
+     772,
+     30
+    ],
+    [
+     764.7,
+     13.6
+    ],
+    17.8921
+   ],
+   [
+    "inf_media",
+    [
+     772,
+     588
+    ],
+    [
+     764.7,
+     585.6
+    ],
+    7.6299
+   ],
+   [
+    "inf_cercana",
+    [
+     645,
+     586
+    ],
+    [
+     655.6,
+     583.7
+    ],
+    10.8983
+   ],
+   [
+    "trav_A_lejano",
+    [
+     847,
+     198
+    ],
+    [
+     847.5,
+     209.9
+    ],
+    11.9506
+   ],
+   [
+    "trav_B_lejano",
+    [
+     847,
+     323
+    ],
+    [
+     847.5,
+     335.7
+    ],
+    12.6806
+   ],
+   [
+    "trav_C_lejano",
+    [
+     847,
+     465
+    ],
+    [
+     847.5,
+     461.4
+    ],
+    3.632
+   ]
+  ],
+  "zocalo_izq": [
+   [
+    "zocalo_izq_u590",
+    [
+     590,
+     740
+    ],
+    null,
+    137.6715
+   ],
+   [
+    "zocalo_izq_u735",
+    [
+     735,
+     718
+    ],
+    null,
+    112.6176
+   ],
+   [
+    "zocalo_izq_u880",
+    [
+     880,
+     695
+    ],
+    null,
+    88.5121
+   ]
+  ],
+  "suelo_fondo": [
+   [
+    "zocalo_u900",
+    [
+     900,
+     660
+    ],
+    null,
+    11.0428
+   ],
+   [
+    "zocalo_u1100",
+    [
+     1100,
+     660
+    ],
+    null,
+    3.6809
+   ],
+   [
+    "zocalo_u1300",
+    [
+     1300,
+     660
+    ],
+    null,
+    -3.6809
+   ],
+   [
+    "zocalo_u1500",
+    [
+     1500,
+     660
+    ],
+    null,
+    -11.0428
+   ]
+  ],
+  "escritorio": [
+   [
+    "borde_tablero_u130",
+    [
+     130,
+     582
+    ],
+    null,
+    -4.9662
+   ],
+   [
+    "borde_tablero_u300",
+    [
+     300,
+     585
+    ],
+    null,
+    -5.2659
+   ],
+   [
+    "borde_tablero_u460",
+    [
+     460,
+     588
+    ],
+    null,
+    -5.7244
+   ],
+   [
+    "tablero_sobre_pata_trasera_y",
+    [
+     310,
+     600
+    ],
+    [
+     310.0,
+     575.7
+    ],
+    -24.2857
+   ]
+  ],
+  "cama": [
+   [
+    "pata_pies_si_paralela_a_Z",
+    [
+     1440,
+     785
+    ],
+    [
+     1229.6,
+     764.5
+    ],
+    211.4132
+   ]
+  ]
+ },
+ "error_resumen_px": {
+  "ventana": {
+   "rms": 10.2,
+   "max": 17.9
+  },
+  "zocalo_izq": {
+   "rms": 114.7,
+   "max": 137.7
+  },
+  "suelo_fondo": {
+   "rms": 8.2,
+   "max": 11.0
+  },
+  "escritorio": {
+   "rms": 13.0,
+   "max": 24.3
+  },
+  "cama": {
+   "rms": 211.4,
+   "max": 211.4
+  }
+ },
+ "error_resumen_notas": {
+  "cama": "error si se fuerza la cama paralela a Z; girandola rotacion_Y_grados_para_encajar el error es 0",
+  "zocalo_izq": "error de la pared puesta segun la ventana de 1.75 m"
+ },
+ "verificacion_png": "ref/cam_verificacion.png (verde ventana, magenta escritorio, azul pared/suelo/mujer/puerta, naranja cama, rojo = puntos medidos, linea amarilla = horizonte)",
+ "scripts": [
+  "camfit/final.py (blender --background --python final.py -- <ref> 900 1450 598 0.70 v175)",
+  "camfit/fit.py (ajuste global)",
+  "camfit/vp.py (puntos de fuga por zona)"
+ ]
+}

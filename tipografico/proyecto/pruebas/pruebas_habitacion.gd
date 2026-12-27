@@ -35,11 +35,14 @@ func iniciar(e: Node, args: Dictionary) -> void:
 
 func _correr(nombres: Array, args: Dictionary) -> void:
 	var log := {"renderer": Utilidades.renderer(), "gpu": RenderingServer.get_video_adapter_name(),
-		"escena": escena.escultura.info, "silla": escena.silla.info, "vistas": {}}
+		"escena": escena.escultura.info, "silla": escena.silla.info if escena.silla else {}, "vistas": {}}
 	for n in nombres:
-		var v: Array = VISTAS[n]
-		escena.jugador.global_position = v[0]
-		escena.jugador.mirar_hacia(v[1])
+		if n == "boceto":
+			_camara_boceto(args)
+		else:
+			var v: Array = VISTAS[n]
+			escena.jugador.global_position = v[0]
+			escena.jugador.mirar_hacia(v[1])
 		# deja correr la animación y estabilizarse las sombras
 		var t := 0.0
 		var cuadros := 0
@@ -83,3 +86,37 @@ func grabar_audio(segundos: float) -> void:
 	f.close()
 	print("AUDIO_GRABADO ", segundos, " s sucesos=", escena.sonido.registro.size() if escena.sonido else 0)
 	get_tree().quit()
+
+
+## Vista «boceto»: la cámara calibrada del boceto de referencia (posición, punto al que mira, FOV vertical y
+## desplazamiento de lente), leída de la guía (camara_boceto) o de --camara=x,y,z,tx,ty,tz,fov[,shift_y].
+## Se fija la Camera3D directamente (altura exacta, sin la cápsula del jugador).
+func _camara_boceto(args: Dictionary) -> void:
+	var cam := get_viewport().get_camera_3d()
+	var c: Dictionary = escena.g.get("camara_boceto", {})
+	var pos := Vector3.ZERO; var mira := Vector3.FORWARD; var fov := 52.0; var shift := 0.0
+	if c.size() > 0:
+		pos = Vector3(c["pos"][0], c["pos"][1], c["pos"][2])
+		mira = Vector3(c["mirar"][0], c["mirar"][1], c["mirar"][2])
+		fov = float(c.get("fov", 52.0)); shift = float(c.get("shift_y", 0.0))
+	if args.has("camara"):
+		var v := String(args["camara"]).split(",")
+		pos = Vector3(float(v[0]), float(v[1]), float(v[2]))
+		mira = Vector3(float(v[3]), float(v[4]), float(v[5]))
+		fov = float(v[6])
+		if v.size() > 7:
+			shift = float(v[7])
+	escena.jugador.control_externo = true
+	escena.jugador.set_physics_process(false)
+	escena.jugador.set_process(false)          # si no, reescribe la rotación y la altura de la cámara cada fotograma
+	escena.jugador.global_position = Vector3(pos.x, -50.0, pos.z)
+	cam.top_level = true
+	cam.global_transform = Transform3D(Basis(), pos).looking_at(mira, Vector3.UP)
+	cam.fov = fov
+	cam.h_offset = 0.0
+	cam.v_offset = 0.0
+	if shift != 0.0:
+		cam.projection = Camera3D.PROJECTION_FRUSTUM
+		var alto := 2.0 * cam.near * tan(deg_to_rad(fov) * 0.5)
+		cam.size = alto
+		cam.frustum_offset = Vector2(0.0, shift * alto)
