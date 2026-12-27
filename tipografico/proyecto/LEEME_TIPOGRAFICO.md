@@ -9,6 +9,12 @@ Fase 1: solo la silla. No incluye habitaciones, chica, puzles, monstruo ni sonid
   - `JUGAR_TIPOGRAFICO.bat compat`: renderer Compatibility (OpenGL 3.3).
 - Desde el editor: abrir `proyecto/project.godot` en Godot 4.3. La escena principal es `scenes/silla.tscn`.
 
+## Escenas idénticas a los bocetos (habitación 03 y taller 04)
+- `JUGAR_HABITACION.bat`: la habitación de la mujer (boceto 03), exactamente como el dibujo; se avanza un poco por el umbral.
+- `JUGAR_TALLER.bat`: el taller donde vive el bicho (boceto 04): solo se le oye; sus patas asoman como en el dibujo y se esconden si te adentras.
+- Método, medidas y capturas: `../evidencias/identico/LEEME_IDENTICO.md`.
+- Las escenas anteriores (`scenes/habitacion.tscn`, `scenes/taller.tscn`) se conservan sin cambios.
+
 ## Controles
 | Acción | Teclado y ratón | Mando |
 |---|---|---|

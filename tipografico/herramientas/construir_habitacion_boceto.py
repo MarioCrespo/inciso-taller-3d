@@ -374,7 +374,7 @@ def guardar_profundidad(Z, ruta, maximo=12.0):
     q = (np.clip(Z / maximo, 0, 1) * 65535).astype(np.uint32)
     r = (q >> 8).astype(np.float32) / 255.0; g = (q & 255).astype(np.float32) / 255.0
     rgba = np.stack([r, g, np.zeros_like(r), np.ones_like(r)], axis=2)[::-1]
-    im = bpy.data.images.new("prof", W, H, alpha=True)
+    im = bpy.data.images.new("prof", Z.shape[1], Z.shape[0], alpha=True)
     im.colorspace_settings.name = "Non-Color"
     im.pixels[:] = rgba.ravel()
     im.filepath_raw = ruta; im.file_format = "PNG"; im.save()
@@ -675,4 +675,5 @@ def principal():
     print("LISTO")
 
 
-principal()
+if __name__ == "__main__":
+    principal()

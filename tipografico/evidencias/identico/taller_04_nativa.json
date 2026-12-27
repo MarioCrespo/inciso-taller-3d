@@ -1,0 +1,12 @@
+{
+ "boceto": "C:/Users/mario/inciso-tipografico/tipografico/proyecto/assets/bocetos/04.png",
+ "captura": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/identico/taller_boceto_nativa.png",
+ "global": {
+  "iou": 0.9949,
+  "correlacion": 0.9998,
+  "trazo_boceto": 0.07,
+  "trazo_captura": 0.07
+ },
+ "tono_correlacion": 1.0,
+ "zonas": {}
+}

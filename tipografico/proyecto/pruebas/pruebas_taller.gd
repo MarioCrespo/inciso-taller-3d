@@ -25,6 +25,9 @@ func iniciar(e: Node, args: Dictionary) -> void:
 	if args.has("bicho"):
 		_bicho(float(args.get("segundos", 90.0)))
 		return
+	if args.has("paseo"):
+		_paseo()
+		return
 	var nombres: Array = VISTAS.keys()
 	if args.has("vistas"):
 		nombres = String(args["vistas"]).split(",")
@@ -76,6 +79,8 @@ func _bicho(segundos: float) -> void:
 	var seguidos := 0
 	var dmin := 99.0
 	var ruta := [Vector3(1.3, 0, 2.15), Vector3(0.2, 0, 1.2), Vector3(-0.3, 0, -1.6), Vector3(1.6, 0, -0.2), Vector3(1.0, 0, 1.8)]
+	if escena.nombre_escena == "TALLER_BOCETO":      # zona de paseo del taller idéntico al boceto
+		ruta = [Vector3(0, 0, 0), Vector3(0, 0, -0.8), Vector3(0.6, 0, -1.3), Vector3(-0.6, 0, -1.2), Vector3(0, 0, 0)]
 	while t < segundos:
 		await get_tree().process_frame
 		var d := get_process_delta_time()
@@ -142,3 +147,33 @@ func _camara_boceto(args: Dictionary) -> void:
 		var alto := 2.0 * cam.near * tan(deg_to_rad(fov) * 0.5)
 		cam.size = alto
 		cam.frustum_offset = Vector2(0.0, shift * alto)
+
+
+## Paseo con entrada simulada (como teclado/mando): avanza, se desvía a los lados, gira a tope y vuelve.
+## Comprueba que el jugador no sale de la zona del relieve y que las patas del bicho se esconden y reaparecen.
+func _paseo() -> void:
+	var j = escena.jugador
+	var tramos := [["adelante", Vector2(0, 1), 0.0, 3.0], ["derecha", Vector2(1, 0), 0.0, 2.0],
+		["izquierda", Vector2(-1, 0), 0.0, 3.0], ["giro", Vector2(0, 0), 90.0, 1.5], ["atras", Vector2(0, -1), 0.0, 4.0],
+		["quieto", Vector2.ZERO, 0.0, 6.0]]
+	var log := {"tramos": []}
+	for tr in tramos:
+		j.entrada_externa = tr[1]
+		if tr[2] != 0.0:
+			j.girar(tr[2] / j.sensibilidad_raton * 0.1 * 10.0, 0.0)
+		var t := 0.0
+		while t < tr[3]:
+			await get_tree().physics_frame
+			t += get_physics_process_delta_time()
+		var d: Vector3 = j.global_position - escena._inicio
+		var fila := {"tramo": tr[0], "pos": [snappedf(j.global_position.x, 0.01), snappedf(j.global_position.z, 0.01)],
+			"distancia_inicio": snappedf(d.length(), 0.01),
+			"giro_respecto_boceto": snappedf(rad_to_deg(wrapf(j._yaw_obj - escena._yaw_boceto, -PI, PI)), 0.1),
+			"patas_retirada": snappedf(escena.retirada, 0.01) if "retirada" in escena else -1.0}
+		log["tramos"].append(fila)
+		print("PASEO ", fila)
+	j.entrada_externa = Vector2.ZERO
+	var f := FileAccess.open(dir.path_join("paseo_%s.json" % escena.nombre_escena.to_lower()), FileAccess.WRITE)
+	f.store_string(JSON.stringify(log, "  "))
+	f.close()
+	get_tree().quit()

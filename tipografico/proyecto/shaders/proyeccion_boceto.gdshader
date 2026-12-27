@@ -19,6 +19,8 @@ uniform bool falda = false;             // saltos de profundidad dentro de un ob
 uniform float ver_faldas = 1.0;         // 1 solo en el punto exacto del boceto
 uniform vec3 papel = vec3(0.937, 0.875, 0.816);   // pared iluminada medida en el boceto (239, 223, 208)
 uniform float tolerancia = 0.03;
+uniform vec3 luz_px = vec3(0.0, 0.0, 1.0);   // bombilla en el boceto: x, y, radio (px)
+uniform float caida_luz = 0.0;              // 0..1: la luz tiembla (solo el taller)
 uniform float fundido_borde = 90.0;   // px fuera del encuadre hasta el papel
 
 varying vec3 v_mundo;
@@ -58,6 +60,12 @@ void fragment() {
 			}
 			color = mix(color, texture(boceto, uv).rgb, f);
 		}
+	}
+	if (caida_luz > 0.0) {
+		vec3 cc = (vista_boceto * vec4(v_mundo, 1.0)).xyz;
+		vec2 pl = vec2(intrinsecos.y + intrinsecos.x * cc.x / max(-cc.z, 0.02), intrinsecos.z - intrinsecos.x * cc.y / max(-cc.z, 0.02));
+		float gl = exp(-dot(pl - luz_px.xy, pl - luz_px.xy) / (luz_px.z * luz_px.z));
+		color *= 1.0 - caida_luz * (0.25 + 0.45 * gl);
 	}
 	ALBEDO = color;
 }
