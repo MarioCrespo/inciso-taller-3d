@@ -1,0 +1,85 @@
+{
+  "nota": "Ejemplos iniciales para el prototipo; relaciones orientativas, no taxonomía exhaustiva. Las etiquetas pueden distribuirse según zona de la silla.",
+  "objeto": "silla",
+  "hiperónimos": [
+    "mueble",
+    "asiento"
+  ],
+  "hipónimos": [
+    "silla plegable",
+    "silla de escritorio",
+    "silla de comedor"
+  ],
+  "afines": [
+    "sillón",
+    "taburete",
+    "banco",
+    "butaca"
+  ],
+  "partes": {
+    "respaldo": [
+      "respaldo",
+      "apoyo",
+      "espalda"
+    ],
+    "asiento": [
+      "asiento",
+      "sentadero",
+      "superficie"
+    ],
+    "patas": [
+      "pata",
+      "soporte",
+      "apoyo"
+    ],
+    "travesaño": [
+      "travesaño",
+      "unión",
+      "refuerzo"
+    ]
+  },
+  "familia": [
+    "silla",
+    "sillita",
+    "sillón",
+    "sillería"
+  ],
+  "acciones": [
+    "sentarse",
+    "apoyarse",
+    "descansar",
+    "levantarse"
+  ],
+  "traducciones": [
+    {
+      "lengua": "en",
+      "formas": [
+        "chair"
+      ]
+    },
+    {
+      "lengua": "fr",
+      "formas": [
+        "chaise"
+      ]
+    },
+    {
+      "lengua": "it",
+      "formas": [
+        "sedia"
+      ]
+    },
+    {
+      "lengua": "de",
+      "formas": [
+        "Stuhl"
+      ]
+    },
+    {
+      "lengua": "pt",
+      "formas": [
+        "cadeira"
+      ]
+    }
+  ]
+}
