@@ -119,6 +119,9 @@ func _siguiente() -> void:
 	if estado == "arriba" and e != "arriba":
 		pos.y = 0.04
 		_sonar("golpe.wav", pos, -14.0)        # baja
+	# a veces, al cambiar de idea, roza un papel del suelo: algo pasa por ahí y nunca se ve
+	if _rng.randf() < 0.15 and not en_vista(pos):
+		_sonar("papel_%d.wav" % (1 + _rng.randi() % 2), Vector3(pos.x, 0.02, pos.z), -22.0, 0.8)
 	_cambiar(e)
 
 

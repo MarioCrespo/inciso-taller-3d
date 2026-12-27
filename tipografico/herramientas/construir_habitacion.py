@@ -33,7 +33,7 @@ PUERTA = dict(x0=-0.25, x1=0.75, y1=2.05)
 SILLA = dict(pos=(-1.08, 0.0, -0.32), yaw=math.radians(58))
 MUJER = dict(pos=(0.15, 0.0, -1.05), yaw=math.atan2(-0.75, 0.65))
 SOL_DIR = Vector((-0.75, 0.62, -0.10)).normalized()      # hacia la luz (entra por la ventana)
-A = 0.036                                                # alto de palabra de los muebles
+A = 0.042                                                # alto de palabra de los muebles
 
 
 def RY(a):
@@ -206,9 +206,9 @@ def cama():
 # ================================================================== puerta (marco y hoja abierta)
 def puerta():
     x0, x1, y1, z = PUERTA["x0"], PUERTA["x1"], PUERTA["y1"], Z1
-    caja((x0 - 0.05, (y1 + 0.1) / 2, z), (0.1, y1 + 0.1, 0.18), "puerta", "sala", alto=A, caras=("x+", "z+", "z-"), tinta=0.95)
-    caja((x1 + 0.05, (y1 + 0.1) / 2, z), (0.1, y1 + 0.1, 0.18), "puerta", "sala", alto=A, caras=("x-", "z+", "z-"), tinta=0.95)
-    caja(((x0 + x1) / 2, y1 + 0.05, z), (x1 - x0 + 0.2, 0.1, 0.18), "puerta", "sala", alto=A, caras=("y-", "z+", "z-"), tinta=0.95)
+    caja((x0 - 0.05, (y1 + 0.1) / 2, z), (0.1, y1 + 0.1, 0.18), "puerta", "sala", alto=A * 0.5, caras=("x+", "z+", "z-"), tinta=0.7)
+    caja((x1 + 0.05, (y1 + 0.1) / 2, z), (0.1, y1 + 0.1, 0.18), "puerta", "sala", alto=A * 0.5, caras=("x-", "z+", "z-"), tinta=0.7)
+    caja(((x0 + x1) / 2, y1 + 0.05, z), (x1 - x0 + 0.2, 0.1, 0.18), "puerta", "sala", alto=A * 0.5, caras=("y-", "z+", "z-"), tinta=0.7)
     # hoja abierta hacia fuera unos 100°: bisagra en x1, se extiende hacia el espectador
     ang = math.radians(100)
     d = Vector((-math.cos(ang), 0, math.sin(ang)))
@@ -266,7 +266,7 @@ def sala():
             a, b, n = Vector((X0 + 0.012, y, zz)), Vector((X0 + 0.012, y, zz + L)), Vector((1, 0, 0))
         pts = remuestrear([a, b], E.PASO)
         m = len(pts)
-        tt = [0.32 * math.sin(math.pi * k / (m - 1)) ** 1.5 for k in range(m)]
+        tt = [0.32 * max(0.0, math.sin(math.pi * k / (m - 1))) ** 1.5 for k in range(m)]
         linea(pts, [n] * m, rng.choice(["pared", "sueno", "silla_idiomas"]), "sala", A * 0.9, tintas=tt, hueco=0.35)
 
 
@@ -282,7 +282,7 @@ def mujer():
         return 1 + amp * (0.6 * math.sin(9 * th + 1.6 * math.sin(3.1 * y + fase[0])) + 0.4 * math.sin(5 * th + fase[1] + 2 * y))
     fv = lambda th, y: 0.45 * smooth(0.2, 0.06, y)
     ft = lambda th, y: 1.0 - 0.4 * smooth(0.22, 0.06, y)
-    revolucion(perfil, M, "vestido", "mujer_vestido", 0.03, 0.022, meridianos=30, pliegues=pliegues, tinta=0.9, hueco=0.08,
+    revolucion(perfil, M, "vestido", "mujer_vestido", 0.036, 0.032, meridianos=16, pliegues=pliegues, tinta=0.9, hueco=0.08,
                fn_vol=fv, fn_tinta=ft)
     # cintura
     ce = [(math.sin(t) * 0.13, 1.02, math.cos(t) * 0.097) for t in [i / 16 * 2 * math.pi for i in range(17)]]
@@ -348,7 +348,7 @@ def rasgos(MC, rx, ry, rz):
               alto=0.014)                                                                                  # párpado superior
         trazo([(s * 0.015, 0.0), (s * 0.028, -0.004), (s * 0.042, 0.0)], alto=0.007, tinta=0.55)             # párpado inferior
         trazo([(s * 0.024, 0.009), (s * 0.026, 0.004), (s * 0.03, 0.002), (s * 0.034, 0.005), (s * 0.035, 0.01)],
-              alto=0.012, tinta=1.0)                                                                       # iris (mira arriba)
+              alto=0.012, tinta=0.6)                                                                       # iris (mira arriba)
         for k in range(4):                                                                                 # pestañas
             x0 = s * (0.034 + 0.003 * k); y0 = 0.011 - 0.0015 * k
             trazo([(x0, y0), (x0 + s * 0.004, y0 + 0.005)], alto=0.006, tinta=0.8)
@@ -375,7 +375,7 @@ def pelo(M, MC, rx, ry, rz):
     def r_cuerpo(phi_l, y):
         rxb, rzb = (0.17, 0.115) if y < 1.38 else (0.075, 0.07)
         return 1.0 / math.sqrt((math.sin(phi_l) / rxb) ** 2 + (math.cos(phi_l) / rzb) ** 2)
-    N_MECHONES = 230
+    N_MECHONES = 150
     for i in range(N_MECHONES):
         phi0 = rng.uniform(0.18, 2 * math.pi - 0.18)
         if phi0 > math.pi:
@@ -432,8 +432,8 @@ def pelo(M, MC, rx, ry, rz):
             nor.append((M.to_3x3() @ n).normalized() if n.length > 1e-6 else Vector((0, 1, 0)))
         m = len(pts)
         vol = [0.06 + 0.5 * smooth(0.75, 1.0, k / (m - 1)) for k in range(m)]
-        ti = [rng.uniform(0.32, 0.62) - 0.25 * smooth(0.8, 1.0, k / (m - 1)) for k in range(m)]
-        linea(pts, nor, "pelo", "mujer_pelo", rng.uniform(0.019, 0.026), tintas=ti, vols=vol, hueco=0.05)
+        ti = [rng.uniform(0.28, 0.5) - 0.25 * smooth(0.8, 1.0, k / (m - 1)) for k in range(m)]
+        linea(pts, nor, "pelo", "mujer_pelo", rng.uniform(0.022, 0.029), tintas=ti, vols=vol, hueco=0.15)
 
 
 # ================================================================== cáscara (Blender)

@@ -14,6 +14,8 @@ void vertex() {
 	// en la pasada de sombras la "cámara" es la de la luz, lejana: se evita el fundido por distancia
 	palabra_vertex(VERTEX, UV, MODEL_MATRIX, INSTANCE_CUSTOM, vec3(0.0, 1.0, 0.0), l, ce, ti);
 	v_luv = l; v_celda = ce; v_tinta = ti;
+	// sin tinta suficiente nunca supera el umbral: triángulo degenerado, no se rasteriza (mismo resultado, menos coste)
+	if (ti * 1.3 < umbral_sombra) { VERTEX = vec3(0.0); }
 }
 
 void fragment() {

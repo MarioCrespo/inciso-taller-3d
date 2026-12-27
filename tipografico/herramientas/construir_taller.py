@@ -258,7 +258,7 @@ def sala():
         pts = remuestrear([a, b], E.PASO)
         m = len(pts)
         linea(pts, [n] * m, rng.choice(["pared", "taller", "sueno"]), "sala", A * 0.9,
-              tintas=[0.3 * math.sin(math.pi * k / (m - 1)) ** 1.5 for k in range(m)], hueco=0.35)
+              tintas=[0.3 * max(0.0, math.sin(math.pi * k / (m - 1))) ** 1.5 for k in range(m)], hueco=0.35)
 
 
 def cascara():

@@ -27,14 +27,18 @@ var render := "tinta"
 var grupos_render := {
 	"sala": {"fragmentos": 260},
 	"cortina": {"fragmentos": 90, "shader": {"balanceo": 0.045, "balanceo_pivote": 2.66, "balanceo_largo": 2.5,
-		"balanceo_dir": Vector3(1.0, 0.1, 0.35), "balanceo_frec": 0.55}},
+		"balanceo_dir": Vector3(1.0, 0.1, 0.35), "balanceo_frec": 0.5, "balanceo_k_xz": 0.6,
+		"densidad_tinta": 0.72, "realce_contorno": 0.5}},
 	"cama": {"fragmentos": 30},
-	"mujer": {"fragmentos": 50, "shader": {"respiracion": 0.0016}},
-	"mujer_rasgos": {"fragmentos": 0, "shader": {"grosor": 0.2, "densidad_tinta": 1.6, "respiracion": 0.0016}},
+	## la mujer respira (pecho) y su pelo y vestido se mecen como tela entera, despacio, como bajo el agua
+	"mujer": {"fragmentos": 50, "shader": {"resp_pecho": 0.004}},
+	"mujer_rasgos": {"fragmentos": 0, "shader": {"grosor": 0.1, "densidad_tinta": 1.25}},
 	"mujer_vestido": {"fragmentos": 70, "shader": {"balanceo": 0.018, "balanceo_pivote": 1.0, "balanceo_largo": 0.95,
-		"balanceo_dir": Vector3(1.0, 0.0, 0.4), "balanceo_frec": 0.7, "respiracion": 0.001}},
-	"mujer_pelo": {"fragmentos": 80, "shader": {"balanceo": 0.022, "balanceo_pivote": 1.5, "balanceo_largo": 0.5,
-		"balanceo_dir": Vector3(0.9, 0.05, 0.5), "balanceo_frec": 0.8}},
+		"balanceo_dir": Vector3(1.0, 0.0, 0.4), "balanceo_frec": 0.42, "balanceo_k_xz": 0.15, "balanceo_k_y": 3.0,
+		"resp_pecho": 0.004, "densidad_tinta": 0.78, "realce_contorno": 0.5}},
+	"mujer_pelo": {"fragmentos": 80, "shader": {"balanceo": 0.032, "balanceo_pivote": 1.5, "balanceo_largo": 0.5,
+		"balanceo_dir": Vector3(0.9, 0.05, 0.5), "balanceo_frec": 0.45, "balanceo_k_xz": 0.15, "balanceo_k_y": 3.0,
+		"resp_pecho": 0.004, "densidad_tinta": 0.68, "realce_contorno": 0.55}},
 }
 var aire := {"n": 900, "centro": Vector3(0, 1.3, -0.3), "radio": Vector3(2.0, 1.3, 2.4)}
 ## capa onírica: [grupo del léxico, número, centro, radio]
@@ -170,7 +174,7 @@ func _linea(l: Dictionary) -> void:
 	var i := 0
 	while s < L:
 		var palabra := _palabra(g)
-		var alto := alto_base * _rng.randf_range(0.86, 1.12)
+		var alto := alto_base * _rng.randf_range(0.92, 1.07)
 		var celda := _celda(palabra)
 		var ancho: float = alto * float(celda["aspecto"])
 		var sc := s + ancho * 0.5
@@ -200,7 +204,7 @@ func _linea(l: Dictionary) -> void:
 			var vol: float = lerp(float(W[i]), float(W[i + 1]), f) + 0.08 * pow(_rng.randf(), 3.0)
 			if _rng.randf() < 0.05:
 				vol += _rng.randf_range(0.25, 0.5)
-			var incl := 0.22
+			var incl := 0.13
 			var normal := nor.rotated(tan, _rng.randf_range(-incl, incl))
 			var ex := tan.rotated(normal.normalized(), _rng.randf_range(-incl, incl) / 3.0)
 			pos += nor * alto * _rng.randf_range(-0.05, 0.12)
@@ -263,7 +267,8 @@ func _onirica(o: Dictionary) -> void:
 			celda = _celda(_palabra(g))
 		var normal := Vector3(_rng.randf_range(-1, 1), _rng.randf_range(-0.2, 0.2), _rng.randf_range(-1, 1)).normalized()
 		var ex := normal.cross(Vector3.UP).normalized()
-		_anadir(rg, pos, ex, normal, float(o.get("alto", 0.04)) * _rng.randf_range(0.85, 1.15), celda, 1.0,
+		var escala := 0.6 if rg == "idiomas" else 1.0
+		_anadir(rg, pos, ex, normal, float(o.get("alto", 0.04)) * escala * _rng.randf_range(0.85, 1.15), celda, 1.0,
 			_rng.randf_range(0.35, 0.6), true)
 
 
@@ -276,12 +281,13 @@ func _crear_multimesh(at: Dictionary) -> void:
 	var tex: Texture2D = load(atlas_png)
 	var quad := QuadMesh.new()
 	quad.size = Vector2.ONE
+	var corriente := Vector3(-dir_luz.x, 0.0, -dir_luz.z).normalized() * 0.7 + Vector3(0, 0.6, 0)
 	var cfg_extra := {
-		"aire": {"shader": {"periodo_min": 14.0, "periodo_max": 30.0, "distancia_deriva": 0.8}},
-		"onirica": {"shader": {"periodo_min": 16.0, "periodo_max": 28.0, "distancia_deriva": 0.9,
-			"viento": Vector3(0.1, 1.0, 0.05)}},
-		"idiomas": {"shader": {"periodo_min": 18.0, "periodo_max": 32.0, "distancia_deriva": 0.9, "viento": Vector3(0.1, 1.0, 0.05),
-			"grosor": 0.02}},
+		"aire": {"shader": {"periodo_min": 14.0, "periodo_max": 30.0, "distancia_deriva": 0.9, "viento": corriente}},
+		"onirica": {"shader": {"periodo_min": 22.0, "periodo_max": 38.0, "distancia_deriva": 1.3,
+			"viento": corriente, "oscilacion": 0.004}},
+		"idiomas": {"shader": {"periodo_min": 22.0, "periodo_max": 38.0, "distancia_deriva": 1.3, "viento": corriente,
+			"oscilacion": 0.004, "grosor": 0.0, "opacidad": 0.62}},
 	}
 	for rg in _xf:
 		var xs: Array = _xf[rg]

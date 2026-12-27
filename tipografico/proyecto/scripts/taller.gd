@@ -28,14 +28,15 @@ func _configurar_escritura() -> void:
 	var cabeza := Vector3(mp[0], 1.62, mp[2])
 	escultura.grupos_render["sala"] = {"fragmentos": 380}
 	escultura.grupos_render["lampara"] = {"fragmentos": 0, "sin_sombra": true, "shader": {"balanceo": balanceo_lampara, "balanceo_pivote": 3.2,
-		"balanceo_largo": 1.0, "balanceo_dir": Vector3(1.0, 0.0, 0.35), "balanceo_frec": 0.9}}
+		"balanceo_largo": 1.0, "balanceo_dir": Vector3(1.0, 0.0, 0.35), "balanceo_frec": 0.9,
+		"balanceo_k_xz": 0.0, "balanceo_k_y": 0.0, "balanceo_peso": 1.0}}   # rígida: péndulo, no gelatina
 	escultura.aire = {"n": 1300, "centro": Vector3(0, 1.5, -0.3), "radio": Vector3(2.9, 1.5, 2.9)}
 	escultura.oniricas = [
 		{"g": "taller", "n": 22, "centro": lampara_base + Vector3(0, -0.4, 0), "radio": Vector3(0.6, 0.4, 0.6), "alto": 0.036},
 		{"g": "sueno", "n": 22, "centro": cabeza + Vector3(0, 0.35, 0), "radio": Vector3(0.4, 0.3, 0.4), "alto": 0.034},
 		{"g": "silla_idiomas", "n": 24, "centro": Vector3(-0.95, 1.1, 1.3), "radio": Vector3(0.4, 0.4, 0.4), "alto": 0.036},
 		{"g": "libro", "n": 12, "centro": Vector3(-1.25, 1.2, 0.45), "radio": Vector3(0.3, 0.3, 0.3), "alto": 0.032},
-		{"g": "idiomas_silla", "n": 18, "centro": Vector3(-0.95, 1.15, 1.3), "radio": Vector3(0.45, 0.45, 0.45), "alto": 0.04},
+		{"g": "idiomas_silla", "n": 12, "centro": Vector3(-0.95, 1.15, 1.3), "radio": Vector3(0.45, 0.45, 0.45), "alto": 0.036},
 		{"g": "idiomas_sueno", "n": 10, "centro": cabeza + Vector3(0, 0.4, 0), "radio": Vector3(0.45, 0.35, 0.45), "alto": 0.04},
 	]
 
@@ -46,17 +47,19 @@ func _cascara():
 	mat_papel.set_shader_parameter("fuerza_juntas", 0.3)
 	mat_papel.set_shader_parameter("baldosa", 0.45)
 	mat_papel.set_shader_parameter("radio_juntas", 6.0)
-	mat_papel.set_shader_parameter("tono_sombra", Vector3(0.8, 0.74, 0.67))
+	mat_papel.set_shader_parameter("tono_sombra", Vector3(0.84, 0.78, 0.7))
 
 
 func _extras() -> void:
 	lampara = OmniLight3D.new()
 	lampara.name = "Lampara"
 	lampara.light_color = Color(1.0, 0.86, 0.62)
-	lampara.light_energy = 1.3
-	lampara.omni_range = 5.5
-	lampara.omni_attenuation = 1.4
+	# halo ámbar más intenso cerca y rincones en sombra sepia (donde se esconde lo que se oye)
+	lampara.light_energy = 1.6
+	lampara.omni_range = 4.3
+	lampara.omni_attenuation = 1.8
 	lampara.shadow_enabled = true
+	lampara.omni_shadow_mode = OmniLight3D.SHADOW_DUAL_PARABOLOID
 	lampara.shadow_blur = 1.5
 	lampara.light_volumetric_fog_energy = 2.0
 	lampara.position = lampara_base + Vector3(0, -0.08, 0)
@@ -135,11 +138,11 @@ func _process(delta):
 	for rg in ["lampara"]:
 		if escultura.instancias.has(rg):
 			(escultura.instancias[rg].material_override as ShaderMaterial).set_shader_parameter("balanceo", _bal_actual)
-	for n in escultura.get_children():
-		if n.name == "Sombra_lampara":
-			(n.material_override as ShaderMaterial).set_shader_parameter("balanceo", _bal_actual)
+	# misma fórmula que el shader con la lámpara rígida (k_xz = k_y = 0, peso lineal)
 	var b := lampara_base + Vector3(0, -0.08, 0)
-	var w := pow(clampf((3.2 - b.y) / 1.0, 0.0, 1.0), 1.5)
-	var fb := _t_anim * 0.9 + b.y * 2.3 + b.x * 1.7 + b.z * 1.1
-	lampara.position = b + Vector3(1.0, 0.0, 0.35) * _bal_actual * w * (sin(fb) + 0.35 * sin(fb * 2.3 + 1.7))
-	lampara.light_energy = 1.3 + 0.04 * sin(_t_anim * 13.0) * sin(_t_anim * 3.1)
+	var w := clampf((3.2 - b.y) / 1.0, 0.0, 1.0)
+	var fb := _t_anim * 0.9
+	var bd := Vector3(1.0, 0.0, 0.35)
+	var perp := bd.normalized().cross(Vector3.UP).normalized()
+	lampara.position = b + bd * _bal_actual * w * (sin(fb) + 0.35 * sin(fb * 2.3 + 1.7)) + perp * _bal_actual * w * 0.3 * sin(fb + 1.6)
+	lampara.light_energy = 1.6 + 0.04 * sin(_t_anim * 13.0) * sin(_t_anim * 3.1)

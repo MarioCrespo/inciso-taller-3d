@@ -49,6 +49,14 @@ uniform float balanceo_pivote = 1.0;       // altura (mundo) por encima de la cu
 uniform float balanceo_largo = 1.0;        // distancia bajo el pivote a la que el vaivén es completo
 uniform vec3 balanceo_dir = vec3(1.0, 0.0, 0.0);
 uniform float balanceo_frec = 0.6;
+uniform float balanceo_k_xz = 1.7;         // desfase horizontal: bajo = la tela se mueve entera, sin cizalla
+uniform float balanceo_k_y = 2.3;          // desfase vertical: la onda baja con retraso
+uniform float balanceo_peso = 1.5;         // exponente del peso (1 = rígido, como un péndulo)
+// --- respiración de pecho (mujer): se hincha a lo largo de la normal alrededor de resp_centro ---
+uniform float resp_pecho = 0.0;            // m
+uniform float resp_centro = 1.3;
+uniform float resp_alto = 0.25;
+uniform float resp_frec = 1.3;             // rad/s (~4,8 s por ciclo)
 
 varying vec2 v_luv;
 varying vec4 v_celda;
@@ -81,10 +89,19 @@ void palabra_vertex(inout vec3 vertex, vec2 uv, mat4 model, vec4 c, vec3 cam, ou
 	desp += normalize(viento) * oscilacion * 0.6 * sin(t * (0.37 + 0.3 * h1(semilla + 7.7)) + semilla * 23.0);
 	// respiración: onda lenta que recorre la silla de abajo arriba
 	desp += normal * respiracion * sin(t * 0.42 - base.y * 4.0 + h1(semilla + 2.2) * 0.8);
+	if (resp_pecho > 0.0) {
+		float wr = 1.0 - smoothstep(0.0, resp_alto, abs(base.y - resp_centro));
+		float ciclo = 0.5 + 0.5 * sin(t * resp_frec);
+		desp += normal * resp_pecho * wr * ciclo;
+		desp.y += resp_pecho * 0.5 * wr * ciclo;
+	}
 	if (balanceo > 0.0) {
-		float wb = pow(clamp((balanceo_pivote - base.y) / balanceo_largo, 0.0, 1.0), 1.5);
-		float fb = t * balanceo_frec + base.y * 2.3 + dot(base.xz, vec2(1.7, 1.1));
+		float wb = pow(clamp((balanceo_pivote - base.y) / balanceo_largo, 0.0, 1.0), balanceo_peso);
+		float fb = t * balanceo_frec + base.y * balanceo_k_y + dot(base.xz, vec2(1.7, 1.1)) * (balanceo_k_xz / 1.7);
+		vec3 bd = normalize(balanceo_dir);
+		vec3 perp = normalize(cross(bd, vec3(0.0, 1.0, 0.0)) + vec3(0.0001));
 		desp += balanceo_dir * balanceo * wb * (sin(fb) + 0.35 * sin(fb * 2.3 + 1.7));
+		desp += perp * balanceo * wb * 0.3 * sin(fb + 1.6);
 	}
 
 	float alfa = 1.0;

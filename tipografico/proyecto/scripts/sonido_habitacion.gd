@@ -78,7 +78,7 @@ func _suceso() -> void:
 	var mujer: Array = escena.g["mujer"]["pos"]
 	var cabeza := Vector3(mujer[0], 1.55, mujer[2])
 	var opciones := ["cristal", "cristal", "papel", "tinta", "eco"]
-	if cam.distance_to(cabeza) < 2.6:
+	if cam.distance_to(cabeza) < 3.5:
 		opciones += ["respiro", "respiro"]
 	var s: String = opciones[_rng.randi() % opciones.size()]
 	if s == _ultimo and _rng.randf() < 0.7:

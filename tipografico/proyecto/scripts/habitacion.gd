@@ -93,8 +93,8 @@ func _configurar_escritura() -> void:
 		{"g": "sueno", "n": 24, "centro": cabeza + Vector3(0, 0.35, 0), "radio": Vector3(0.4, 0.3, 0.4), "alto": 0.034},
 		{"g": "ventana", "n": 14, "centro": Vector3(-1.6, 1.9, -1.2), "radio": Vector3(0.3, 0.5, 0.6), "alto": 0.034},
 		{"g": "cama", "n": 10, "centro": Vector3(1.4, 1.0, -1.5), "radio": Vector3(0.4, 0.3, 0.8), "alto": 0.034},
-		{"g": "idiomas_silla", "n": 42, "centro": silla_pos + Vector3(0, 1.05, 0), "radio": Vector3(0.55, 0.6, 0.55), "alto": 0.042},
-		{"g": "idiomas_sueno", "n": 14, "centro": cabeza + Vector3(0, 0.4, 0), "radio": Vector3(0.45, 0.35, 0.45), "alto": 0.04},
+		{"g": "idiomas_silla", "n": 26, "centro": silla_pos + Vector3(0, 0.7, 0), "radio": Vector3(0.5, 0.5, 0.5), "alto": 0.036},
+		{"g": "idiomas_sueno", "n": 12, "centro": cabeza + Vector3(0, 0.3, 0), "radio": Vector3(0.45, 0.3, 0.45), "alto": 0.036},
 	]
 
 
@@ -140,10 +140,10 @@ func _cascara():
 	mat_papel = ShaderMaterial.new()
 	mat_papel.shader = load("res://shaders/suelo.gdshader")
 	mat_papel.set_shader_parameter("fuerza_juntas", 0.0)
-	mat_papel.set_shader_parameter("tono_sombra", Vector3(0.84, 0.78, 0.71))
+	mat_papel.set_shader_parameter("tono_sombra", Vector3(0.9, 0.85, 0.78))
 	for mi in n.find_children("*", "MeshInstance3D", true, false):
 		(mi as MeshInstance3D).material_override = mat_papel
-		(mi as MeshInstance3D).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_DOUBLE_SIDED
+		(mi as MeshInstance3D).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_ON
 
 
 func _luz():
@@ -154,13 +154,16 @@ func _luz():
 	add_child(sol)
 	sol.look_at_from_position(hacia * 6.0, Vector3.ZERO)
 	sol.light_color = Color(1.0, 0.95, 0.86)
-	sol.light_angular_distance = 0.6
+	# sin PCSS (angular 0) y mapa de 4096 con filtro suave bajo: mismo borde difuso por blur, mucho menos coste
+	sol.light_angular_distance = 0.0
 	sol.shadow_enabled = true
 	sol.shadow_bias = 0.03
 	sol.shadow_normal_bias = 0.6
-	sol.shadow_blur = 1.6
+	sol.shadow_blur = 2.2
 	sol.directional_shadow_mode = DirectionalLight3D.SHADOW_PARALLEL_2_SPLITS
-	sol.directional_shadow_max_distance = 12.0
+	sol.directional_shadow_max_distance = 7.5
+	RenderingServer.directional_shadow_atlas_set_size(4096, true)
+	RenderingServer.directional_soft_shadow_filter_set_quality(RenderingServer.SHADOW_QUALITY_SOFT_LOW)
 	sol.light_volumetric_fog_energy = 1.4
 
 

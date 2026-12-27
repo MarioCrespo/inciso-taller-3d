@@ -127,7 +127,7 @@ def tubo(ctrl, r0, r1=None, g="silla", rg="sala", alto=0.04, k=None, libres=(Fal
     Ltot = S[-1]
     rm = (r0 + r1) / 2
     if k is None:
-        k = max(2, min(16, int(round(2 * math.pi * rm / (alto * 0.42)))))
+        k = max(2, min(16, int(round(2 * math.pi * rm / (alto * 0.6)))))
     lista_capas = [(0.0, hueco, 0.0, 1.0)]
     if capas and rm > 0.008:
         lista_capas.append((0.55, hueco + 0.25, 0.16, 0.8))
@@ -189,7 +189,7 @@ def superficie(P, u0, u1, v0, v1, esp, g, rg, alto, familia="u", tinta=0.85, vol
 def caja(c, tam, g, rg, alto=0.035, yaw=0.0, caras=("x+", "x-", "y+", "y-", "z+", "z-"), esp=None,
          aristas=True, tinta=0.85, r_arista=0.006, M=None, hueco=0.14, sombra=False):
     """Caja escrita: líneas paralelas al lado largo de cada cara y aristas trazadas con más tinta."""
-    esp = esp or alto * 0.75
+    esp = esp or alto * 1.05
     R = Matrix.Rotation(yaw, 4, "Y")
     T = Matrix.Translation(V(c)) @ R
     if M is not None:
