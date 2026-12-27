@@ -88,6 +88,7 @@ func _configurar_escritura() -> void:
 	var mp: Array = g["mujer"]["pos"]
 	var silla_pos := Vector3(sp[0], sp[1], sp[2])
 	var cabeza := Vector3(mp[0], 1.62, mp[2])
+	escultura.aire = {"n": 1400, "centro": Vector3(-0.6, 1.3, -0.6), "radio": Vector3(1.9, 1.2, 2.2)}   # más letras en el haz de la ventana
 	escultura.oniricas = [
 		{"g": "silla_idiomas", "n": 46, "centro": silla_pos + Vector3(0, 1.0, 0), "radio": Vector3(0.45, 0.55, 0.45), "alto": 0.038},
 		{"g": "sueno", "n": 24, "centro": cabeza + Vector3(0, 0.35, 0), "radio": Vector3(0.4, 0.3, 0.4), "alto": 0.034},

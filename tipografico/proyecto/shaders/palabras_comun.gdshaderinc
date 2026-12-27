@@ -31,6 +31,7 @@ uniform float periodo_max = 19.0;
 uniform float oscilacion = 0.0016;          // m de microoscilación
 uniform float fundido_lejano_ini = 7.0;
 uniform float fundido_lejano_fin = 14.0;
+uniform float fundido_cercano_fin = 0.0;   // >0: las palabras pegadas a la cámara se desvanecen (0 = apagado)
 
 // --- estilo (variantes visuales; los valores por defecto reproducen el prototipo original) ---
 uniform float opacidad = 1.0;               // 1 - transparencia
@@ -57,6 +58,13 @@ uniform float resp_pecho = 0.0;            // m
 uniform float resp_centro = 1.3;
 uniform float resp_alto = 0.25;
 uniform float resp_frec = 1.3;             // rad/s (~4,8 s por ciclo)
+// --- ráfaga común que entra por la ventana: la cortina primero, el pelo y el vestido después ---
+uniform float rafaga_mezcla = 0.0;
+uniform float rafaga_retraso = 0.0;
+float rafaga(float t) {
+	float r = (0.5 + 0.5 * sin(t * 0.19)) * (0.6 + 0.4 * sin(t * 0.071 + 1.3));
+	return 0.3 + 0.7 * smoothstep(0.15, 0.85, r);
+}
 
 varying vec2 v_luv;
 varying vec4 v_celda;
@@ -97,6 +105,7 @@ void palabra_vertex(inout vec3 vertex, vec2 uv, mat4 model, vec4 c, vec3 cam, ou
 	}
 	if (balanceo > 0.0) {
 		float wb = pow(clamp((balanceo_pivote - base.y) / balanceo_largo, 0.0, 1.0), balanceo_peso);
+		wb *= mix(1.0, rafaga(t - rafaga_retraso), rafaga_mezcla);
 		float fb = t * balanceo_frec + base.y * balanceo_k_y + dot(base.xz, vec2(1.7, 1.1)) * (balanceo_k_xz / 1.7);
 		vec3 bd = normalize(balanceo_dir);
 		vec3 perp = normalize(cross(bd, vec3(0.0, 1.0, 0.0)) + vec3(0.0001));
@@ -176,6 +185,9 @@ void palabra_vertex(inout vec3 vertex, vec2 uv, mat4 model, vec4 c, vec3 cam, ou
 	float mod_luz = 1.0 - modelado_luz * luz * lado;
 	float dcam = length(base - cam);
 	float lejos = 1.0 - smoothstep(fundido_lejano_ini, fundido_lejano_fin, dcam);
+#ifndef PASADA_SOMBRA
+	if (fundido_cercano_fin > 0.0) { lejos *= smoothstep(fundido_cercano_fin * 0.27, fundido_cercano_fin, dcam); }
+#endif
 	float canto = 1.0 - abs(dot(normal, (cam - base) / max(dcam, 1e-4)));
 	float realce = 1.0 + realce_contorno * canto * canto;
 	o_tinta = c.a * alfa * mod_luz * lejos * densidad_tinta * opacidad * realce;

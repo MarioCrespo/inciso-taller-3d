@@ -86,7 +86,7 @@ def estanterias():
                 z += w + 0.08
     # cajonera bajo las estanterías
     cx, cz0, cz1, ch = xa + 0.27, -2.75, -1.15, 1.0
-    caja((cx, ch / 2, (cz0 + cz1) / 2), (0.54, ch, cz1 - cz0), "taller", "sala", alto=A, caras=("x+", "y+", "z+"), tinta=0.85)
+    caja((cx, ch / 2, (cz0 + cz1) / 2), (0.54, ch, cz1 - cz0), "taller", "sala", alto=A, caras=("x+", "y+", "z+"), tinta=0.7, esp=A * 1.9, hueco=0.25)
     filas = 3; cols = 2
     for i in range(filas):
         for j in range(cols):
@@ -191,7 +191,7 @@ def ventana_arco():
 
 def armario():
     xa, xb, za, zb, h = 2.35, 2.95, -1.75, -0.85, 2.2
-    caja(((xa + xb) / 2, h / 2, (za + zb) / 2), (xb - xa, h, zb - za), "taller", "sala", alto=A, caras=("x-", "z+", "y+"), tinta=0.9)
+    caja(((xa + xb) / 2, h / 2, (za + zb) / 2), (xb - xa, h, zb - za), "taller", "sala", alto=A, caras=("x-", "z+", "y+"), tinta=0.7, esp=A * 1.9, hueco=0.25)
     n = 6
     for i in range(n):
         y0 = 0.1 + i * (h - 0.15) / n; y1 = y0 + (h - 0.15) / n - 0.04

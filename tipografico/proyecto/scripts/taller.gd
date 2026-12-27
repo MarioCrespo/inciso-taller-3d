@@ -26,11 +26,11 @@ func _configurar_escritura() -> void:
 	var lp: Array = g["lampara"]
 	lampara_base = Vector3(lp[0], lp[1], lp[2])
 	var cabeza := Vector3(mp[0], 1.62, mp[2])
-	escultura.grupos_render["sala"] = {"fragmentos": 380}
+	escultura.grupos_render["sala"]["fragmentos"] = 380
 	escultura.grupos_render["lampara"] = {"fragmentos": 0, "sin_sombra": true, "shader": {"balanceo": balanceo_lampara, "balanceo_pivote": 3.2,
 		"balanceo_largo": 1.0, "balanceo_dir": Vector3(1.0, 0.0, 0.35), "balanceo_frec": 0.9,
 		"balanceo_k_xz": 0.0, "balanceo_k_y": 0.0, "balanceo_peso": 1.0}}   # rígida: péndulo, no gelatina
-	escultura.aire = {"n": 1300, "centro": Vector3(0, 1.5, -0.3), "radio": Vector3(2.9, 1.5, 2.9)}
+	escultura.aire = {"n": 1400, "centro": Vector3(0, 1.1, -0.3), "radio": Vector3(2.9, 1.1, 2.9)}   # más denso cerca del suelo
 	escultura.oniricas = [
 		{"g": "taller", "n": 22, "centro": lampara_base + Vector3(0, -0.4, 0), "radio": Vector3(0.6, 0.4, 0.6), "alto": 0.036},
 		{"g": "sueno", "n": 22, "centro": cabeza + Vector3(0, 0.35, 0), "radio": Vector3(0.4, 0.3, 0.4), "alto": 0.034},
@@ -47,7 +47,7 @@ func _cascara():
 	mat_papel.set_shader_parameter("fuerza_juntas", 0.3)
 	mat_papel.set_shader_parameter("baldosa", 0.45)
 	mat_papel.set_shader_parameter("radio_juntas", 6.0)
-	mat_papel.set_shader_parameter("tono_sombra", Vector3(0.84, 0.78, 0.7))
+	mat_papel.set_shader_parameter("tono_sombra", Vector3(0.76, 0.7, 0.61))   # guarida: penumbra sepia, el sol y la lámpara contrastan
 
 
 func _extras() -> void:

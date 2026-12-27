@@ -5,6 +5,7 @@
 shader_type spatial;
 render_mode cull_disabled, depth_draw_opaque, world_vertex_coords, fog_disabled, specular_disabled;
 
+#define PASADA_SOMBRA
 #include "res://shaders/palabras_comun.gdshaderinc"
 
 uniform float umbral_sombra = 0.06;

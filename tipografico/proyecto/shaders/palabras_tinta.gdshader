@@ -10,6 +10,8 @@ void vertex() {
 	vec2 l; vec4 ce; float ti;
 	palabra_vertex(VERTEX, UV, MODEL_MATRIX, INSTANCE_CUSTOM, CAMERA_POSITION_WORLD, l, ce, ti);
 	v_luv = l; v_celda = ce; v_tinta = ti;
+	// sin tinta todos sus píxeles se descartarían: triángulo degenerado (mismo resultado, sin rasterizar)
+	if (ti < 0.003) { VERTEX = vec3(0.0); }
 }
 
 void fragment() {

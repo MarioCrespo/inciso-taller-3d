@@ -3,7 +3,7 @@ extends Node
 ## Uso: godot --path proyecto res://scenes/habitacion.tscn -- --captura --dir=<carpeta> [--vistas=a,b]
 
 const VISTAS := {
-	"umbral": [Vector3(0.25, 0, 2.62), Vector3(-1.0, 1.35, -1.3)],
+	"umbral": [Vector3(0.25, 0, 2.9), Vector3(-1.0, 1.35, -1.3)],
 	"entrando": [Vector3(0.3, 0, 1.7), Vector3(-0.4, 1.25, -1.2)],
 	"mujer": [Vector3(-0.75, 0, 0.35), Vector3(0.15, 1.2, -1.05)],
 	"rostro": [Vector3(-0.55, 0, -1.3), Vector3(0.12, 1.6, -1.04)],

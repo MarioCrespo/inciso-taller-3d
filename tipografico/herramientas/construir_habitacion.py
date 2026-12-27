@@ -206,9 +206,9 @@ def cama():
 # ================================================================== puerta (marco y hoja abierta)
 def puerta():
     x0, x1, y1, z = PUERTA["x0"], PUERTA["x1"], PUERTA["y1"], Z1
-    caja((x0 - 0.05, (y1 + 0.1) / 2, z), (0.1, y1 + 0.1, 0.18), "puerta", "sala", alto=A * 0.5, caras=("x+", "z+", "z-"), tinta=0.7)
-    caja((x1 + 0.05, (y1 + 0.1) / 2, z), (0.1, y1 + 0.1, 0.18), "puerta", "sala", alto=A * 0.5, caras=("x-", "z+", "z-"), tinta=0.7)
-    caja(((x0 + x1) / 2, y1 + 0.05, z), (x1 - x0 + 0.2, 0.1, 0.18), "puerta", "sala", alto=A * 0.5, caras=("y-", "z+", "z-"), tinta=0.7)
+    caja((x0 - 0.05, (y1 + 0.1) / 2, z), (0.1, y1 + 0.1, 0.18), "puerta", "sala", alto=A * 0.5, caras=("x+", "z+", "z-"), tinta=0.42, hueco=0.35)
+    caja((x1 + 0.05, (y1 + 0.1) / 2, z), (0.1, y1 + 0.1, 0.18), "puerta", "sala", alto=A * 0.5, caras=("x-", "z+", "z-"), tinta=0.42, hueco=0.35)
+    caja(((x0 + x1) / 2, y1 + 0.05, z), (x1 - x0 + 0.2, 0.1, 0.18), "puerta", "sala", alto=A * 0.5, caras=("y-", "z+", "z-"), tinta=0.42, hueco=0.35)
     # hoja abierta hacia fuera unos 100°: bisagra en x1, se extiende hacia el espectador
     ang = math.radians(100)
     d = Vector((-math.cos(ang), 0, math.sin(ang)))
@@ -217,7 +217,7 @@ def puerta():
     c = bis + d * (ancho / 2) + Vector((0, (y1 - 0.02) / 2, 0))
     yaw = math.atan2(d.x, d.z) - math.pi / 2
     M = TR(c) @ RY(yaw)
-    caja((0, 0, 0), (ancho, y1 - 0.02, 0.045), "puerta", "sala", alto=A, caras=("z+", "z-", "x+", "x-"), M=M, tinta=0.55, r_arista=0.008, esp=A * 2.2, hueco=0.3)
+    caja((0, 0, 0), (ancho, y1 - 0.02, 0.045), "puerta", "sala", alto=A * 0.5, caras=("z+", "z-", "x+", "x-"), M=M, tinta=0.38, r_arista=0.008, esp=A * 1.6, hueco=0.35)
     # cuarterones (en las dos caras) y pomo
     for cz in (0.026, -0.026):
         for (py, ph) in ((0.42, 0.55), (-0.38, 0.75)):
@@ -343,24 +343,27 @@ def rasgos(MC, rx, ry, rz):
             linea(P, N2, "trazo", "mujer_rasgos", alto * 0.19, tinta=tinta, hueco=0.0, vol=0.0, minimo=0.004)
     nariz = lambda x, y: 0.018 * math.exp(-(x * x) / 0.00012) * smooth(0.012, -0.02, y) * smooth(-0.05, -0.034, y)
     for s in (-1, 1):
-        trazo([(s * 0.009, 0.021), (s * 0.02, 0.029), (s * 0.034, 0.03), (s * 0.047, 0.023)], alto=0.009, tinta=0.8)  # ceja
+        trazo([(s * 0.014, 0.025), (s * 0.026, 0.0295), (s * 0.038, 0.029), (s * 0.047, 0.023)], alto=0.007, tinta=0.55)  # ceja
         trazo([(s * 0.011, 0.002), (s * 0.019, 0.01), (s * 0.03, 0.012), (s * 0.04, 0.008), (s * 0.046, 0.002)],
-              alto=0.014)                                                                                  # párpado superior
-        trazo([(s * 0.015, 0.0), (s * 0.028, -0.004), (s * 0.042, 0.0)], alto=0.007, tinta=0.55)             # párpado inferior
+              alto=0.012, tinta=0.85)                                                                      # párpado superior
+        trazo([(s * 0.040, 0.008), (s * 0.046, 0.004), (s * 0.051, 0.0065)], alto=0.008, tinta=0.7)          # remate (pestaña)
+        trazo([(s * 0.015, 0.0), (s * 0.028, -0.004), (s * 0.042, 0.0)], alto=0.006, tinta=0.4)              # párpado inferior
         trazo([(s * 0.024, 0.009), (s * 0.026, 0.004), (s * 0.03, 0.002), (s * 0.034, 0.005), (s * 0.035, 0.01)],
-              alto=0.012, tinta=0.6)                                                                       # iris (mira arriba)
-        for k in range(4):                                                                                 # pestañas
-            x0 = s * (0.034 + 0.003 * k); y0 = 0.011 - 0.0015 * k
-            trazo([(x0, y0), (x0 + s * 0.004, y0 + 0.005)], alto=0.006, tinta=0.8)
-        trazo([(s * 0.066, 0.02), (s * 0.064, -0.025), (s * 0.054, -0.062), (s * 0.034, -0.09), (s * 0.012, -0.102)],
-              alto=0.01, tinta=0.6)                                                                        # óvalo
-        trazo([(s * 0.0035, -0.036), (s * 0.010, -0.034), (s * 0.012, -0.039), (s * 0.006, -0.043)], alto=0.008, tinta=0.85)  # aleta
-    trazo([(0.006, -0.004), (0.007, -0.02), (0.0075, -0.033)], relieve=nariz, alto=0.007, tinta=0.4)        # caballete
-    trazo([(-0.006, -0.043), (0.0, -0.045), (0.006, -0.043)], relieve=nariz, alto=0.008, tinta=0.8)         # punta
-    trazo([(-0.017, -0.06), (-0.008, -0.055), (-0.003, -0.056), (0.0, -0.0545), (0.003, -0.056), (0.008, -0.055), (0.017, -0.06)],
-          alto=0.011, tinta=0.9)                                                                           # labio superior
-    trazo([(-0.017, -0.0605), (0.0, -0.062), (0.017, -0.0605)], alto=0.007, tinta=0.9)                      # comisura
-    trazo([(-0.012, -0.066), (0.0, -0.071), (0.012, -0.066)], alto=0.01, tinta=0.7)                        # labio inferior
+              alto=0.011, tinta=0.55)                                                                      # iris (mira arriba)
+        ovalo = [(s * 0.066, 0.02), (s * 0.064, -0.025), (s * 0.054, -0.062), (s * 0.034, -0.09), (s * 0.012, -0.102)]
+        if s < 0:
+            ovalo = [(s * 0.063, -0.03)] + ovalo[2:]                                                       # lado iluminado: sin sien
+        trazo(ovalo, alto=0.01, tinta=0.6 if s > 0 else 0.3)                                               # óvalo
+    # nariz asimétrica: caballete y aleta en el lado de sombra, apenas una fosa en el de luz
+    trazo([(0.008, -0.002), (0.009, -0.018), (0.010, -0.031), (0.007, -0.038)], relieve=nariz, alto=0.007, tinta=0.45)
+    trazo([(-0.004, -0.044), (0.001, -0.046), (0.006, -0.045), (0.011, -0.041)], relieve=nariz, alto=0.007, tinta=0.65)
+    trazo([(-0.010, -0.041), (-0.006, -0.044)], alto=0.006, tinta=0.4)
+    # boca entreabierta: labio superior leve, comisura partida (lo más oscuro), sombra del labio inferior
+    trazo([(-0.014, -0.0595), (-0.006, -0.0565), (-0.002, -0.0575), (0.0, -0.0565), (0.002, -0.0575), (0.006, -0.0565), (0.014, -0.0595)],
+          alto=0.008, tinta=0.55)
+    trazo([(-0.015, -0.060), (-0.005, -0.0615), (-0.0012, -0.061)], alto=0.008, tinta=0.95)
+    trazo([(0.0012, -0.061), (0.005, -0.0615), (0.015, -0.060)], alto=0.008, tinta=0.95)
+    trazo([(-0.007, -0.0685), (0.0, -0.0705), (0.007, -0.0685)], alto=0.006, tinta=0.4)
     trazo([(-0.006, -0.082), (0.0, -0.084), (0.006, -0.082)], alto=0.006, tinta=0.35)                      # barbilla
 
 
@@ -375,7 +378,7 @@ def pelo(M, MC, rx, ry, rz):
     def r_cuerpo(phi_l, y):
         rxb, rzb = (0.17, 0.115) if y < 1.38 else (0.075, 0.07)
         return 1.0 / math.sqrt((math.sin(phi_l) / rxb) ** 2 + (math.cos(phi_l) / rzb) ** 2)
-    N_MECHONES = 150
+    N_MECHONES = 110
     for i in range(N_MECHONES):
         phi0 = rng.uniform(0.18, 2 * math.pi - 0.18)
         if phi0 > math.pi:
@@ -432,8 +435,8 @@ def pelo(M, MC, rx, ry, rz):
             nor.append((M.to_3x3() @ n).normalized() if n.length > 1e-6 else Vector((0, 1, 0)))
         m = len(pts)
         vol = [0.06 + 0.5 * smooth(0.75, 1.0, k / (m - 1)) for k in range(m)]
-        ti = [rng.uniform(0.28, 0.5) - 0.25 * smooth(0.8, 1.0, k / (m - 1)) for k in range(m)]
-        linea(pts, nor, "pelo", "mujer_pelo", rng.uniform(0.022, 0.029), tintas=ti, vols=vol, hueco=0.15)
+        ti = [rng.uniform(0.34, 0.6) - 0.25 * smooth(0.8, 1.0, k / (m - 1)) for k in range(m)]
+        linea(pts, nor, "pelo", "mujer_pelo", rng.uniform(0.022, 0.029), tintas=ti, vols=vol, hueco=0.25 if frontal else 0.12)
 
 
 # ================================================================== cáscara (Blender)
@@ -515,7 +518,7 @@ def principal():
     extra = {"sala": {"x": [X0, X1], "z": [Z0, Z1], "alto": ALTO_SALA}, "ventana": VENT, "puerta": PUERTA,
              "silla": {"pos": list(SILLA["pos"]), "yaw": SILLA["yaw"]},
              "mujer": {"pos": list(MUJER["pos"]), "yaw": MUJER["yaw"]},
-             "sol_hacia_luz": list(SOL_DIR), "inicio": [0.25, 0.0, 2.62]}
+             "sol_hacia_luz": list(SOL_DIR), "inicio": [0.25, 0.0, 2.9]}
     E.escribir_guia(os.path.join(DEST, "habitacion_guia.json"), extra)
     por_g = {}
     for l in E.LINEAS:

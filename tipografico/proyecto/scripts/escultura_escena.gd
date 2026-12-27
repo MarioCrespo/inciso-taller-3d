@@ -25,25 +25,29 @@ var render := "tinta"
 
 ## parámetros por grupo de render: uniforms del shader + número de fragmentos que emanan
 var grupos_render := {
-	"sala": {"fragmentos": 260},
+	## jerarquía: siluetas firmes (realce de contorno) y profundidad (lo lejano se aclara)
+	"sala": {"fragmentos": 260, "shader": {"realce_contorno": 0.45, "fundido_lejano_ini": 4.5, "fundido_lejano_fin": 11.0}},
 	"cortina": {"fragmentos": 90, "shader": {"balanceo": 0.045, "balanceo_pivote": 2.66, "balanceo_largo": 2.5,
 		"balanceo_dir": Vector3(1.0, 0.1, 0.35), "balanceo_frec": 0.5, "balanceo_k_xz": 0.6,
-		"densidad_tinta": 0.72, "realce_contorno": 0.5}},
-	"cama": {"fragmentos": 30},
+		"densidad_tinta": 0.58, "realce_contorno": 0.5, "rafaga_mezcla": 1.0, "rafaga_retraso": 0.0}},
+	"cama": {"fragmentos": 30, "shader": {"realce_contorno": 0.5}},
 	## la mujer respira (pecho) y su pelo y vestido se mecen como tela entera, despacio, como bajo el agua
-	"mujer": {"fragmentos": 50, "shader": {"resp_pecho": 0.004}},
-	"mujer_rasgos": {"fragmentos": 0, "shader": {"grosor": 0.1, "densidad_tinta": 1.25}},
+	"mujer": {"fragmentos": 50, "shader": {"resp_pecho": 0.004, "densidad_tinta": 1.1}},
+	"mujer_rasgos": {"fragmentos": 0, "shader": {"grosor": 0.08, "densidad_tinta": 1.15}},
 	"mujer_vestido": {"fragmentos": 70, "shader": {"balanceo": 0.018, "balanceo_pivote": 1.0, "balanceo_largo": 0.95,
 		"balanceo_dir": Vector3(1.0, 0.0, 0.4), "balanceo_frec": 0.42, "balanceo_k_xz": 0.15, "balanceo_k_y": 3.0,
-		"resp_pecho": 0.004, "densidad_tinta": 0.78, "realce_contorno": 0.5}},
+		"resp_pecho": 0.004, "densidad_tinta": 0.92, "realce_contorno": 0.6, "rafaga_mezcla": 0.9, "rafaga_retraso": 0.6}},
 	"mujer_pelo": {"fragmentos": 80, "shader": {"balanceo": 0.032, "balanceo_pivote": 1.5, "balanceo_largo": 0.5,
 		"balanceo_dir": Vector3(0.9, 0.05, 0.5), "balanceo_frec": 0.45, "balanceo_k_xz": 0.15, "balanceo_k_y": 3.0,
-		"resp_pecho": 0.004, "densidad_tinta": 0.68, "realce_contorno": 0.55}},
+		"resp_pecho": 0.004, "densidad_tinta": 0.9, "realce_contorno": 0.85, "grosor": 0.0,
+		"rafaga_mezcla": 0.7, "rafaga_retraso": 0.8}},
 }
 var aire := {"n": 900, "centro": Vector3(0, 1.3, -0.3), "radio": Vector3(2.0, 1.3, 2.4)}
 ## capa onírica: [grupo del léxico, número, centro, radio]
 var oniricas: Array = []
 var dir_luz := Vector3(-0.72, 0.62, -0.30)
+## las palabras pegadas a la cámara se desvanecen (m): evita pantallas llenas de letras gigantes
+var fundido_cercano := 0.45
 
 var materiales: Array[ShaderMaterial] = []
 var materiales_trazo: Array[ShaderMaterial] = []
@@ -312,6 +316,7 @@ func _crear_multimesh(at: Dictionary) -> void:
 			m.set_shader_parameter("columnas", float(at_rg["columnas"]))
 			m.set_shader_parameter("filas", float(at_rg["filas"]))
 			m.set_shader_parameter("dir_luz", dir_luz)
+			m.set_shader_parameter("fundido_cercano_fin", fundido_cercano)
 			var sh: Dictionary = cfg.get("shader", {})
 			for k in sh:
 				m.set_shader_parameter(k, sh[k])

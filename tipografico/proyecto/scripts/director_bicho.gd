@@ -82,7 +82,7 @@ func _cambiar(e: String) -> void:
 			_vel = _rng.randf_range(0.6, 1.1)
 			_objetivo = _punto_oculto(_rng.randf_range(3.0, 4.8), 0.04)
 		"acecho":
-			_dur_estado = _rng.randf_range(3.5, 9.0)
+			_dur_estado = _rng.randf_range(6.0, 10.0)   # silencio total: se le espera sin oírlo
 			_vel = 0.0
 		"cruzar":
 			_dur_estado = 1.6

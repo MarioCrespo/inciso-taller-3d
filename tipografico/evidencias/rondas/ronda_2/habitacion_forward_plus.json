@@ -1,0 +1,42 @@
+{
+ "escena": {
+  "instancias": 22236,
+  "lineas": 1503,
+  "ms_construccion": 1041,
+  "ms_json": 265,
+  "por_grupo": {
+   "cama": 1017,
+   "cortina": 3846,
+   "mujer": 961,
+   "mujer_pelo": 1582,
+   "mujer_vestido": 977,
+   "sala": 11741
+  }
+ },
+ "gpu": "AMD Radeon(TM) Graphics",
+ "renderer": "forward_plus",
+ "silla": {
+  "alto_palabra_m": 0.045,
+  "caligrafia": "pluma",
+  "densidad": "baja",
+  "instancias": 751,
+  "ms_construccion": 244,
+  "por_componente": {
+   "aire": 40,
+   "asiento": 78,
+   "asiento_trenzado": 105,
+   "fragmentos": 110,
+   "halo": 24,
+   "patas": 63,
+   "respaldo": 258,
+   "travesaño": 73
+  },
+  "render": "tinta"
+ },
+ "vistas": {
+  "umbral": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/rondas/ronda_2/habitacion_umbral.png",
+   "fps": 59
+  }
+ }
+}
