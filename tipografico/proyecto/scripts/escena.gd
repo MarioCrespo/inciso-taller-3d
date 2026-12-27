@@ -44,6 +44,10 @@ var _guardar_en := -1.0
 var ms_ultima_reconstruccion := 0
 var prueba := false
 var hud: Label
+var rotulo: VBoxContainer               ## rótulo fijo arriba: estilo, paleta y teclas (H lo oculta)
+var _rotulo_titulo: Label
+var _rotulo_ayuda: Label
+var rotulo_visible := true
 var panel: Control
 var _hud_t := 0.0
 
@@ -82,6 +86,7 @@ func _ready():
 	_aplicar_paleta()
 	_preparar_variante()
 	reconstruir()
+	_actualizar_rotulo()
 	_colisiones()
 	jugador.global_position = Vector3(0.45, 0.0, 2.45)
 	jugador.mirar_hacia(CENTRO_SILLA + Vector3(0, 0.1, 0))
@@ -265,6 +270,7 @@ func guardar_config() -> void:
 	cf.set_value("ultimo", "estado", estado())
 	cf.set_value("ultimo", "ajustes_por_variante", ajustes)
 	cf.set_value("favoritos", "lista", favoritos)
+	cf.set_value("interfaz", "rotulo_visible", rotulo_visible)
 	cf.save(ruta_config)
 
 
@@ -283,6 +289,7 @@ func _cargar_config() -> void:
 	escultura.caligrafia = e.get("caligrafia", escultura.caligrafia)
 	escultura.render = e.get("render", escultura.render)
 	favoritos = cf.get_value("favoritos", "lista", [])
+	rotulo_visible = cf.get_value("interfaz", "rotulo_visible", true)
 
 
 # ------------------------------------------------------------------ interfaz
@@ -295,15 +302,50 @@ func _crear_ui() -> void:
 	hud.add_theme_constant_override("outline_size", 4)
 	hud.modulate.a = 0.0
 	$UI.add_child(hud)
+	rotulo = VBoxContainer.new()
+	rotulo.set_anchors_preset(Control.PRESET_CENTER_TOP)
+	rotulo.anchor_left = 0.0; rotulo.anchor_right = 1.0
+	rotulo.offset_left = 0; offset_right_cero(rotulo)
+	rotulo.offset_top = 12
+	rotulo.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	rotulo.add_theme_constant_override("separation", 2)
+	_rotulo_titulo = Label.new()
+	_rotulo_titulo.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_rotulo_titulo.add_theme_font_size_override("font_size", 22)
+	_rotulo_ayuda = Label.new()
+	_rotulo_ayuda.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_rotulo_ayuda.add_theme_font_size_override("font_size", 14)
+	_rotulo_ayuda.text = "Estilo: 0 original · 1 caligráfica · 2 etérea · 3 evaporación · 4 reconstrucción     Color: P (o F1 F2 F3)     Tab ajustes · F5 guardar · F6 favoritos · H ocultar"
+	for l in [_rotulo_titulo, _rotulo_ayuda]:
+		l.add_theme_color_override("font_outline_color", Color(1, 1, 1, 0.85))
+		l.add_theme_constant_override("outline_size", 5)
+		l.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		rotulo.add_child(l)
+	$UI.add_child(rotulo)
 	panel = preload("res://scripts/panel_estetica.gd").new()
 	panel.escena = self
 	$UI.add_child(panel)
 	panel.hide()
 
 
-func _mostrar_hud(texto := "") -> void:
-	if hud == null:
+func offset_right_cero(c: Control) -> void:
+	c.offset_right = 0
+
+
+func _actualizar_rotulo() -> void:
+	if rotulo == null:
 		return
+	rotulo.visible = rotulo_visible and (not prueba or args.has("con_rotulo")) and not get_tree().paused
+	_rotulo_titulo.text = "%s   ·   %s" % [Estilos.VARIANTES[variante]["nombre"], Estilos.PALETAS[paleta]["nombre"]]
+	var t: Vector3 = Estilos.PALETAS[paleta]["tinta"]
+	_rotulo_titulo.add_theme_color_override("font_color", Color(t.x, t.y, t.z))
+	_rotulo_ayuda.add_theme_color_override("font_color", Color(t.x, t.y, t.z, 0.8))
+
+
+func _mostrar_hud(texto := "") -> void:
+	_actualizar_rotulo()
+	if hud == null or (texto == "" and rotulo.visible):
+		return                       # el rótulo de arriba ya lo dice; abajo solo avisos (guardado, favoritos)
 	hud.text = texto if texto != "" else descripcion()
 	var t: Vector3 = Estilos.PALETAS[paleta]["tinta"]
 	hud.add_theme_color_override("font_color", Color(t.x, t.y, t.z))
@@ -344,6 +386,10 @@ func _input(event):
 			guardar_favorito()
 		elif k == KEY_F6:
 			cargar_favorito(_fav_actual + 1)
+		elif k == KEY_H:
+			rotulo_visible = not rotulo_visible
+			_actualizar_rotulo()
+			_cambio()
 		else:
 			return
 		get_viewport().set_input_as_handled()
@@ -434,6 +480,7 @@ func _alternar_pausa():
 		panel.hide()
 		jugador.captura_bloqueada = false
 	get_tree().paused = p
+	_actualizar_rotulo()
 	if p:
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 		menu.abrir()

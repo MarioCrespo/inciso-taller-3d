@@ -3,25 +3,25 @@
     {
       "archivo": "v0_original__p0_sepia.png",
       "camara_intacta": true,
-      "fraccion_tinta": 0.0127,
+      "fraccion_tinta": 0.0126,
       "instancias": 1069
     },
     {
       "archivo": "v0_original__p1_negro.png",
       "camara_intacta": true,
-      "fraccion_tinta": 0.0108,
+      "fraccion_tinta": 0.0107,
       "instancias": 1069
     },
     {
       "archivo": "v0_original__p2_azul.png",
       "camara_intacta": true,
-      "fraccion_tinta": 0.0101,
+      "fraccion_tinta": 0.01,
       "instancias": 1069
     },
     {
       "archivo": "v1_caligrafica__p0_sepia.png",
       "camara_intacta": true,
-      "fraccion_tinta": 0.0183,
+      "fraccion_tinta": 0.0182,
       "instancias": 579
     },
     {
@@ -33,7 +33,7 @@
     {
       "archivo": "v1_caligrafica__p2_azul.png",
       "camara_intacta": true,
-      "fraccion_tinta": 0.0161,
+      "fraccion_tinta": 0.0162,
       "instancias": 579
     },
     {
@@ -75,7 +75,7 @@
     {
       "archivo": "v4_reconstruccion__p0_sepia.png",
       "camara_intacta": true,
-      "fraccion_tinta": 0.012,
+      "fraccion_tinta": 0.0121,
       "instancias": 1161
     },
     {
@@ -105,34 +105,34 @@
   },
   "fps": {
     "caligrafica": {
-      "fps_1pc_bajo": 134.2,
-      "fps_medio": 168.9,
+      "fps_1pc_bajo": 126.3,
+      "fps_medio": 166.4,
       "instancias": 579,
-      "ms_reconstruccion": 23
+      "ms_reconstruccion": 27
     },
     "eterea": {
-      "fps_1pc_bajo": 119.2,
-      "fps_medio": 154.2,
+      "fps_1pc_bajo": 116.3,
+      "fps_medio": 157.4,
       "instancias": 1569,
-      "ms_reconstruccion": 33
+      "ms_reconstruccion": 35
     },
     "evaporacion": {
-      "fps_1pc_bajo": 121.2,
-      "fps_medio": 155.6,
+      "fps_1pc_bajo": 119.8,
+      "fps_medio": 156.2,
       "instancias": 1372,
-      "ms_reconstruccion": 33
+      "ms_reconstruccion": 34
     },
     "original": {
-      "fps_1pc_bajo": 124.4,
-      "fps_medio": 158.3,
+      "fps_1pc_bajo": 115.4,
+      "fps_medio": 155.9,
       "instancias": 1069,
-      "ms_reconstruccion": 23
+      "ms_reconstruccion": 34
     },
     "reconstruccion": {
-      "fps_1pc_bajo": 119.8,
-      "fps_medio": 156.4,
+      "fps_1pc_bajo": 128.5,
+      "fps_medio": 161.8,
       "instancias": 1161,
-      "ms_reconstruccion": 31
+      "ms_reconstruccion": 24
     }
   },
   "gpu": "AMD Radeon(TM) Graphics",
@@ -143,56 +143,56 @@
   "teclas": {
     "0": {
       "camara_intacta": true,
-      "ms_reconstruccion": 24,
+      "ms_reconstruccion": 32,
       "ok": true,
       "paleta": 0,
       "variante": 0
     },
     "1": {
       "camara_intacta": true,
-      "ms_reconstruccion": 26,
+      "ms_reconstruccion": 35,
       "ok": true,
       "paleta": 0,
       "variante": 1
     },
     "2": {
       "camara_intacta": true,
-      "ms_reconstruccion": 39,
+      "ms_reconstruccion": 29,
       "ok": true,
       "paleta": 0,
       "variante": 2
     },
     "3": {
       "camara_intacta": true,
-      "ms_reconstruccion": 34,
+      "ms_reconstruccion": 24,
       "ok": true,
       "paleta": 0,
       "variante": 3
     },
     "4": {
       "camara_intacta": true,
-      "ms_reconstruccion": 28,
+      "ms_reconstruccion": 35,
       "ok": true,
       "paleta": 0,
       "variante": 4
     },
     "F1": {
       "camara_intacta": true,
-      "ms_reconstruccion": 24,
+      "ms_reconstruccion": 32,
       "ok": true,
       "paleta": 0,
       "variante": 0
     },
     "F3": {
       "camara_intacta": true,
-      "ms_reconstruccion": 24,
+      "ms_reconstruccion": 32,
       "ok": true,
       "paleta": 2,
       "variante": 0
     },
     "P": {
       "camara_intacta": true,
-      "ms_reconstruccion": 24,
+      "ms_reconstruccion": 32,
       "ok": true,
       "paleta": 1,
       "variante": 0

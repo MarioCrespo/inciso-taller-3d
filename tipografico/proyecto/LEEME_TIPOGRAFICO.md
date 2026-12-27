@@ -19,13 +19,15 @@ Fase 1: solo la silla. No incluye habitaciones, chica, puzles, monstruo ni sonid
 | Paleta | P (siguiente), F1 / F2 / F3 (directa) | cruceta ↑ ↓ |
 | Panel de estética (sin pausa) | Tab | — |
 | Guardar favorito / siguiente favorito | F5 / F6 | — |
+| Mostrar u ocultar el rótulo de arriba | H | — |
 
 Se mueve libremente desde el principio. No hay cuerpo, manos ni linterna. La silla tiene una colisión
 invisible y simple, y el recinto tiene un límite circular invisible de 9 m.
 
 ## Variantes y paletas
-Al cambiar de variante o de paleta no se reinicia nada y la cámara no se mueve. Durante 2,6 s aparece
-abajo a la izquierda el nombre de la combinación, y luego se desvanece.
+Arriba hay un rótulo fijo con la variante y la paleta activas y las teclas (H lo oculta; la preferencia se guarda).
+Al cambiar de variante o de paleta no se reinicia nada y la cámara no se mueve. Abajo a la izquierda aparecen
+solo avisos breves, como «Guardado» o el favorito cargado.
 
 | Tecla | Variante | Qué hace |
 |---|---|---|
