@@ -1,0 +1,64 @@
+{
+  "escultura": {
+    "alto_palabra_m": 0.045,
+    "caligrafia": "pluma",
+    "densidad": "baja",
+    "instancias": 1069,
+    "ms_construccion": 264,
+    "por_componente": {
+      "aire": 260,
+      "asiento": 78,
+      "asiento_trenzado": 105,
+      "fragmentos": 200,
+      "halo": 32,
+      "patas": 63,
+      "respaldo": 258,
+      "travesaño": 73
+    },
+    "render": "tinta"
+  },
+  "gpu": "AMD Radeon(TM) Graphics",
+  "renderer": "gl_compatibility",
+  "vistas": [
+    {
+      "archivo": "01_frontal_3m.png",
+      "fraccion_tinta": 0.0076,
+      "vista": "01_frontal_3m"
+    },
+    {
+      "archivo": "02_tres_cuartos.png",
+      "fraccion_tinta": 0.0096,
+      "vista": "02_tres_cuartos"
+    },
+    {
+      "archivo": "03_lateral.png",
+      "fraccion_tinta": 0.0089,
+      "vista": "03_lateral"
+    },
+    {
+      "archivo": "04_trasera.png",
+      "fraccion_tinta": 0.0103,
+      "vista": "04_trasera"
+    },
+    {
+      "archivo": "05_cercana_asiento.png",
+      "fraccion_tinta": 0.0499,
+      "vista": "05_cercana_asiento"
+    },
+    {
+      "archivo": "06_cercana_respaldo.png",
+      "fraccion_tinta": 0.0338,
+      "vista": "06_cercana_respaldo"
+    },
+    {
+      "archivo": "07_lejos_4m.png",
+      "fraccion_tinta": 0.0044,
+      "vista": "07_lejos_4m"
+    },
+    {
+      "archivo": "08_baja_patas.png",
+      "fraccion_tinta": 0.032,
+      "vista": "08_baja_patas"
+    }
+  ]
+}

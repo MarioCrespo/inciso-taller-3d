@@ -1,0 +1,187 @@
+{
+  "A_pluma_tinta_baja": {
+    "escultura": {
+      "alto_palabra_m": 0.045,
+      "caligrafia": "pluma",
+      "densidad": "baja",
+      "instancias": 1069,
+      "ms_construccion": 18,
+      "por_componente": {
+        "aire": 260,
+        "asiento": 78,
+        "asiento_trenzado": 105,
+        "fragmentos": 200,
+        "halo": 32,
+        "patas": 63,
+        "respaldo": 258,
+        "travesaño": 73
+      },
+      "render": "tinta"
+    },
+    "vistas": [
+      {
+        "archivo": "A_pluma_tinta_baja__02_tres_cuartos.png",
+        "fraccion_tinta": 0.0061,
+        "vista": "02_tres_cuartos"
+      },
+      {
+        "archivo": "A_pluma_tinta_baja__03_lateral.png",
+        "fraccion_tinta": 0.0068,
+        "vista": "03_lateral"
+      },
+      {
+        "archivo": "A_pluma_tinta_baja__05_cercana_asiento.png",
+        "fraccion_tinta": 0.0345,
+        "vista": "05_cercana_asiento"
+      }
+    ]
+  },
+  "B_fuente_tinta_baja": {
+    "escultura": {
+      "alto_palabra_m": 0.045,
+      "caligrafia": "fuente",
+      "densidad": "baja",
+      "instancias": 1055,
+      "ms_construccion": 136,
+      "por_componente": {
+        "aire": 260,
+        "asiento": 76,
+        "asiento_trenzado": 111,
+        "fragmentos": 200,
+        "halo": 32,
+        "patas": 55,
+        "respaldo": 248,
+        "travesaño": 73
+      },
+      "render": "tinta"
+    },
+    "vistas": [
+      {
+        "archivo": "B_fuente_tinta_baja__02_tres_cuartos.png",
+        "fraccion_tinta": 0.0072,
+        "vista": "02_tres_cuartos"
+      },
+      {
+        "archivo": "B_fuente_tinta_baja__03_lateral.png",
+        "fraccion_tinta": 0.007,
+        "vista": "03_lateral"
+      },
+      {
+        "archivo": "B_fuente_tinta_baja__05_cercana_asiento.png",
+        "fraccion_tinta": 0.0394,
+        "vista": "05_cercana_asiento"
+      }
+    ]
+  },
+  "C_pluma_recorte_baja": {
+    "escultura": {
+      "alto_palabra_m": 0.045,
+      "caligrafia": "pluma",
+      "densidad": "baja",
+      "instancias": 1069,
+      "ms_construccion": 135,
+      "por_componente": {
+        "aire": 260,
+        "asiento": 78,
+        "asiento_trenzado": 105,
+        "fragmentos": 200,
+        "halo": 32,
+        "patas": 63,
+        "respaldo": 258,
+        "travesaño": 73
+      },
+      "render": "recorte"
+    },
+    "vistas": [
+      {
+        "archivo": "C_pluma_recorte_baja__02_tres_cuartos.png",
+        "fraccion_tinta": 0.0093,
+        "vista": "02_tres_cuartos"
+      },
+      {
+        "archivo": "C_pluma_recorte_baja__03_lateral.png",
+        "fraccion_tinta": 0.0101,
+        "vista": "03_lateral"
+      },
+      {
+        "archivo": "C_pluma_recorte_baja__05_cercana_asiento.png",
+        "fraccion_tinta": 0.0518,
+        "vista": "05_cercana_asiento"
+      }
+    ]
+  },
+  "D_pluma_tinta_media": {
+    "escultura": {
+      "alto_palabra_m": 0.032,
+      "caligrafia": "pluma",
+      "densidad": "media",
+      "instancias": 2637,
+      "ms_construccion": 29,
+      "por_componente": {
+        "aire": 520,
+        "asiento": 292,
+        "asiento_trenzado": 224,
+        "fragmentos": 380,
+        "halo": 48,
+        "patas": 221,
+        "respaldo": 752,
+        "travesaño": 200
+      },
+      "render": "tinta"
+    },
+    "vistas": [
+      {
+        "archivo": "D_pluma_tinta_media__02_tres_cuartos.png",
+        "fraccion_tinta": 0.0086,
+        "vista": "02_tres_cuartos"
+      },
+      {
+        "archivo": "D_pluma_tinta_media__03_lateral.png",
+        "fraccion_tinta": 0.0082,
+        "vista": "03_lateral"
+      },
+      {
+        "archivo": "D_pluma_tinta_media__05_cercana_asiento.png",
+        "fraccion_tinta": 0.045,
+        "vista": "05_cercana_asiento"
+      }
+    ]
+  },
+  "E_pluma_tinta_alta": {
+    "escultura": {
+      "alto_palabra_m": 0.024,
+      "caligrafia": "pluma",
+      "densidad": "alta",
+      "instancias": 5642,
+      "ms_construccion": 51,
+      "por_componente": {
+        "aire": 900,
+        "asiento": 716,
+        "asiento_trenzado": 409,
+        "fragmentos": 700,
+        "halo": 72,
+        "patas": 515,
+        "respaldo": 1838,
+        "travesaño": 492
+      },
+      "render": "tinta"
+    },
+    "vistas": [
+      {
+        "archivo": "E_pluma_tinta_alta__02_tres_cuartos.png",
+        "fraccion_tinta": 0.0105,
+        "vista": "02_tres_cuartos"
+      },
+      {
+        "archivo": "E_pluma_tinta_alta__03_lateral.png",
+        "fraccion_tinta": 0.0097,
+        "vista": "03_lateral"
+      },
+      {
+        "archivo": "E_pluma_tinta_alta__05_cercana_asiento.png",
+        "fraccion_tinta": 0.0565,
+        "vista": "05_cercana_asiento"
+      }
+    ]
+  }
+}

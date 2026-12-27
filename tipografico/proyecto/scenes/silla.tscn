@@ -1,0 +1,61 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/escena.gd" id="1_esc"]
+[ext_resource type="Script" path="res://scripts/escultura_silla.gd" id="2_escultura"]
+[ext_resource type="PackedScene" path="res://addons/goat/main_scenes/Player.tscn" id="3_player"]
+[ext_resource type="Script" path="res://scripts/jugador_tipografico.gd" id="4_jugador"]
+[ext_resource type="Script" path="res://scripts/menu_pausa.gd" id="5_menu"]
+[ext_resource type="Shader" path="res://shaders/suelo.gdshader" id="6_suelo"]
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 1
+background_color = Color(0.953, 0.914, 0.851, 1)
+ambient_light_source = 1
+reflected_light_source = 1
+tonemap_mode = 0
+tonemap_exposure = 1.0
+
+[sub_resource type="ShaderMaterial" id="MatSuelo"]
+render_priority = 0
+shader = ExtResource("6_suelo")
+
+[sub_resource type="PlaneMesh" id="Plano"]
+material = SubResource("MatSuelo")
+size = Vector2(60, 60)
+
+[node name="Silla" type="Node3D"]
+script = ExtResource("1_esc")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env")
+
+[node name="Sol" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.69, -0.42, -0.59, 0, 0.81, -0.58, 0.72, 0.4, 0.56, -2, 3.5, -2)
+light_color = Color(1, 0.96, 0.9, 1)
+light_angular_distance = 0.0
+shadow_enabled = true
+shadow_bias = 0.02
+shadow_normal_bias = 0.0
+shadow_blur = 2.2
+directional_shadow_mode = 1
+directional_shadow_max_distance = 9.0
+
+[node name="Suelo" type="MeshInstance3D" parent="."]
+mesh = SubResource("Plano")
+cast_shadow = 0
+
+[node name="Escultura" type="Node3D" parent="."]
+script = ExtResource("2_escultura")
+
+[node name="Player" parent="." instance=ExtResource("3_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 0, 3.35)
+script = ExtResource("4_jugador")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="MenuPausa" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("5_menu")

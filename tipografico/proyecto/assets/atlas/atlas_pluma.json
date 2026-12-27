@@ -1,0 +1,958 @@
+{
+ "tecnica": "pluma procedural (campo de distancia)",
+ "celda": [
+  512,
+  128
+ ],
+ "columnas": 8,
+ "filas": 32,
+ "px_por_xheight": 38.0,
+ "y_rango": [
+  -0.95,
+  1.95
+ ],
+ "dispersion_px": 10.0,
+ "celdas_usadas": 141,
+ "palabras": {
+  "mueble": [
+   {
+    "indice": 0,
+    "fraccion": 0.4349,
+    "aspecto": 1.7395,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 1,
+    "fraccion": 0.4482,
+    "aspecto": 1.793,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 2,
+    "fraccion": 0.4575,
+    "aspecto": 1.8298,
+    "tipo": "palabra"
+   }
+  ],
+  "asiento": [
+   {
+    "indice": 3,
+    "fraccion": 0.5162,
+    "aspecto": 2.0649,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 4,
+    "fraccion": 0.5075,
+    "aspecto": 2.03,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 5,
+    "fraccion": 0.5169,
+    "aspecto": 2.0677,
+    "tipo": "palabra"
+   }
+  ],
+  "silla": [
+   {
+    "indice": 6,
+    "fraccion": 0.3485,
+    "aspecto": 1.394,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 7,
+    "fraccion": 0.3509,
+    "aspecto": 1.4035,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 8,
+    "fraccion": 0.3458,
+    "aspecto": 1.383,
+    "tipo": "palabra"
+   }
+  ],
+  "plegable": [
+   {
+    "indice": 9,
+    "fraccion": 0.5965,
+    "aspecto": 2.386,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 10,
+    "fraccion": 0.5857,
+    "aspecto": 2.3427,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 11,
+    "fraccion": 0.5986,
+    "aspecto": 2.3942,
+    "tipo": "palabra"
+   }
+  ],
+  "de": [
+   {
+    "indice": 12,
+    "fraccion": 0.1862,
+    "aspecto": 0.7446,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 13,
+    "fraccion": 0.1963,
+    "aspecto": 0.785,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 14,
+    "fraccion": 0.2013,
+    "aspecto": 0.8051,
+    "tipo": "palabra"
+   }
+  ],
+  "escritorio": [
+   {
+    "indice": 15,
+    "fraccion": 0.6763,
+    "aspecto": 2.7052,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 16,
+    "fraccion": 0.6831,
+    "aspecto": 2.7323,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 17,
+    "fraccion": 0.6691,
+    "aspecto": 2.6764,
+    "tipo": "palabra"
+   }
+  ],
+  "comedor": [
+   {
+    "indice": 18,
+    "fraccion": 0.552,
+    "aspecto": 2.208,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 19,
+    "fraccion": 0.5447,
+    "aspecto": 2.1788,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 20,
+    "fraccion": 0.5386,
+    "aspecto": 2.1542,
+    "tipo": "palabra"
+   }
+  ],
+  "sillón": [
+   {
+    "indice": 21,
+    "fraccion": 0.4152,
+    "aspecto": 1.6609,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 22,
+    "fraccion": 0.4082,
+    "aspecto": 1.6327,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 23,
+    "fraccion": 0.396,
+    "aspecto": 1.5839,
+    "tipo": "palabra"
+   }
+  ],
+  "taburete": [
+   {
+    "indice": 24,
+    "fraccion": 0.5624,
+    "aspecto": 2.2496,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 25,
+    "fraccion": 0.5827,
+    "aspecto": 2.3307,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 26,
+    "fraccion": 0.5668,
+    "aspecto": 2.2672,
+    "tipo": "palabra"
+   }
+  ],
+  "banco": [
+   {
+    "indice": 27,
+    "fraccion": 0.4139,
+    "aspecto": 1.6556,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 28,
+    "fraccion": 0.4044,
+    "aspecto": 1.6174,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 29,
+    "fraccion": 0.4204,
+    "aspecto": 1.6815,
+    "tipo": "palabra"
+   }
+  ],
+  "butaca": [
+   {
+    "indice": 30,
+    "fraccion": 0.4897,
+    "aspecto": 1.9588,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 31,
+    "fraccion": 0.4797,
+    "aspecto": 1.9187,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 32,
+    "fraccion": 0.4717,
+    "aspecto": 1.887,
+    "tipo": "palabra"
+   }
+  ],
+  "sillita": [
+   {
+    "indice": 33,
+    "fraccion": 0.456,
+    "aspecto": 1.8241,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 34,
+    "fraccion": 0.4532,
+    "aspecto": 1.8129,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 35,
+    "fraccion": 0.4644,
+    "aspecto": 1.8578,
+    "tipo": "palabra"
+   }
+  ],
+  "sillería": [
+   {
+    "indice": 36,
+    "fraccion": 0.5391,
+    "aspecto": 2.1565,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 37,
+    "fraccion": 0.5225,
+    "aspecto": 2.09,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 38,
+    "fraccion": 0.5158,
+    "aspecto": 2.0631,
+    "tipo": "palabra"
+   }
+  ],
+  "sentarse": [
+   {
+    "indice": 39,
+    "fraccion": 0.5494,
+    "aspecto": 2.1976,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 40,
+    "fraccion": 0.5764,
+    "aspecto": 2.3054,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 41,
+    "fraccion": 0.5765,
+    "aspecto": 2.306,
+    "tipo": "palabra"
+   }
+  ],
+  "apoyarse": [
+   {
+    "indice": 42,
+    "fraccion": 0.6269,
+    "aspecto": 2.5078,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 43,
+    "fraccion": 0.6144,
+    "aspecto": 2.4576,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 44,
+    "fraccion": 0.6115,
+    "aspecto": 2.4462,
+    "tipo": "palabra"
+   }
+  ],
+  "descansar": [
+   {
+    "indice": 45,
+    "fraccion": 0.6775,
+    "aspecto": 2.71,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 46,
+    "fraccion": 0.6928,
+    "aspecto": 2.7712,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 47,
+    "fraccion": 0.6836,
+    "aspecto": 2.7345,
+    "tipo": "palabra"
+   }
+  ],
+  "levantarse": [
+   {
+    "indice": 48,
+    "fraccion": 0.7084,
+    "aspecto": 2.8336,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 49,
+    "fraccion": 0.7167,
+    "aspecto": 2.8666,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 50,
+    "fraccion": 0.716,
+    "aspecto": 2.8641,
+    "tipo": "palabra"
+   }
+  ],
+  "respaldo": [
+   {
+    "indice": 51,
+    "fraccion": 0.6043,
+    "aspecto": 2.4171,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 52,
+    "fraccion": 0.5876,
+    "aspecto": 2.3506,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 53,
+    "fraccion": 0.605,
+    "aspecto": 2.42,
+    "tipo": "palabra"
+   }
+  ],
+  "apoyo": [
+   {
+    "indice": 54,
+    "fraccion": 0.4271,
+    "aspecto": 1.7086,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 55,
+    "fraccion": 0.4236,
+    "aspecto": 1.6944,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 56,
+    "fraccion": 0.4182,
+    "aspecto": 1.6727,
+    "tipo": "palabra"
+   }
+  ],
+  "espalda": [
+   {
+    "indice": 57,
+    "fraccion": 0.5628,
+    "aspecto": 2.2513,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 58,
+    "fraccion": 0.5363,
+    "aspecto": 2.1451,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 59,
+    "fraccion": 0.5477,
+    "aspecto": 2.1909,
+    "tipo": "palabra"
+   }
+  ],
+  "sentadero": [
+   {
+    "indice": 60,
+    "fraccion": 0.6665,
+    "aspecto": 2.666,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 61,
+    "fraccion": 0.6592,
+    "aspecto": 2.6367,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 62,
+    "fraccion": 0.6698,
+    "aspecto": 2.679,
+    "tipo": "palabra"
+   }
+  ],
+  "superficie": [
+   {
+    "indice": 63,
+    "fraccion": 0.6589,
+    "aspecto": 2.6356,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 64,
+    "fraccion": 0.661,
+    "aspecto": 2.6441,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 65,
+    "fraccion": 0.6494,
+    "aspecto": 2.5975,
+    "tipo": "palabra"
+   }
+  ],
+  "pata": [
+   {
+    "indice": 66,
+    "fraccion": 0.3481,
+    "aspecto": 1.3922,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 67,
+    "fraccion": 0.3336,
+    "aspecto": 1.3346,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 68,
+    "fraccion": 0.3428,
+    "aspecto": 1.3713,
+    "tipo": "palabra"
+   }
+  ],
+  "soporte": [
+   {
+    "indice": 69,
+    "fraccion": 0.4996,
+    "aspecto": 1.9983,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 70,
+    "fraccion": 0.4971,
+    "aspecto": 1.9883,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 71,
+    "fraccion": 0.506,
+    "aspecto": 2.024,
+    "tipo": "palabra"
+   }
+  ],
+  "travesaño": [
+   {
+    "indice": 72,
+    "fraccion": 0.6902,
+    "aspecto": 2.7607,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 73,
+    "fraccion": 0.6713,
+    "aspecto": 2.6851,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 74,
+    "fraccion": 0.6802,
+    "aspecto": 2.7206,
+    "tipo": "palabra"
+   }
+  ],
+  "unión": [
+   {
+    "indice": 75,
+    "fraccion": 0.3931,
+    "aspecto": 1.5722,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 76,
+    "fraccion": 0.4,
+    "aspecto": 1.6001,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 77,
+    "fraccion": 0.3872,
+    "aspecto": 1.5487,
+    "tipo": "palabra"
+   }
+  ],
+  "refuerzo": [
+   {
+    "indice": 78,
+    "fraccion": 0.5855,
+    "aspecto": 2.342,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 79,
+    "fraccion": 0.555,
+    "aspecto": 2.22,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 80,
+    "fraccion": 0.5571,
+    "aspecto": 2.2283,
+    "tipo": "palabra"
+   }
+  ],
+  "chair": [
+   {
+    "indice": 81,
+    "fraccion": 0.3773,
+    "aspecto": 1.5093,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 82,
+    "fraccion": 0.3914,
+    "aspecto": 1.5654,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 83,
+    "fraccion": 0.3891,
+    "aspecto": 1.5566,
+    "tipo": "palabra"
+   }
+  ],
+  "chaise": [
+   {
+    "indice": 84,
+    "fraccion": 0.4389,
+    "aspecto": 1.7556,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 85,
+    "fraccion": 0.4379,
+    "aspecto": 1.7515,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 86,
+    "fraccion": 0.4408,
+    "aspecto": 1.763,
+    "tipo": "palabra"
+   }
+  ],
+  "sedia": [
+   {
+    "indice": 87,
+    "fraccion": 0.3782,
+    "aspecto": 1.513,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 88,
+    "fraccion": 0.3874,
+    "aspecto": 1.5498,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 89,
+    "fraccion": 0.3794,
+    "aspecto": 1.5175,
+    "tipo": "palabra"
+   }
+  ],
+  "Stuhl": [
+   {
+    "indice": 90,
+    "fraccion": 0.4118,
+    "aspecto": 1.6471,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 91,
+    "fraccion": 0.3921,
+    "aspecto": 1.5685,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 92,
+    "fraccion": 0.4054,
+    "aspecto": 1.6215,
+    "tipo": "palabra"
+   }
+  ],
+  "cadeira": [
+   {
+    "indice": 93,
+    "fraccion": 0.5332,
+    "aspecto": 2.1327,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 94,
+    "fraccion": 0.5277,
+    "aspecto": 2.1108,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 95,
+    "fraccion": 0.516,
+    "aspecto": 2.064,
+    "tipo": "palabra"
+   }
+  ],
+  "y": [
+   {
+    "indice": 96,
+    "fraccion": 0.1304,
+    "aspecto": 0.5217,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 97,
+    "fraccion": 0.1228,
+    "aspecto": 0.4914,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 98,
+    "fraccion": 0.1284,
+    "aspecto": 0.5135,
+    "tipo": "palabra"
+   }
+  ],
+  "la": [
+   {
+    "indice": 99,
+    "fraccion": 0.1904,
+    "aspecto": 0.7615,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 100,
+    "fraccion": 0.1869,
+    "aspecto": 0.7474,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 101,
+    "fraccion": 0.1952,
+    "aspecto": 0.7808,
+    "tipo": "palabra"
+   }
+  ],
+  "el": [
+   {
+    "indice": 102,
+    "fraccion": 0.1871,
+    "aspecto": 0.7483,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 103,
+    "fraccion": 0.1765,
+    "aspecto": 0.7059,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 104,
+    "fraccion": 0.1751,
+    "aspecto": 0.7006,
+    "tipo": "palabra"
+   }
+  ],
+  "una": [
+   {
+    "indice": 105,
+    "fraccion": 0.2741,
+    "aspecto": 1.0966,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 106,
+    "fraccion": 0.2833,
+    "aspecto": 1.1333,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 107,
+    "fraccion": 0.2854,
+    "aspecto": 1.1416,
+    "tipo": "palabra"
+   }
+  ],
+  "que": [
+   {
+    "indice": 108,
+    "fraccion": 0.2625,
+    "aspecto": 1.0499,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 109,
+    "fraccion": 0.2606,
+    "aspecto": 1.0425,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 110,
+    "fraccion": 0.273,
+    "aspecto": 1.0921,
+    "tipo": "palabra"
+   }
+  ],
+  "en": [
+   {
+    "indice": 111,
+    "fraccion": 0.1779,
+    "aspecto": 0.7117,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 112,
+    "fraccion": 0.18,
+    "aspecto": 0.7201,
+    "tipo": "palabra"
+   },
+   {
+    "indice": 113,
+    "fraccion": 0.1764,
+    "aspecto": 0.7054,
+    "tipo": "palabra"
+   }
+  ],
+  "e": [
+   {
+    "indice": 114,
+    "fraccion": 0.1101,
+    "aspecto": 0.4405,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 115,
+    "fraccion": 0.1061,
+    "aspecto": 0.4245,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 116,
+    "fraccion": 0.1066,
+    "aspecto": 0.4266,
+    "tipo": "fragmento"
+   }
+  ],
+  "l": [
+   {
+    "indice": 117,
+    "fraccion": 0.1338,
+    "aspecto": 0.5353,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 118,
+    "fraccion": 0.1245,
+    "aspecto": 0.498,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 119,
+    "fraccion": 0.1168,
+    "aspecto": 0.4671,
+    "tipo": "fragmento"
+   }
+  ],
+  "c": [
+   {
+    "indice": 120,
+    "fraccion": 0.1108,
+    "aspecto": 0.4433,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 121,
+    "fraccion": 0.1204,
+    "aspecto": 0.4815,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 122,
+    "fraccion": 0.1213,
+    "aspecto": 0.4854,
+    "tipo": "fragmento"
+   }
+  ],
+  "o": [
+   {
+    "indice": 123,
+    "fraccion": 0.13,
+    "aspecto": 0.5201,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 124,
+    "fraccion": 0.1286,
+    "aspecto": 0.5143,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 125,
+    "fraccion": 0.1337,
+    "aspecto": 0.5348,
+    "tipo": "fragmento"
+   }
+  ],
+  "s": [
+   {
+    "indice": 126,
+    "fraccion": 0.11,
+    "aspecto": 0.4402,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 127,
+    "fraccion": 0.1112,
+    "aspecto": 0.4449,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 128,
+    "fraccion": 0.1109,
+    "aspecto": 0.4436,
+    "tipo": "fragmento"
+   }
+  ],
+  "a": [
+   {
+    "indice": 129,
+    "fraccion": 0.1286,
+    "aspecto": 0.5143,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 130,
+    "fraccion": 0.139,
+    "aspecto": 0.5559,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 131,
+    "fraccion": 0.1341,
+    "aspecto": 0.5365,
+    "tipo": "fragmento"
+   }
+  ],
+  "ll": [
+   {
+    "indice": 132,
+    "fraccion": 0.1784,
+    "aspecto": 0.7136,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 133,
+    "fraccion": 0.1663,
+    "aspecto": 0.665,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 134,
+    "fraccion": 0.2103,
+    "aspecto": 0.8412,
+    "tipo": "fragmento"
+   }
+  ],
+  "ee": [
+   {
+    "indice": 135,
+    "fraccion": 0.1675,
+    "aspecto": 0.6702,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 136,
+    "fraccion": 0.1707,
+    "aspecto": 0.6828,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 137,
+    "fraccion": 0.1702,
+    "aspecto": 0.6808,
+    "tipo": "fragmento"
+   }
+  ],
+  "ce": [
+   {
+    "indice": 138,
+    "fraccion": 0.1789,
+    "aspecto": 0.7157,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 139,
+    "fraccion": 0.1757,
+    "aspecto": 0.7028,
+    "tipo": "fragmento"
+   },
+   {
+    "indice": 140,
+    "fraccion": 0.1783,
+    "aspecto": 0.7134,
+    "tipo": "fragmento"
+   }
+  ]
+ }
+}

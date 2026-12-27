@@ -1,0 +1,14 @@
+{
+  "W_avance_m": 1.97,
+  "W_posicion_final_z": 0.53,
+  "borde_frontal_colision_z": 0.23,
+  "esc2_reanuda": true,
+  "esc_menu_visible": true,
+  "esc_pausa": true,
+  "esc_raton_libre": true,
+  "fallos": [],
+  "izquierda_dx_m": -1.3,
+  "mandos_conectados": 0,
+  "ok": true,
+  "raton_100px_grados": 10
+}

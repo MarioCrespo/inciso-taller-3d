@@ -1,0 +1,52 @@
+Info: Saved as "silla.blend"
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+10:45:43 | INFO: Starting glTF 2.0 export
+10:45:43 | INFO: Extracting primitive: asiento
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: bastidor_delantero
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: bastidor_lateral_der
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: bastidor_lateral_izq
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: bastidor_trasero
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: copete
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: husillo_0
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: husillo_1
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: husillo_2
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: husillo_3
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: husillo_4
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: pata_delantera_der
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: pata_delantera_izq
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: poste_trasero_der
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: poste_trasero_izq
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: travesano_central
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: travesano_delantero
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: travesano_lateral_der
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Extracting primitive: travesano_lateral_izq
+10:45:43 | INFO: Primitives created: 1
+10:45:43 | INFO: Finished glTF 2.0 export in 0.08741235733032227 s
+00:07.078  render           | Saved: 'C:\Users\mario\inciso-tipografico\tipografico\evidencias\capturas\blender_guia_frontal.png'
+00:07.171  render           | Saved: 'C:\Users\mario\inciso-tipografico\tipografico\evidencias\capturas\blender_guia_lateral.png'
+00:07.250  render           | Saved: 'C:\Users\mario\inciso-tipografico\tipografico\evidencias\capturas\blender_guia_trasera.png'
+00:07.312  render           | Saved: 'C:\Users\mario\inciso-tipografico\tipografico\evidencias\capturas\blender_guia_tres_cuartos.png'
+
+SILLA_OK piezas=18 puntos=1116
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

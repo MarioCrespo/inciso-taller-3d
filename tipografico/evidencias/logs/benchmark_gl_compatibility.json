@@ -1,0 +1,44 @@
+{
+  "alta": {
+    "draw_calls": 4,
+    "fotogramas": 2330,
+    "fps_1pc_bajo": 57.4,
+    "fps_medio": 116.5,
+    "instancias": 5642,
+    "ms_medio": 8.58,
+    "ms_p99": 17.43,
+    "primitivas": 33854,
+    "vram_mb": 116
+  },
+  "baja": {
+    "draw_calls": 4,
+    "fotogramas": 4088,
+    "fps_1pc_bajo": 131.7,
+    "fps_medio": 204.3,
+    "instancias": 1069,
+    "ms_medio": 4.89,
+    "ms_p99": 7.59,
+    "primitivas": 6416,
+    "vram_mb": 116
+  },
+  "maquina": {
+    "cpu": "AMD Ryzen 7 5700U with Radeon Graphics",
+    "driver": "3.3.0 Core Profile Context 23.19.18.01.240820",
+    "gpu": "AMD Radeon(TM) Graphics",
+    "msaa_3d": 2,
+    "nucleos": 16,
+    "renderer": "gl_compatibility",
+    "resolucion": "(1280, 720)"
+  },
+  "media": {
+    "draw_calls": 4,
+    "fotogramas": 3061,
+    "fps_1pc_bajo": 84.5,
+    "fps_medio": 153,
+    "instancias": 2637,
+    "ms_medio": 6.53,
+    "ms_p99": 11.84,
+    "primitivas": 15824,
+    "vram_mb": 116
+  }
+}

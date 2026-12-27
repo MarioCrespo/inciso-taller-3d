@@ -1,0 +1,39 @@
+{
+  "escultura": {
+    "alto_palabra_m": 0.045,
+    "caligrafia": "pluma",
+    "densidad": "baja",
+    "instancias": 1069,
+    "ms_construccion": 135,
+    "por_componente": {
+      "aire": 260,
+      "asiento": 78,
+      "asiento_trenzado": 105,
+      "fragmentos": 200,
+      "halo": 32,
+      "patas": 63,
+      "respaldo": 258,
+      "travesaño": 73
+    },
+    "render": "recorte"
+  },
+  "gpu": "AMD Radeon(TM) Graphics",
+  "renderer": "forward_plus",
+  "vistas": [
+    {
+      "archivo": "C_pluma_recorte_baja__02_tres_cuartos.png",
+      "fraccion_tinta": 0.0093,
+      "vista": "02_tres_cuartos"
+    },
+    {
+      "archivo": "C_pluma_recorte_baja__03_lateral.png",
+      "fraccion_tinta": 0.0101,
+      "vista": "03_lateral"
+    },
+    {
+      "archivo": "C_pluma_recorte_baja__05_cercana_asiento.png",
+      "fraccion_tinta": 0.0518,
+      "vista": "05_cercana_asiento"
+    }
+  ]
+}
