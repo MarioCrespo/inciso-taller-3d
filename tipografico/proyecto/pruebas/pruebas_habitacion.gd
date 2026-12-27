@@ -23,6 +23,9 @@ func iniciar(e: Node, args: Dictionary) -> void:
 	dir = args.get("dir", dir)
 	DirAccess.make_dir_recursive_absolute(dir)
 	escena.jugador.control_externo = true
+	if args.has("audio"):
+		grabar_audio(float(args.get("segundos", 45.0)))
+		return
 	var nombres: Array = VISTAS.keys()
 	if args.has("vistas"):
 		nombres = String(args["vistas"]).split(",")
@@ -53,4 +56,29 @@ func _correr(nombres: Array, args: Dictionary) -> void:
 	var f := FileAccess.open(dir.path_join("habitacion_%s.json" % Utilidades.renderer()), FileAccess.WRITE)
 	f.store_string(JSON.stringify(log, " "))
 	f.close()
+	get_tree().quit()
+
+
+## Prueba de sonido: graba la salida real del bus Master durante `segundos` mientras el jugador se acerca a la
+## mujer y gira; guarda WAV + registro de sucesos. (No sustituye a escucharlo, pero mide nivel y espectro.)
+func grabar_audio(segundos: float) -> void:
+	var rec := AudioEffectRecord.new()
+	AudioServer.add_bus_effect(0, rec)
+	rec.set_recording_active(true)
+	var t := 0.0
+	var j = escena.jugador
+	while t < segundos:
+		await get_tree().process_frame
+		var d := get_process_delta_time()
+		t += d
+		var f := clampf(t / segundos, 0.0, 1.0)
+		j.global_position = Vector3(0.25, 0, 2.6).lerp(Vector3(-0.4, 0, -0.6), f)
+		j.mirar_hacia(Vector3(0.15 + sin(t * 0.3) * 2.0, 1.4, -1.05 + cos(t * 0.3) * 0.5))
+	rec.set_recording_active(false)
+	var w := rec.get_recording()
+	w.save_to_wav(dir.path_join("audio_habitacion.wav"))
+	var f := FileAccess.open(dir.path_join("audio_sucesos.json"), FileAccess.WRITE)
+	f.store_string(JSON.stringify(escena.sonido.registro if escena.sonido else []))
+	f.close()
+	print("AUDIO_GRABADO ", segundos, " s sucesos=", escena.sonido.registro.size() if escena.sonido else 0)
 	get_tree().quit()

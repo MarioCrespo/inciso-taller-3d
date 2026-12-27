@@ -179,6 +179,9 @@ func _linea(l: Dictionary) -> void:
 				j1 += 1
 			var q0: Array = P[j0]; var q1: Array = P[j1]
 			var tan := Vector3(q1[0] - q0[0], q1[1] - q0[1], q1[2] - q0[2]).normalized()
+			if tan.length() < 0.5 or nor.length() < 0.5:
+				s += ancho + alto * 0.1
+				continue
 			var pos := pa.lerp(pb, f)
 			var tinta: float = lerp(float(T[i]), float(T[i + 1]), f) * _rng.randf_range(0.8, 1.0)
 			var vol: float = lerp(float(W[i]), float(W[i + 1]), f) + 0.08 * pow(_rng.randf(), 3.0)
@@ -290,7 +293,7 @@ func _crear_multimesh(at: Dictionary) -> void:
 		tinta.custom_aabb = aabb
 		add_child(tinta)
 		instancias[rg] = tinta
-		if rg != "aire" and rg != "onirica":
+		if rg != "aire" and rg != "onirica" and not cfg.get("sin_sombra", false):
 			var sombra := MultiMeshInstance3D.new()
 			sombra.name = "Sombra_" + rg
 			sombra.multimesh = mm

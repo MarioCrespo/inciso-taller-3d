@@ -1,0 +1,31 @@
+{
+ "escena": {
+  "instancias": 40292,
+  "lineas": 4066,
+  "ms_construccion": 929,
+  "ms_json": 300,
+  "por_grupo": {
+   "lampara": 596,
+   "mujer": 1059,
+   "mujer_pelo": 4309,
+   "mujer_vestido": 1850,
+   "sala": 30498
+  }
+ },
+ "gpu": "AMD Radeon(TM) Graphics",
+ "renderer": "forward_plus",
+ "vistas": {
+  "inicio": {
+   "fps": 31
+  },
+  "lampara": {
+   "fps": 53.6
+  },
+  "mujer": {
+   "fps": 34.3
+  },
+  "suelo_rastro": {
+   "fps": 60
+  }
+ }
+}

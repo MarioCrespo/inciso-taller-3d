@@ -13,6 +13,7 @@ uniform float baldosa = 0.5;
 uniform float fuerza_juntas = 0.12;
 uniform float radio_juntas = 4.0;
 uniform vec3 centro = vec3(0.0);
+uniform float aporte_local = 0.35;          // peso de las luces no direccionales (lámpara del taller)
 
 float hash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 float ruido(vec2 p) {
@@ -46,6 +47,11 @@ void fragment() {
 }
 
 void light() {
-	float s = mix(1.0, ATTENUATION, fuerza_sombra);
-	DIFFUSE_LIGHT += mix(tono_sombra, vec3(1.0), s);
+	if (LIGHT_IS_DIRECTIONAL) {
+		float s = mix(1.0, ATTENUATION, fuerza_sombra);
+		DIFFUSE_LIGHT += mix(tono_sombra, vec3(1.0), s);
+	} else {
+		// luces locales (lámpara): solo aclaran y calientan alrededor, con su caída y su sombra
+		DIFFUSE_LIGHT += LIGHT_COLOR / PI * ATTENUATION * clamp(dot(NORMAL, LIGHT), 0.0, 1.0) * aporte_local;
+	}
 }

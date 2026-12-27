@@ -1,0 +1,107 @@
+extends Node
+## Pruebas del taller: capturas reales 1280x720 y prueba del bicho (nunca visible, siempre audible).
+## Uso: godot --path proyecto res://scenes/taller.tscn -- --captura --dir=<carpeta> [--vistas=a,b] [--bicho --segundos=90]
+
+const VISTAS := {
+	"inicio": [Vector3(1.3, 0, 2.15), Vector3(-0.6, 1.2, -2.0)],
+	"mesa": [Vector3(0.3, 0, 1.6), Vector3(-1.5, 0.9, 0.3)],
+	"estantes": [Vector3(-0.6, 0, -0.2), Vector3(-3.0, 1.8, -1.6)],
+	"lampara": [Vector3(0.6, 0, 1.4), Vector3(-1.1, 2.0, 0.15)],
+	"ventana": [Vector3(0.2, 0, 0.8), Vector3(1.95, 2.2, -3.2)],
+	"mujer": [Vector3(-0.2, 0, 0.3), Vector3(0.55, 1.4, -0.95)],
+	"armario": [Vector3(0.4, 0, 0.6), Vector3(2.6, 1.0, -1.3)],
+	"suelo_rastro": [Vector3(1.6, 0, 1.6), Vector3(0.6, 0.0, 0.2)],
+}
+
+var escena: Node
+var dir := "user://capturas_taller"
+
+
+func iniciar(e: Node, args: Dictionary) -> void:
+	escena = e
+	dir = args.get("dir", dir)
+	DirAccess.make_dir_recursive_absolute(dir)
+	escena.jugador.control_externo = true
+	if args.has("bicho"):
+		_bicho(float(args.get("segundos", 90.0)))
+		return
+	var nombres: Array = VISTAS.keys()
+	if args.has("vistas"):
+		nombres = String(args["vistas"]).split(",")
+	_capturas(nombres)
+
+
+func _capturas(nombres: Array) -> void:
+	var log := {"renderer": Utilidades.renderer(), "gpu": RenderingServer.get_video_adapter_name(), "escena": escena.escultura.info, "vistas": {}}
+	for n in nombres:
+		var v: Array = VISTAS[n]
+		escena.jugador.global_position = v[0]
+		escena.jugador.mirar_hacia(v[1])
+		var t := 0.0
+		var cuadros := 0
+		var t0 := Time.get_ticks_usec()
+		while t < 1.6:
+			await get_tree().process_frame
+			t += get_process_delta_time()
+			cuadros += 1
+		var fps := cuadros / ((Time.get_ticks_usec() - t0) / 1e6)
+		var ruta: String = dir.path_join("taller_%s.png" % n)
+		get_viewport().get_texture().get_image().save_png(ruta)
+		log["vistas"][n] = {"fps": snappedf(fps, 0.1)}
+		print("CAPTURA ", n, " fps=", snappedf(fps, 0.1))
+	var f := FileAccess.open(dir.path_join("taller_%s.json" % Utilidades.renderer()), FileAccess.WRITE)
+	f.store_string(JSON.stringify(log, " "))
+	f.close()
+	get_tree().quit()
+
+
+## El jugador recorre el taller girando la cabeza al azar (a veces de golpe, hacia atrás) durante `segundos`.
+## Se mide cada cuadro si el bicho cae dentro del cono de visión, la distancia, y se graba el audio real.
+func _bicho(segundos: float) -> void:
+	var rec := AudioEffectRecord.new()
+	AudioServer.add_bus_effect(0, rec)
+	rec.set_recording_active(true)
+	var rng := RandomNumberGenerator.new()
+	rng.seed = 7
+	var j = escena.jugador
+	var t := 0.0
+	var yaw := 0.0
+	var yaw_obj := 0.0
+	var cuadros := 0
+	var en_cono := 0
+	var max_seguidos := 0
+	var seguidos := 0
+	var dmin := 99.0
+	var ruta := [Vector3(1.3, 0, 2.15), Vector3(0.2, 0, 1.2), Vector3(-0.3, 0, -1.6), Vector3(1.6, 0, -0.2), Vector3(1.0, 0, 1.8)]
+	while t < segundos:
+		await get_tree().process_frame
+		var d := get_process_delta_time()
+		t += d
+		cuadros += 1
+		if rng.randf() < d * 0.5:
+			yaw_obj += rng.randf_range(-3.2, 3.2)            # giros bruscos, también de espaldas
+		yaw = lerp_angle(yaw, yaw_obj, 1.0 - exp(-d * 4.0))
+		var f := fmod(t / segundos * (ruta.size() - 1), float(ruta.size() - 1))
+		var i := int(f)
+		j.global_position = ruta[i].lerp(ruta[min(i + 1, ruta.size() - 1)], f - i)
+		j.fijar_mirada(yaw, -0.05)
+		var b = escena.director
+		if b.en_vista(b.pos) and b.estado != "huir":
+			en_cono += 1
+			seguidos += 1
+			max_seguidos = max(max_seguidos, seguidos)
+		else:
+			seguidos = 0
+		dmin = min(dmin, b.pos.distance_to(j.global_position))
+	rec.set_recording_active(false)
+	rec.get_recording().save_to_wav(dir.path_join("audio_taller.wav"))
+	var estados := {}
+	for r in escena.director.registro:
+		estados[r[1]] = estados.get(r[1], 0) + 1
+	var res := {"sonidos": escena.director.sonidos, "sonidos_en_vista": escena.director.sonidos_en_vista, "veces_que_huyo_al_mirarlo": escena.director.visto, "segundos": segundos, "cuadros": cuadros, "cuadros_en_cono": en_cono, "max_cuadros_seguidos_en_cono": max_seguidos,
+		"distancia_minima_m": snappedf(dmin, 0.01), "estados": estados, "registro": escena.director.registro}
+	var fl := FileAccess.open(dir.path_join("prueba_bicho.json"), FileAccess.WRITE)
+	fl.store_string(JSON.stringify(res, " "))
+	fl.close()
+	print("BICHO sonidos=", escena.director.sonidos, " en_vista=", escena.director.sonidos_en_vista, " cuadros=", cuadros, " en_cono=", en_cono, " max_seguidos=", max_seguidos, " dmin=", snappedf(dmin, 0.01), " estados=", estados)
+	get_tree().quit()

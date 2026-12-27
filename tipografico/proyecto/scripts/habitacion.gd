@@ -25,6 +25,13 @@ var prueba := false
 var sonido: Node
 
 
+var ruta_guia := "res://assets/habitacion/habitacion_guia.json"
+var ruta_cascara := "res://assets/habitacion/habitacion_cascara.glb"
+var script_sonido := "res://scripts/sonido_habitacion.gd"
+var script_pruebas := "res://pruebas/pruebas_habitacion.gd"
+var nombre_escena := "HABITACION"
+
+
 func _ready():
 	for a in OS.get_cmdline_user_args():
 		var kv := a.trim_prefix("--").split("=", true, 1)
@@ -39,58 +46,68 @@ func _ready():
 	escultura = Node3D.new()
 	escultura.name = "Escritura"
 	escultura.set_script(load("res://scripts/escultura_escena.gd"))
+	escultura.guia = ruta_guia
 	add_child(escultura)
-	g = JSON.parse_string(FileAccess.get_file_as_string(escultura.guia))
+	g = JSON.parse_string(FileAccess.get_file_as_string(ruta_guia))
 	_cascara()
 	_luz()
 	_sombras_enrejado()
-	var sp: Array = g["silla"]["pos"]
-	var mp: Array = g["mujer"]["pos"]
-	var silla_pos := Vector3(sp[0], sp[1], sp[2])
-	var cabeza := Vector3(mp[0], 1.62, mp[2])
 	escultura.dir_luz = sol.global_transform.basis.z
-	escultura.oniricas = [
-		{"g": "silla_idiomas", "n": 46, "centro": silla_pos + Vector3(0, 1.0, 0), "radio": Vector3(0.45, 0.55, 0.45), "alto": 0.038},
-		{"g": "sueno", "n": 24, "centro": cabeza + Vector3(0, 0.35, 0), "radio": Vector3(0.4, 0.3, 0.4), "alto": 0.034},
-		{"g": "ventana", "n": 14, "centro": Vector3(-1.6, 1.9, -1.2), "radio": Vector3(0.3, 0.5, 0.6), "alto": 0.034},
-		{"g": "cama", "n": 10, "centro": Vector3(1.4, 1.0, -1.5), "radio": Vector3(0.4, 0.3, 0.8), "alto": 0.034},
-	]
+	_configurar_escritura()
 	escultura.construir()
-	silla = Node3D.new()
-	silla.name = "Silla"
-	silla.set_script(load("res://scripts/escultura_silla.gd"))
-	silla.estilo = SILLA_ESTILO
-	add_child(silla)
-	silla.position = silla_pos
-	silla.rotation.y = float(g["silla"]["yaw"])
-	silla.construir()
-	silla.parametro("dir_luz", sol.global_transform.basis.z)
+	_extras()
 	_colisiones()
 	var ini: Array = g["inicio"]
+	var mi: Array = g.get("mirar", [-1.0, 1.35, -1.3])
 	jugador.global_position = Vector3(ini[0], ini[1], ini[2])
-	jugador.mirar_hacia(Vector3(-1.0, 1.35, -1.3))
+	jugador.mirar_hacia(Vector3(mi[0], mi[1], mi[2]))
 	jugador.pausa_solicitada.connect(_alternar_pausa)
 	menu.jugador = jugador
 	menu.escena = self
 	menu.continuar.connect(_alternar_pausa)
 	menu.ajuste.connect(_ajuste)
 	menu.hide()
-	if not args.has("sin_sonido"):
-		var s = load("res://scripts/sonido_habitacion.gd")
-		if s:
-			sonido = Node3D.new()
-			sonido.name = "Sonido"
-			sonido.set_script(s)
-			add_child(sonido)
-			sonido.iniciar(self)
-	print("HABITACION_LISTA renderer=%s gpu=%s ms=%d" % [Utilidades.renderer(), RenderingServer.get_video_adapter_name(),
+	if not args.has("sin_sonido") and ResourceLoader.exists(script_sonido):
+		sonido = Node3D.new()
+		sonido.name = "Sonido"
+		sonido.set_script(load(script_sonido))
+		add_child(sonido)
+		sonido.iniciar(self)
+	print("%s_LISTA renderer=%s gpu=%s ms=%d" % [nombre_escena, Utilidades.renderer(), RenderingServer.get_video_adapter_name(),
 		Time.get_ticks_msec() - t0])
 	if prueba:
-		var c = load("res://pruebas/pruebas_habitacion.gd").new()
+		var c = load(script_pruebas).new()
 		c.name = "Pruebas"
 		add_child(c)
 		c.iniciar(self, args)
 
+
+## Capa onírica de la habitación: «silla» en muchas lenguas junto a la silla, sueño sobre la cabeza de la mujer...
+func _configurar_escritura() -> void:
+	var sp: Array = g["silla"]["pos"]
+	var mp: Array = g["mujer"]["pos"]
+	var silla_pos := Vector3(sp[0], sp[1], sp[2])
+	var cabeza := Vector3(mp[0], 1.62, mp[2])
+	escultura.oniricas = [
+		{"g": "silla_idiomas", "n": 46, "centro": silla_pos + Vector3(0, 1.0, 0), "radio": Vector3(0.45, 0.55, 0.45), "alto": 0.038},
+		{"g": "sueno", "n": 24, "centro": cabeza + Vector3(0, 0.35, 0), "radio": Vector3(0.4, 0.3, 0.4), "alto": 0.034},
+		{"g": "ventana", "n": 14, "centro": Vector3(-1.6, 1.9, -1.2), "radio": Vector3(0.3, 0.5, 0.6), "alto": 0.034},
+		{"g": "cama", "n": 10, "centro": Vector3(1.4, 1.0, -1.5), "radio": Vector3(0.4, 0.3, 0.8), "alto": 0.034},
+	]
+
+
+## La silla de palabras original (escultura_silla, sin cambios) en su sitio de la habitación.
+func _extras() -> void:
+	var sp: Array = g["silla"]["pos"]
+	silla = Node3D.new()
+	silla.name = "Silla"
+	silla.set_script(load("res://scripts/escultura_silla.gd"))
+	silla.estilo = SILLA_ESTILO
+	add_child(silla)
+	silla.position = Vector3(sp[0], sp[1], sp[2])
+	silla.rotation.y = float(g["silla"]["yaw"])
+	silla.construir()
+	silla.parametro("dir_luz", sol.global_transform.basis.z)
 
 func _entorno():
 	var we := WorldEnvironment.new()
@@ -114,7 +131,7 @@ func _entorno():
 
 
 func _cascara():
-	var esc: PackedScene = load("res://assets/habitacion/habitacion_cascara.glb")
+	var esc: PackedScene = load(ruta_cascara)
 	var n := esc.instantiate()
 	n.name = "Cascara"
 	add_child(n)
@@ -202,6 +219,8 @@ func avanzar_reloj(delta: float) -> void:
 		_t_anim += delta
 		_t_frag += delta
 	for e in [escultura, silla]:
+		if e == null:
+			continue
 		e.parametro("tiempo_anim", _t_anim)
 		e.parametro("tiempo_frag", _t_frag)
 		e.parametro("intensidad", intensidad)

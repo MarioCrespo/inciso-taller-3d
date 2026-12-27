@@ -301,7 +301,8 @@ def mujer():
     # cuello
     tubo([(0, 1.35, -0.005), (0, 1.47, 0.018)], 0.041, 0.038, g="mujer", rg="mujer", alto=0.018, M=M, tinta=0.7)
     # --- cabeza: girada hacia la ventana y alzada
-    MC = M @ TR((0, 1.47, 0.015)) @ RY(-0.62) @ RX(-0.42) @ TR((0, 0.09, 0.012))
+    cy, cp = MUJER.get("cabeza", (-0.62, -0.42))
+    MC = M @ TR((0, 1.47, 0.015)) @ RY(cy) @ RX(cp) @ TR((0, 0.09, 0.012))
     rx, ry, rz = 0.071, 0.104, 0.09
     def ft_cara(th, y):
         frente = math.cos(th) > 0.45 and -0.09 < y < 0.07
@@ -534,4 +535,5 @@ def principal():
     print("HABITACION_OK")
 
 
-principal()
+if __name__ == "__main__":
+    principal()
