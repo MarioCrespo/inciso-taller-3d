@@ -1,0 +1,74 @@
+{
+ "escena": {
+  "instancias": 26995,
+  "lineas": 1795,
+  "ms_construccion": 672,
+  "ms_json": 194,
+  "por_grupo": {
+   "cama": 1232,
+   "cortina": 4421,
+   "mujer": 1052,
+   "mujer_pelo": 4408,
+   "mujer_vestido": 1847,
+   "sala": 12461
+  }
+ },
+ "gpu": "AMD Radeon(TM) Graphics",
+ "renderer": "forward_plus",
+ "silla": {
+  "alto_palabra_m": 0.045,
+  "caligrafia": "pluma",
+  "densidad": "baja",
+  "instancias": 751,
+  "ms_construccion": 165,
+  "por_componente": {
+   "aire": 40,
+   "asiento": 78,
+   "asiento_trenzado": 105,
+   "fragmentos": 110,
+   "halo": 24,
+   "patas": 63,
+   "respaldo": 258,
+   "travesaño": 73
+  },
+  "render": "tinta"
+ },
+ "vistas": {
+  "cama": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r4/habitacion_cama.png",
+   "fps": 50.3
+  },
+  "entrando": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r4/habitacion_entrando.png",
+   "fps": 56.2
+  },
+  "espalda": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r4/habitacion_espalda.png",
+   "fps": 52
+  },
+  "mesa": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r4/habitacion_mesa.png",
+   "fps": 51.2
+  },
+  "mujer": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r4/habitacion_mujer.png",
+   "fps": 45.5
+  },
+  "rostro": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r4/habitacion_rostro.png",
+   "fps": 50.1
+  },
+  "rostro_cerca": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r4/habitacion_rostro_cerca.png",
+   "fps": 50.9
+  },
+  "umbral": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r4/habitacion_umbral.png",
+   "fps": 45.5
+  },
+  "ventana": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r4/habitacion_ventana.png",
+   "fps": 55.2
+  }
+ }
+}

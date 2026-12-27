@@ -1,0 +1,70 @@
+{
+ "escena": {
+  "instancias": 26949,
+  "lineas": 1806,
+  "ms_construccion": 845,
+  "ms_json": 250,
+  "por_grupo": {
+   "cama": 1226,
+   "cortina": 4400,
+   "mujer": 1058,
+   "mujer_pelo": 4310,
+   "mujer_vestido": 1848,
+   "sala": 12533
+  }
+ },
+ "gpu": "AMD Radeon(TM) Graphics",
+ "renderer": "forward_plus",
+ "silla": {
+  "alto_palabra_m": 0.045,
+  "caligrafia": "pluma",
+  "densidad": "baja",
+  "instancias": 751,
+  "ms_construccion": 201,
+  "por_componente": {
+   "aire": 40,
+   "asiento": 78,
+   "asiento_trenzado": 105,
+   "fragmentos": 110,
+   "halo": 24,
+   "patas": 63,
+   "respaldo": 258,
+   "travesaño": 73
+  },
+  "render": "tinta"
+ },
+ "vistas": {
+  "cama": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r1/habitacion_cama.png",
+   "fps": 47.4
+  },
+  "entrando": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r1/habitacion_entrando.png",
+   "fps": 53.1
+  },
+  "espalda": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r1/habitacion_espalda.png",
+   "fps": 49.4
+  },
+  "mesa": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r1/habitacion_mesa.png",
+   "fps": 48.3
+  },
+  "mujer": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r1/habitacion_mujer.png",
+   "fps": 43.4
+  },
+  "rostro": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r1/habitacion_rostro.png",
+   "fps": 47.4
+  },
+  "umbral": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r1/habitacion_umbral.png",
+   "fps": 54.9
+  },
+  "ventana": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r1/habitacion_ventana.png",
+   "fps": 50.8
+  }
+ }
+}

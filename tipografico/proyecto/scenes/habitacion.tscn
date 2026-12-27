@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/habitacion.gd" id="1_hab"]
+[ext_resource type="PackedScene" path="res://addons/goat/main_scenes/Player.tscn" id="2_player"]
+[ext_resource type="Script" path="res://scripts/jugador_tipografico.gd" id="3_jugador"]
+[ext_resource type="Script" path="res://scripts/menu_pausa.gd" id="4_menu"]
+
+[node name="Habitacion" type="Node3D"]
+script = ExtResource("1_hab")
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+script = ExtResource("3_jugador")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="MenuPausa" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("4_menu")

@@ -13,7 +13,7 @@ Salida (proyecto/assets/atlas/):
                     G = cobertura antialias (para mipmaps lejanos)
   atlas_pluma.json  índice: palabra -> celdas [indice, fraccion_ancho, aspecto]
 """
-import bpy, json, math, os, random
+import bpy, json, math, os, random, unicodedata
 import numpy as np
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -71,7 +71,29 @@ L["z"] = ([(0, .05), (.25, .6), (.4, .95), (.62, .95), (.5, .6), (.3, .1), (.45,
            (.45, -.3), (.7, .05), (.85, .15)], [], .85)
 L["S"] = ([(0, .05), (.4, .7), (.9, 1.5), (1.0, 1.65), (.8, 1.7), (.6, 1.5), (.65, 1.1), (.85, .7), (.85, .3), (.6, 0),
            (.3, .05), (.2, .25), (.45, .15), (.8, .05), (1.0, .15)], [], 1.0)
+# letras añadidas para «silla» en otros idiomas (no alteran las celdas ya generadas: cada palabra tiene su semilla)
+L["k"] = ([(0, .05), (.3, .7), (.5, 1.4), (.48, 1.75), (.33, 1.7), (.28, 1.2), (.25, 0), (.3, .45), (.55, .88), (.72, .78),
+           (.52, .52), (.36, .46), (.56, .4), (.72, .05), (.9, .15)], [], .9)
+L["j"] = ([(0, .05), (.25, .5), (.38, .95), (.33, .3), (.28, -.6), (.12, -.78), (.05, -.6), (.3, -.25), (.6, 0), (.75, .15)],
+          [[(.38, 1.33), (.44, 1.41)]], .75)
+L["w"] = ([(0, .05), (.2, .55), (.25, .95), (.25, .4), (.33, .05), (.5, .1), (.58, .6), (.6, .4), (.68, .05), (.85, .1),
+           (.95, .5), (.98, .95), (.95, .85), (1.1, .88), (1.2, .85)], [], 1.2)
+L["x"] = ([(0, .05), (.25, .6), (.35, .95), (.5, .5), (.65, .05), (.8, .15)], [[(.66, .95), (.34, .05)]], .8)
 ACENTOS = {"á": "a", "é": "e", "í": "i", "ó": "o", "ú": "u", "ñ": "n"}
+# diacríticos combinantes (NFD) dibujados como trazos sueltos sobre la letra
+MARCAS = {
+    "\u0301": [[(-.06, 1.22), (.16, 1.5)]],                                  # agudo
+    "\u0300": [[(.16, 1.22), (-.06, 1.5)]],                                  # grave
+    "\u0302": [[(-.2, 1.2), (.02, 1.42), (.22, 1.2)]],                       # circunflejo
+    "\u030c": [[(-.2, 1.42), (.02, 1.2), (.22, 1.42)]],                      # caron
+    "\u0304": [[(-.22, 1.3), (.24, 1.32)]],                                  # macron
+    "\u0307": [[(0, 1.3), (.06, 1.38)]],                                     # punto
+    "\u0308": [[(-.14, 1.3), (-.09, 1.37)], [(.12, 1.3), (.17, 1.37)]],       # diéresis
+    "\u0303": [[(-.26, 1.22), (-.12, 1.34), (.02, 1.24), (.16, 1.33)]],      # tilde
+    "\u030a": [[(0, 1.22), (.12, 1.3), (0, 1.42), (-.12, 1.3), (0, 1.22)]],   # anillo
+    "\u0306": [[(-.18, 1.4), (0, 1.22), (.2, 1.4)]],                         # breve
+}
+ESPECIALES = {"ł": ("l", [[(.12, .62), (.62, .98)]]), "ø": ("o", [[(.0, -.05), (.75, 1.05)]])}
 
 
 def extras_acento(ch, base_pts, adv):
@@ -89,8 +111,29 @@ def letra(ch):
         pts, ext, adv = L[ACENTOS[ch]]
         ext = [e for e in ext if not (ACENTOS[ch] == "i")]  # la í no lleva punto
         return pts, ext + extras_acento(ch, pts, adv), adv
+    if ch in ESPECIALES:
+        b, ext2 = ESPECIALES[ch]
+        pts, ext, adv = L[b]
+        return pts, ext + ext2, adv
     if ch.lower() in L:
         return L[ch.lower()]
+    nfd = unicodedata.normalize("NFD", ch)
+    if len(nfd) > 1 and nfd[0] in L:
+        pts, ext, adv = L[nfd[0]]
+        if nfd[0] in "ij":
+            ext = []                      # sin punto bajo el diacrítico
+        xs = [p[0] for p in pts[1:-1]]
+        cx = (min(xs) + max(xs)) / 2
+        alto = 0.0
+        extra = []
+        for m in nfd[1:]:
+            if m == "\u0327":             # cedilla
+                extra.append([(cx, 0.0), (cx + .12, -.18), (cx - .05, -.32)])
+                continue
+            for tr in MARCAS.get(m, []):
+                extra.append([(cx + x, y + alto) for x, y in tr])
+            alto += 0.3                   # marcas apiladas (vietnamita: ế)
+        return pts, ext + extra, adv
     raise KeyError(ch)
 
 
@@ -198,62 +241,67 @@ def rasterizar(trazos):
 
 
 # ------------------------------------------------------------------ vocabulario
-lex = json.load(open(LEXICO, encoding="utf-8"))
-palabras = []
-def anadir(w):
-    for p in w.split():
-        if p not in palabras:
-            palabras.append(p)
-for w in lex["hiperónimos"] + lex["hipónimos"] + lex["afines"] + lex["familia"] + lex["acciones"]:
-    anadir(w)
-for lista in lex["partes"].values():
-    for w in lista:
+def principal():
+    lex = json.load(open(LEXICO, encoding="utf-8"))
+    palabras = []
+    def anadir(w):
+        for p in w.split():
+            if p not in palabras:
+                palabras.append(p)
+    for w in lex["hiperónimos"] + lex["hipónimos"] + lex["afines"] + lex["familia"] + lex["acciones"]:
         anadir(w)
-for t in lex["traducciones"]:
-    for w in t["formas"]:
+    for lista in lex["partes"].values():
+        for w in lista:
+            anadir(w)
+    for t in lex["traducciones"]:
+        for w in t["formas"]:
+            anadir(w)
+    for w in ["y", "la", "el", "una", "que", "en"]:          # nexos para que las líneas fluyan como escritura
         anadir(w)
-for w in ["y", "la", "el", "una", "que", "en"]:          # nexos para que las líneas fluyan como escritura
-    anadir(w)
-FRAGMENTOS = ["e", "l", "c", "o", "s", "a", "ll", "ee", "ce"]
+    FRAGMENTOS = ["e", "l", "c", "o", "s", "a", "ll", "ee", "ce"]
 
-atlas = np.zeros((FILAS * CELDA_H, COLS * CELDA_W, 3), dtype=np.float32)
-indice = {}
-celda = 0
-for grupo, lista in (("palabra", palabras), ("fragmento", FRAGMENTOS)):
-    for w in lista:
-        for v in range(VARIANTES):
-            rng = random.Random(f"{w}|{v}|inciso")
-            R, G, frac, asp = rasterizar(escribir(w, rng))
-            fy, fx = divmod(celda, COLS)
-            atlas[fy * CELDA_H:(fy + 1) * CELDA_H, fx * CELDA_W:(fx + 1) * CELDA_W, 0] = R
-            atlas[fy * CELDA_H:(fy + 1) * CELDA_H, fx * CELDA_W:(fx + 1) * CELDA_W, 1] = G
-            indice.setdefault(w, []).append({"indice": celda, "fraccion": round(frac, 4), "aspecto": round(asp, 4), "tipo": grupo})
-            celda += 1
-assert celda <= COLS * FILAS, celda
+    atlas = np.zeros((FILAS * CELDA_H, COLS * CELDA_W, 3), dtype=np.float32)
+    indice = {}
+    celda = 0
+    for grupo, lista in (("palabra", palabras), ("fragmento", FRAGMENTOS)):
+        for w in lista:
+            for v in range(VARIANTES):
+                rng = random.Random(f"{w}|{v}|inciso")
+                R, G, frac, asp = rasterizar(escribir(w, rng))
+                fy, fx = divmod(celda, COLS)
+                atlas[fy * CELDA_H:(fy + 1) * CELDA_H, fx * CELDA_W:(fx + 1) * CELDA_W, 0] = R
+                atlas[fy * CELDA_H:(fy + 1) * CELDA_H, fx * CELDA_W:(fx + 1) * CELDA_W, 1] = G
+                indice.setdefault(w, []).append({"indice": celda, "fraccion": round(frac, 4), "aspecto": round(asp, 4), "tipo": grupo})
+                celda += 1
+    assert celda <= COLS * FILAS, celda
 
-os.makedirs(DEST, exist_ok=True)
-img = bpy.data.images.new("atlas_pluma", COLS * CELDA_W, FILAS * CELDA_H, alpha=False, float_buffer=False)
-img.colorspace_settings.name = "Non-Color"
-px = np.ones((FILAS * CELDA_H, COLS * CELDA_W, 4), dtype=np.float32)
-px[..., :3] = atlas
-img.pixels.foreach_set(px[::-1].ravel())
-img.filepath_raw = os.path.join(DEST, "atlas_pluma.png")
-img.file_format = "PNG"
-img.save()
-json.dump({"tecnica": "pluma procedural (campo de distancia)", "celda": [CELDA_W, CELDA_H], "columnas": COLS, "filas": FILAS,
-           "px_por_xheight": PX_UNIDAD, "y_rango": [Y_MIN, Y_MAX], "dispersion_px": DISPERSION, "celdas_usadas": celda,
-           "palabras": indice}, open(os.path.join(DEST, "atlas_pluma.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    os.makedirs(DEST, exist_ok=True)
+    img = bpy.data.images.new("atlas_pluma", COLS * CELDA_W, FILAS * CELDA_H, alpha=False, float_buffer=False)
+    img.colorspace_settings.name = "Non-Color"
+    px = np.ones((FILAS * CELDA_H, COLS * CELDA_W, 4), dtype=np.float32)
+    px[..., :3] = atlas
+    img.pixels.foreach_set(px[::-1].ravel())
+    img.filepath_raw = os.path.join(DEST, "atlas_pluma.png")
+    img.file_format = "PNG"
+    img.save()
+    json.dump({"tecnica": "pluma procedural (campo de distancia)", "celda": [CELDA_W, CELDA_H], "columnas": COLS, "filas": FILAS,
+               "px_por_xheight": PX_UNIDAD, "y_rango": [Y_MIN, Y_MAX], "dispersion_px": DISPERSION, "celdas_usadas": celda,
+               "palabras": indice}, open(os.path.join(DEST, "atlas_pluma.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-# muestra legible: tinta sepia sobre marfil (comprobación visual del atlas, no es una captura del juego)
-muestra_filas = 6
-papel = np.array([0.953, 0.91, 0.84]); tinta = np.array([0.30, 0.20, 0.13])
-cov = atlas[:muestra_filas * CELDA_H, :, 1:2]
-m = papel * (1 - cov) + tinta * cov
-mi = bpy.data.images.new("muestra", COLS * CELDA_W, muestra_filas * CELDA_H, alpha=False)
-mp = np.ones((muestra_filas * CELDA_H, COLS * CELDA_W, 4), dtype=np.float32)
-mp[..., :3] = m
-mi.pixels.foreach_set(mp[::-1].ravel())
-mi.filepath_raw = os.path.join(TIPO, "evidencias", "comparativas", "atlas_pluma_muestra.png")
-mi.file_format = "PNG"
-mi.save()
-print("ATLAS_OK celdas=%d palabras=%d" % (celda, len(palabras)))
+    # muestra legible: tinta sepia sobre marfil (comprobación visual del atlas, no es una captura del juego)
+    muestra_filas = 6
+    papel = np.array([0.953, 0.91, 0.84]); tinta = np.array([0.30, 0.20, 0.13])
+    cov = atlas[:muestra_filas * CELDA_H, :, 1:2]
+    m = papel * (1 - cov) + tinta * cov
+    mi = bpy.data.images.new("muestra", COLS * CELDA_W, muestra_filas * CELDA_H, alpha=False)
+    mp = np.ones((muestra_filas * CELDA_H, COLS * CELDA_W, 4), dtype=np.float32)
+    mp[..., :3] = m
+    mi.pixels.foreach_set(mp[::-1].ravel())
+    mi.filepath_raw = os.path.join(TIPO, "evidencias", "comparativas", "atlas_pluma_muestra.png")
+    mi.file_format = "PNG"
+    mi.save()
+    print("ATLAS_OK celdas=%d palabras=%d" % (celda, len(palabras)))
+
+
+if __name__ == "__main__":
+    principal()

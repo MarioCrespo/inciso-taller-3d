@@ -1,0 +1,27 @@
+{
+ "nota": "Campos semánticos de la habitación de la mujer (referencia 03) y del taller (referencia 04). Cada objeto se escribe con su propio vocabulario; 'sueno' y 'silla_idiomas' alimentan la capa onírica.",
+ "grupos": {
+  "ventana": ["ventana", "cristal", "luz", "marco", "vidrio", "alféizar"],
+  "cortina": ["cortina", "velo", "tela", "viento", "gasa", "aire"],
+  "estante": ["estante", "balda", "libros", "lomo", "repisa"],
+  "mesa": ["mesa", "escritorio", "tablero", "madera", "cajón"],
+  "libro": ["libro", "página", "hoja", "palabra", "leer"],
+  "lapices": ["lápiz", "lápices", "pluma", "tinta"],
+  "jarron": ["jarrón", "flor", "rama", "agua", "tallo"],
+  "cama": ["cama", "sábana", "almohada", "manta", "dormir"],
+  "puerta": ["puerta", "pomo", "umbral", "entrar", "llave"],
+  "suelo": ["suelo", "baldosa", "sombra", "polvo"],
+  "pared": ["pared", "techo", "rincón", "silencio"],
+  "mujer": ["mujer", "ella", "mirar", "mirada", "respirar", "esperar"],
+  "pelo": ["pelo", "cabello", "melena", "onda", "rizo"],
+  "vestido": ["vestido", "falda", "pliegue", "manga", "tela"],
+  "rostro": ["ojos", "labios", "rostro", "frente", "mirada"],
+  "taller": ["taller", "laboratorio", "frasco", "botella", "cajonera", "armario", "estantería", "lámpara", "bombilla", "cadena", "taburete", "papel", "papeles", "probeta"],
+  "sueno": ["sueño", "soñar", "recuerdo", "noche", "eco", "olvido", "despertar"],
+  "silla": ["silla", "asiento", "respaldo", "pata", "travesaño"],
+  "rasgo": ["ll", "e", "ee", "l", "ce", "c", "o"],
+  "silla_idiomas": ["chair", "chaise", "sedia", "Stuhl", "cadeira", "cadira", "krzesło", "stol", "stoel", "tuoli", "szék", "scaun", "židle", "stolica", "kėdė", "krēsls", "tool", "cathaoir", "cadair", "aulki", "kadoer", "sandalye", "ghế", "upuan", "kursi", "kiti", "stóll", "karrige"]
+ },
+ "nexos": ["y", "la", "el", "una", "que", "en", "de"],
+ "fragmentos": ["e", "l", "c", "o", "s", "a", "ll", "ee", "ce"]
+}

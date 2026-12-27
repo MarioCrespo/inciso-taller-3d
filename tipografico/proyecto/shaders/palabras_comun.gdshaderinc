@@ -43,6 +43,12 @@ uniform float evaporacion = 0.0;            // volatilidad añadida que crece co
 uniform float respiracion = 0.0;            // m: vaivén lento y amplio de toda la escultura
 uniform float realce_contorno = 0.0;        // tinta extra en la silueta (palabras vistas de canto)
 uniform float tiempo_frag = 0.0;            // reloj de los fragmentos (avanza con vel_dispersion, en CPU)
+// --- balanceo (cortinas, pelo y vestido de la habitación; 0 = sin efecto, la silla no lo usa) ---
+uniform float balanceo = 0.0;              // m de vaivén en el extremo libre
+uniform float balanceo_pivote = 1.0;       // altura (mundo) por encima de la cual no hay vaivén
+uniform float balanceo_largo = 1.0;        // distancia bajo el pivote a la que el vaivén es completo
+uniform vec3 balanceo_dir = vec3(1.0, 0.0, 0.0);
+uniform float balanceo_frec = 0.6;
 
 varying vec2 v_luv;
 varying vec4 v_celda;
@@ -75,6 +81,11 @@ void palabra_vertex(inout vec3 vertex, vec2 uv, mat4 model, vec4 c, vec3 cam, ou
 	desp += normalize(viento) * oscilacion * 0.6 * sin(t * (0.37 + 0.3 * h1(semilla + 7.7)) + semilla * 23.0);
 	// respiración: onda lenta que recorre la silla de abajo arriba
 	desp += normal * respiracion * sin(t * 0.42 - base.y * 4.0 + h1(semilla + 2.2) * 0.8);
+	if (balanceo > 0.0) {
+		float wb = pow(clamp((balanceo_pivote - base.y) / balanceo_largo, 0.0, 1.0), 1.5);
+		float fb = t * balanceo_frec + base.y * 2.3 + dot(base.xz, vec2(1.7, 1.1));
+		desp += balanceo_dir * balanceo * wb * (sin(fb) + 0.35 * sin(fb * 2.3 + 1.7));
+	}
 
 	float alfa = 1.0;
 	float periodo = mix(periodo_min, periodo_max, h1(semilla + 1.3));
