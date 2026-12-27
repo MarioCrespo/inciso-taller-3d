@@ -1,0 +1,46 @@
+{
+ "escena": {
+  "instancias": 26925,
+  "lineas": 1795,
+  "ms_construccion": 712,
+  "ms_json": 198,
+  "por_grupo": {
+   "cama": 1232,
+   "cortina": 4421,
+   "mujer": 1052,
+   "mujer_pelo": 4282,
+   "mujer_vestido": 1847,
+   "sala": 12461
+  }
+ },
+ "gpu": "AMD Radeon(TM) Graphics",
+ "renderer": "forward_plus",
+ "silla": {
+  "alto_palabra_m": 0.045,
+  "caligrafia": "pluma",
+  "densidad": "baja",
+  "instancias": 751,
+  "ms_construccion": 175,
+  "por_componente": {
+   "aire": 40,
+   "asiento": 78,
+   "asiento_trenzado": 105,
+   "fragmentos": 110,
+   "halo": 24,
+   "patas": 63,
+   "respaldo": 258,
+   "travesaño": 73
+  },
+  "render": "tinta"
+ },
+ "vistas": {
+  "silla_suenos": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r6/habitacion_silla_suenos.png",
+   "fps": 52.9
+  },
+  "umbral": {
+   "archivo": "C:/Users/mario/inciso-tipografico/tipografico/evidencias/habitacion/r6/habitacion_umbral.png",
+   "fps": 47.9
+  }
+ }
+}

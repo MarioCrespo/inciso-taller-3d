@@ -15,6 +15,8 @@ signal construida(info: Dictionary)
 @export var atlas_png := "res://assets/atlas/atlas_habitacion.png"
 @export var atlas_json := "res://assets/atlas/atlas_habitacion.json"
 @export var lexico := "res://assets/habitacion/lexicon_habitacion.json"
+@export var atlas_idiomas_png := "res://assets/atlas/atlas_idiomas.png"
+@export var atlas_idiomas_json := "res://assets/atlas/atlas_idiomas.json"
 @export var semilla := 1913
 ## compatibilidad con el menú de pausa (opciones de la silla)
 var densidad := "baja"
@@ -53,6 +55,8 @@ var _frag_letras: Array = []
 var _xf := {}                            ## rg -> Array[Transform3D]
 var _cd := {}                            ## rg -> PackedColorArray
 var _secuencia := {}
+var _idiomas := {}                       ## grupo (silla, sueno) -> [[palabra, celda]] del atlas de otras escrituras
+var _at_idiomas := {}
 
 
 func construir() -> void:
@@ -65,6 +69,15 @@ func construir() -> void:
 	_grupos = lx["grupos"]
 	_nexos = lx["nexos"]
 	_frag_letras = lx["fragmentos"]
+	_idiomas.clear()
+	if FileAccess.file_exists(atlas_idiomas_json):
+		_at_idiomas = JSON.parse_string(FileAccess.get_file_as_string(atlas_idiomas_json))
+		for w in _at_idiomas["palabras"]:
+			for c in _at_idiomas["palabras"][w]:
+				var gr: String = c["grupo"]
+				if not _idiomas.has(gr):
+					_idiomas[gr] = []
+				_idiomas[gr].append([w, c])
 	var t_json := Time.get_ticks_msec() - t0
 	_xf.clear(); _cd.clear()
 	var n_lineas := 0
@@ -237,11 +250,20 @@ func _onirica(o: Dictionary) -> void:
 	var r: Vector3 = o.get("radio", Vector3(0.4, 0.3, 0.4))
 	for k in int(o["n"]):
 		var pos := c + Vector3(_rng.randf_range(-1, 1) * r.x, _rng.randf_range(-1, 1) * r.y, _rng.randf_range(-1, 1) * r.z)
-		var palabra := _palabra(o["g"])
-		var celda := _celda(palabra)
+		var g: String = o["g"]
+		var rg := "onirica"
+		var celda: Dictionary
+		if g.begins_with("idiomas_"):
+			var lista: Array = _idiomas.get(g.trim_prefix("idiomas_"), [])
+			if lista.is_empty():
+				continue
+			celda = lista[_rng.randi() % lista.size()][1]
+			rg = "idiomas"
+		else:
+			celda = _celda(_palabra(g))
 		var normal := Vector3(_rng.randf_range(-1, 1), _rng.randf_range(-0.2, 0.2), _rng.randf_range(-1, 1)).normalized()
 		var ex := normal.cross(Vector3.UP).normalized()
-		_anadir("onirica", pos, ex, normal, float(o.get("alto", 0.04)) * _rng.randf_range(0.85, 1.15), celda, 1.0,
+		_anadir(rg, pos, ex, normal, float(o.get("alto", 0.04)) * _rng.randf_range(0.85, 1.15), celda, 1.0,
 			_rng.randf_range(0.35, 0.6), true)
 
 
@@ -258,6 +280,8 @@ func _crear_multimesh(at: Dictionary) -> void:
 		"aire": {"shader": {"periodo_min": 14.0, "periodo_max": 30.0, "distancia_deriva": 0.8}},
 		"onirica": {"shader": {"periodo_min": 16.0, "periodo_max": 28.0, "distancia_deriva": 0.9,
 			"viento": Vector3(0.1, 1.0, 0.05)}},
+		"idiomas": {"shader": {"periodo_min": 18.0, "periodo_max": 32.0, "distancia_deriva": 0.9, "viento": Vector3(0.1, 1.0, 0.05),
+			"grosor": 0.02}},
 	}
 	for rg in _xf:
 		var xs: Array = _xf[rg]
@@ -275,10 +299,12 @@ func _crear_multimesh(at: Dictionary) -> void:
 		mt.shader = load("res://shaders/palabras_tinta.gdshader")
 		var ms := ShaderMaterial.new()
 		ms.shader = load("res://shaders/palabras_sombra.gdshader")
+		var at_rg: Dictionary = _at_idiomas if rg == "idiomas" else at
+		var tex_rg: Texture2D = load(atlas_idiomas_png) if rg == "idiomas" else tex
 		for m in [mt, ms]:
-			m.set_shader_parameter("atlas", tex)
-			m.set_shader_parameter("columnas", float(at["columnas"]))
-			m.set_shader_parameter("filas", float(at["filas"]))
+			m.set_shader_parameter("atlas", tex_rg)
+			m.set_shader_parameter("columnas", float(at_rg["columnas"]))
+			m.set_shader_parameter("filas", float(at_rg["filas"]))
 			m.set_shader_parameter("dir_luz", dir_luz)
 			var sh: Dictionary = cfg.get("shader", {})
 			for k in sh:
@@ -293,7 +319,7 @@ func _crear_multimesh(at: Dictionary) -> void:
 		tinta.custom_aabb = aabb
 		add_child(tinta)
 		instancias[rg] = tinta
-		if rg != "aire" and rg != "onirica" and not cfg.get("sin_sombra", false):
+		if rg != "aire" and rg != "onirica" and rg != "idiomas" and not cfg.get("sin_sombra", false):
 			var sombra := MultiMeshInstance3D.new()
 			sombra.name = "Sombra_" + rg
 			sombra.multimesh = mm

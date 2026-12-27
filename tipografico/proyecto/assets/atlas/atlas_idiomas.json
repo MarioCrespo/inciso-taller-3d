@@ -1,0 +1,393 @@
+{
+ "tecnica": "máscaras de Godot (Noto, OFL 1.1) -> campo de distancia",
+ "celda": [
+  512,
+  128
+ ],
+ "columnas": 8,
+ "filas": 5,
+ "dispersion_px": 10.0,
+ "celdas_usadas": 38,
+ "palabras": {
+  "كرسي": [
+   {
+    "indice": 0,
+    "fraccion": 0.3652,
+    "aspecto": 1.4609,
+    "tipo": "palabra",
+    "lengua": "árabe",
+    "grupo": "silla"
+   }
+  ],
+  "صندلی": [
+   {
+    "indice": 1,
+    "fraccion": 0.4102,
+    "aspecto": 1.6406,
+    "tipo": "palabra",
+    "lengua": "persa",
+    "grupo": "silla"
+   }
+  ],
+  "کرسی": [
+   {
+    "indice": 2,
+    "fraccion": 0.3652,
+    "aspecto": 1.4609,
+    "tipo": "palabra",
+    "lengua": "urdu",
+    "grupo": "silla"
+   }
+  ],
+  "כיסא": [
+   {
+    "indice": 3,
+    "fraccion": 0.3438,
+    "aspecto": 1.375,
+    "tipo": "palabra",
+    "lengua": "hebreo",
+    "grupo": "silla"
+   }
+  ],
+  "שטול": [
+   {
+    "indice": 4,
+    "fraccion": 0.3691,
+    "aspecto": 1.4766,
+    "tipo": "palabra",
+    "lengua": "yidis",
+    "grupo": "silla"
+   }
+  ],
+  "καρέκλα": [
+   {
+    "indice": 5,
+    "fraccion": 0.6484,
+    "aspecto": 2.5938,
+    "tipo": "palabra",
+    "lengua": "griego",
+    "grupo": "silla"
+   }
+  ],
+  "стул": [
+   {
+    "indice": 6,
+    "fraccion": 0.3789,
+    "aspecto": 1.5156,
+    "tipo": "palabra",
+    "lengua": "ruso",
+    "grupo": "silla"
+   }
+  ],
+  "стілець": [
+   {
+    "indice": 7,
+    "fraccion": 0.6094,
+    "aspecto": 2.4375,
+    "tipo": "palabra",
+    "lengua": "ucraniano",
+    "grupo": "silla"
+   }
+  ],
+  "столица": [
+   {
+    "indice": 8,
+    "fraccion": 0.666,
+    "aspecto": 2.6641,
+    "tipo": "palabra",
+    "lengua": "serbio",
+    "grupo": "silla"
+   }
+  ],
+  "աթոռ": [
+   {
+    "indice": 9,
+    "fraccion": 0.4453,
+    "aspecto": 1.7812,
+    "tipo": "palabra",
+    "lengua": "armenio",
+    "grupo": "silla"
+   }
+  ],
+  "სკამი": [
+   {
+    "indice": 10,
+    "fraccion": 0.459,
+    "aspecto": 1.8359,
+    "tipo": "palabra",
+    "lengua": "georgiano",
+    "grupo": "silla"
+   }
+  ],
+  "कुर्सी": [
+   {
+    "indice": 11,
+    "fraccion": 0.2852,
+    "aspecto": 1.1406,
+    "tipo": "palabra",
+    "lengua": "hindi",
+    "grupo": "silla"
+   }
+  ],
+  "खुर्ची": [
+   {
+    "indice": 12,
+    "fraccion": 0.2793,
+    "aspecto": 1.1172,
+    "tipo": "palabra",
+    "lengua": "maratí",
+    "grupo": "silla"
+   }
+  ],
+  "চেয়ার": [
+   {
+    "indice": 13,
+    "fraccion": 0.3633,
+    "aspecto": 1.4531,
+    "tipo": "palabra",
+    "lengua": "bengalí",
+    "grupo": "silla"
+   }
+  ],
+  "ਕੁਰਸੀ": [
+   {
+    "indice": 14,
+    "fraccion": 0.3418,
+    "aspecto": 1.3672,
+    "tipo": "palabra",
+    "lengua": "panyabí",
+    "grupo": "silla"
+   }
+  ],
+  "ખુરશી": [
+   {
+    "indice": 15,
+    "fraccion": 0.3652,
+    "aspecto": 1.4609,
+    "tipo": "palabra",
+    "lengua": "guyaratí",
+    "grupo": "silla"
+   }
+  ],
+  "நாற்காலி": [
+   {
+    "indice": 16,
+    "fraccion": 0.8164,
+    "aspecto": 3.2656,
+    "tipo": "palabra",
+    "lengua": "tamil",
+    "grupo": "silla"
+   }
+  ],
+  "కుర్చీ": [
+   {
+    "indice": 17,
+    "fraccion": 0.2949,
+    "aspecto": 1.1797,
+    "tipo": "palabra",
+    "lengua": "telugu",
+    "grupo": "silla"
+   }
+  ],
+  "ಕುರ್ಚಿ": [
+   {
+    "indice": 18,
+    "fraccion": 0.3711,
+    "aspecto": 1.4844,
+    "tipo": "palabra",
+    "lengua": "canarés",
+    "grupo": "silla"
+   }
+  ],
+  "കസേര": [
+   {
+    "indice": 19,
+    "fraccion": 0.5566,
+    "aspecto": 2.2266,
+    "tipo": "palabra",
+    "lengua": "malayalam",
+    "grupo": "silla"
+   }
+  ],
+  "පුටුව": [
+   {
+    "indice": 20,
+    "fraccion": 0.3945,
+    "aspecto": 1.5781,
+    "tipo": "palabra",
+    "lengua": "cingalés",
+    "grupo": "silla"
+   }
+  ],
+  "เก้าอี้": [
+   {
+    "indice": 21,
+    "fraccion": 0.3477,
+    "aspecto": 1.3906,
+    "tipo": "palabra",
+    "lengua": "tailandés",
+    "grupo": "silla"
+   }
+  ],
+  "ຕັ່ງ": [
+   {
+    "indice": 22,
+    "fraccion": 0.209,
+    "aspecto": 0.8359,
+    "tipo": "palabra",
+    "lengua": "lao",
+    "grupo": "silla"
+   }
+  ],
+  "កៅអី": [
+   {
+    "indice": 23,
+    "fraccion": 0.3555,
+    "aspecto": 1.4219,
+    "tipo": "palabra",
+    "lengua": "jemer",
+    "grupo": "silla"
+   }
+  ],
+  "ကုလားထိုင်": [
+   {
+    "indice": 24,
+    "fraccion": 0.7227,
+    "aspecto": 2.8906,
+    "tipo": "palabra",
+    "lengua": "birmano",
+    "grupo": "silla"
+   }
+  ],
+  "ཀུབ་ཀྱག": [
+   {
+    "indice": 25,
+    "fraccion": 0.4863,
+    "aspecto": 1.9453,
+    "tipo": "palabra",
+    "lengua": "tibetano",
+    "grupo": "silla"
+   }
+  ],
+  "ወንበር": [
+   {
+    "indice": 26,
+    "fraccion": 0.4219,
+    "aspecto": 1.6875,
+    "tipo": "palabra",
+    "lengua": "amárico",
+    "grupo": "silla"
+   }
+  ],
+  "椅子": [
+   {
+    "indice": 27,
+    "fraccion": 0.2891,
+    "aspecto": 1.1562,
+    "tipo": "palabra",
+    "lengua": "chino / japonés",
+    "grupo": "silla"
+   }
+  ],
+  "いす": [
+   {
+    "indice": 28,
+    "fraccion": 0.2891,
+    "aspecto": 1.1562,
+    "tipo": "palabra",
+    "lengua": "japonés",
+    "grupo": "silla"
+   }
+  ],
+  "의자": [
+   {
+    "indice": 29,
+    "fraccion": 0.2812,
+    "aspecto": 1.125,
+    "tipo": "palabra",
+    "lengua": "coreano",
+    "grupo": "silla"
+   }
+  ],
+  "夢": [
+   {
+    "indice": 30,
+    "fraccion": 0.168,
+    "aspecto": 0.6719,
+    "tipo": "palabra",
+    "lengua": "japonés",
+    "grupo": "sueno"
+   }
+  ],
+  "梦": [
+   {
+    "indice": 31,
+    "fraccion": 0.168,
+    "aspecto": 0.6719,
+    "tipo": "palabra",
+    "lengua": "chino",
+    "grupo": "sueno"
+   }
+  ],
+  "꿈": [
+   {
+    "indice": 32,
+    "fraccion": 0.1641,
+    "aspecto": 0.6562,
+    "tipo": "palabra",
+    "lengua": "coreano",
+    "grupo": "sueno"
+   }
+  ],
+  "حلم": [
+   {
+    "indice": 33,
+    "fraccion": 0.2559,
+    "aspecto": 1.0234,
+    "tipo": "palabra",
+    "lengua": "árabe",
+    "grupo": "sueno"
+   }
+  ],
+  "חלום": [
+   {
+    "indice": 34,
+    "fraccion": 0.3496,
+    "aspecto": 1.3984,
+    "tipo": "palabra",
+    "lengua": "hebreo",
+    "grupo": "sueno"
+   }
+  ],
+  "όνειρο": [
+   {
+    "indice": 35,
+    "fraccion": 0.5156,
+    "aspecto": 2.0625,
+    "tipo": "palabra",
+    "lengua": "griego",
+    "grupo": "sueno"
+   }
+  ],
+  "сон": [
+   {
+    "indice": 36,
+    "fraccion": 0.3086,
+    "aspecto": 1.2344,
+    "tipo": "palabra",
+    "lengua": "ruso",
+    "grupo": "sueno"
+   }
+  ],
+  "सपना": [
+   {
+    "indice": 37,
+    "fraccion": 0.332,
+    "aspecto": 1.3281,
+    "tipo": "palabra",
+    "lengua": "hindi",
+    "grupo": "sueno"
+   }
+  ]
+ }
+}

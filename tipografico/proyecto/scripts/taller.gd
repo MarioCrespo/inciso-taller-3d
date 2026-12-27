@@ -35,6 +35,8 @@ func _configurar_escritura() -> void:
 		{"g": "sueno", "n": 22, "centro": cabeza + Vector3(0, 0.35, 0), "radio": Vector3(0.4, 0.3, 0.4), "alto": 0.034},
 		{"g": "silla_idiomas", "n": 24, "centro": Vector3(-0.95, 1.1, 1.3), "radio": Vector3(0.4, 0.4, 0.4), "alto": 0.036},
 		{"g": "libro", "n": 12, "centro": Vector3(-1.25, 1.2, 0.45), "radio": Vector3(0.3, 0.3, 0.3), "alto": 0.032},
+		{"g": "idiomas_silla", "n": 18, "centro": Vector3(-0.95, 1.15, 1.3), "radio": Vector3(0.45, 0.45, 0.45), "alto": 0.04},
+		{"g": "idiomas_sueno", "n": 10, "centro": cabeza + Vector3(0, 0.4, 0), "radio": Vector3(0.45, 0.35, 0.45), "alto": 0.04},
 	]
 
 

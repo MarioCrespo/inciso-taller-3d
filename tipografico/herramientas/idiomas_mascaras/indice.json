@@ -1,0 +1,268 @@
+[
+ {
+  "ancho_px": 187,
+  "archivo": "idioma_00.png",
+  "grupo": "silla",
+  "lengua": "árabe",
+  "palabra": "كرسي"
+ },
+ {
+  "ancho_px": 210,
+  "archivo": "idioma_01.png",
+  "grupo": "silla",
+  "lengua": "persa",
+  "palabra": "صندلی"
+ },
+ {
+  "ancho_px": 187,
+  "archivo": "idioma_02.png",
+  "grupo": "silla",
+  "lengua": "urdu",
+  "palabra": "کرسی"
+ },
+ {
+  "ancho_px": 176,
+  "archivo": "idioma_03.png",
+  "grupo": "silla",
+  "lengua": "hebreo",
+  "palabra": "כיסא"
+ },
+ {
+  "ancho_px": 189,
+  "archivo": "idioma_04.png",
+  "grupo": "silla",
+  "lengua": "yidis",
+  "palabra": "שטול"
+ },
+ {
+  "ancho_px": 332,
+  "archivo": "idioma_05.png",
+  "grupo": "silla",
+  "lengua": "griego",
+  "palabra": "καρέκλα"
+ },
+ {
+  "ancho_px": 194,
+  "archivo": "idioma_06.png",
+  "grupo": "silla",
+  "lengua": "ruso",
+  "palabra": "стул"
+ },
+ {
+  "ancho_px": 312,
+  "archivo": "idioma_07.png",
+  "grupo": "silla",
+  "lengua": "ucraniano",
+  "palabra": "стілець"
+ },
+ {
+  "ancho_px": 341,
+  "archivo": "idioma_08.png",
+  "grupo": "silla",
+  "lengua": "serbio",
+  "palabra": "столица"
+ },
+ {
+  "ancho_px": 228,
+  "archivo": "idioma_09.png",
+  "grupo": "silla",
+  "lengua": "armenio",
+  "palabra": "աթոռ"
+ },
+ {
+  "ancho_px": 235,
+  "archivo": "idioma_10.png",
+  "grupo": "silla",
+  "lengua": "georgiano",
+  "palabra": "სკამი"
+ },
+ {
+  "ancho_px": 146,
+  "archivo": "idioma_11.png",
+  "grupo": "silla",
+  "lengua": "hindi",
+  "palabra": "कुर्सी"
+ },
+ {
+  "ancho_px": 143,
+  "archivo": "idioma_12.png",
+  "grupo": "silla",
+  "lengua": "maratí",
+  "palabra": "खुर्ची"
+ },
+ {
+  "ancho_px": 186,
+  "archivo": "idioma_13.png",
+  "grupo": "silla",
+  "lengua": "bengalí",
+  "palabra": "চেয়ার"
+ },
+ {
+  "ancho_px": 175,
+  "archivo": "idioma_14.png",
+  "grupo": "silla",
+  "lengua": "panyabí",
+  "palabra": "ਕੁਰਸੀ"
+ },
+ {
+  "ancho_px": 187,
+  "archivo": "idioma_15.png",
+  "grupo": "silla",
+  "lengua": "guyaratí",
+  "palabra": "ખુરશી"
+ },
+ {
+  "ancho_px": 418,
+  "archivo": "idioma_16.png",
+  "grupo": "silla",
+  "lengua": "tamil",
+  "palabra": "நாற்காலி"
+ },
+ {
+  "ancho_px": 151,
+  "archivo": "idioma_17.png",
+  "grupo": "silla",
+  "lengua": "telugu",
+  "palabra": "కుర్చీ"
+ },
+ {
+  "ancho_px": 190,
+  "archivo": "idioma_18.png",
+  "grupo": "silla",
+  "lengua": "canarés",
+  "palabra": "ಕುರ್ಚಿ"
+ },
+ {
+  "ancho_px": 285,
+  "archivo": "idioma_19.png",
+  "grupo": "silla",
+  "lengua": "malayalam",
+  "palabra": "കസേര"
+ },
+ {
+  "ancho_px": 202,
+  "archivo": "idioma_20.png",
+  "grupo": "silla",
+  "lengua": "cingalés",
+  "palabra": "පුටුව"
+ },
+ {
+  "ancho_px": 178,
+  "archivo": "idioma_21.png",
+  "grupo": "silla",
+  "lengua": "tailandés",
+  "palabra": "เก้าอี้"
+ },
+ {
+  "ancho_px": 107,
+  "archivo": "idioma_22.png",
+  "grupo": "silla",
+  "lengua": "lao",
+  "palabra": "ຕັ່ງ"
+ },
+ {
+  "ancho_px": 182,
+  "archivo": "idioma_23.png",
+  "grupo": "silla",
+  "lengua": "jemer",
+  "palabra": "កៅអី"
+ },
+ {
+  "ancho_px": 370,
+  "archivo": "idioma_24.png",
+  "grupo": "silla",
+  "lengua": "birmano",
+  "palabra": "ကုလားထိုင်"
+ },
+ {
+  "ancho_px": 249,
+  "archivo": "idioma_25.png",
+  "grupo": "silla",
+  "lengua": "tibetano",
+  "palabra": "ཀུབ་ཀྱག"
+ },
+ {
+  "ancho_px": 216,
+  "archivo": "idioma_26.png",
+  "grupo": "silla",
+  "lengua": "amárico",
+  "palabra": "ወንበር"
+ },
+ {
+  "ancho_px": 148,
+  "archivo": "idioma_27.png",
+  "grupo": "silla",
+  "lengua": "chino / japonés",
+  "palabra": "椅子"
+ },
+ {
+  "ancho_px": 148,
+  "archivo": "idioma_28.png",
+  "grupo": "silla",
+  "lengua": "japonés",
+  "palabra": "いす"
+ },
+ {
+  "ancho_px": 144,
+  "archivo": "idioma_29.png",
+  "grupo": "silla",
+  "lengua": "coreano",
+  "palabra": "의자"
+ },
+ {
+  "ancho_px": 86,
+  "archivo": "idioma_30.png",
+  "grupo": "sueno",
+  "lengua": "japonés",
+  "palabra": "夢"
+ },
+ {
+  "ancho_px": 86,
+  "archivo": "idioma_31.png",
+  "grupo": "sueno",
+  "lengua": "chino",
+  "palabra": "梦"
+ },
+ {
+  "ancho_px": 84,
+  "archivo": "idioma_32.png",
+  "grupo": "sueno",
+  "lengua": "coreano",
+  "palabra": "꿈"
+ },
+ {
+  "ancho_px": 131,
+  "archivo": "idioma_33.png",
+  "grupo": "sueno",
+  "lengua": "árabe",
+  "palabra": "حلم"
+ },
+ {
+  "ancho_px": 179,
+  "archivo": "idioma_34.png",
+  "grupo": "sueno",
+  "lengua": "hebreo",
+  "palabra": "חלום"
+ },
+ {
+  "ancho_px": 264,
+  "archivo": "idioma_35.png",
+  "grupo": "sueno",
+  "lengua": "griego",
+  "palabra": "όνειρο"
+ },
+ {
+  "ancho_px": 158,
+  "archivo": "idioma_36.png",
+  "grupo": "sueno",
+  "lengua": "ruso",
+  "palabra": "сон"
+ },
+ {
+  "ancho_px": 170,
+  "archivo": "idioma_37.png",
+  "grupo": "sueno",
+  "lengua": "hindi",
+  "palabra": "सपना"
+ }
+]

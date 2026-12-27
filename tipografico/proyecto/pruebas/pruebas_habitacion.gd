@@ -10,6 +10,7 @@ const VISTAS := {
 	"rostro_cerca": [Vector3(-0.36, 0, -0.98), Vector3(0.1, 1.575, -1.035)],
 	"ventana": [Vector3(0.6, 0, 0.2), Vector3(-2.0, 1.6, -1.2)],
 	"mesa": [Vector3(-0.6, 0, 1.6), Vector3(-1.75, 0.95, 0.6)],
+	"silla_suenos": [Vector3(0.0, 0, 0.9), Vector3(-1.08, 1.3, -0.32)],
 	"cama": [Vector3(-0.3, 0, 0.6), Vector3(1.4, 0.6, -1.6)],
 	"espalda": [Vector3(1.2, 0, -2.2), Vector3(0.0, 1.3, 0.8)],
 }
